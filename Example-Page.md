@@ -1,7 +1,6 @@
 # Example Page
 
 This is a example page, use this as a template for your other pages.
-ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, 
 
 * [Section A](#section-A) 
 * [Section B](#section-B)
