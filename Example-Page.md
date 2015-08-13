@@ -2,9 +2,9 @@
 
 This is a example page, use this as a template for your other pages.
 
-* [Section A](#section-A) 
-* [Section B](#section-B)
-* [Section C](#section-C)
+* [Section A](#Section A)
+* [Section B](#Section B)
+* [Section C](#Section C)
 
 # Section A
 
