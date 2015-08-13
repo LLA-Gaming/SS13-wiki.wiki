@@ -1,7 +1,7 @@
-•New Players
-•Rules
-•Jobs
-•Locations
-•Gamemodes
-•Objects
-•Guides
+* New Players
+* Rules
+* Jobs
+* Locations
+* Gamemodes
+* Objects
+* Guides
