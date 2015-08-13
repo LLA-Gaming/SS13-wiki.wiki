@@ -13,19 +13,14 @@ ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13
 
 ## Section B
 
-This is a example section, use this as a template for your other pages.
-ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 
-
 Image: ![My Unicorn](https://github.com/unicorn.png)
-
-stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, 
 
 ## Section C
 
-This is a example section, use this as a template for your other pages.
-ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 
-
 > Quoted text probably to explain a law or something.
 
-stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, 
+First Header  | Second Header
+------------- | -------------
+Content Cell  | Content Cell
+Content Cell  | Content Cell
 
