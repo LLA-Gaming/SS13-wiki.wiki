@@ -1,7 +1,7 @@
 <h3> Table of contents </h3>
-<a href='#section-a'>Section A </a>
-<a href='#section-b'>Section B </a>
-<a href='#section-c'>Section C </a>
+<a href='#section-a'>Section A</a><br>
+<a href='#section-b'>Section B</a><br>
+<a href='#section-c'>Section C</a><br>
 
 <h2> Example Page </h2>
 
