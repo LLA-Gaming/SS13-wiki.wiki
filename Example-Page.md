@@ -1,15 +1,8 @@
-# Example Page
+<h2> Example Page </h2>
 
 This is a example page, use this as a template for your other pages.
 
-* [Section A](#section-a)
-* [Section B](#section-b)
-* [Section C](#section-c)
-* [Link to another page](New-players)
-
-## Section A
-
-> Something quoted.. like a law or something
+<a>Section A</a>
 
 Here is a example of tables, use them.
 <h2>Command</h2>
@@ -31,7 +24,7 @@ Here is a example of tables, use them.
 
 ## Section B
 
-Image: ![My Unicorn](https://github.com/unicorn.png)
+<img src="https://github.com/unicorn.png">
 
 ## Section C
 
