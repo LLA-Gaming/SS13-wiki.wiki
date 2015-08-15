@@ -10,3 +10,6 @@
 </table>
 </center>
 <hr>
+
+<h2>Welcome</h2>
+Welcome to the Liberty Station wiki
