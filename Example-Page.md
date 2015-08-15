@@ -1,8 +1,13 @@
+<h3> Table of contents </h3>
+<a href='#section-a'>Section A </a>
+<a href='#section-b'>Section B </a>
+<a href='#section-c'>Section C </a>
+
 <h2> Example Page </h2>
 
 This is a example page, use this as a template for your other pages.
 
-<a>Section A</a>
+<span id="section-a"><h2>Section A</h2>
 
 Here is a example of tables, use them.
 <h2>Command</h2>
@@ -22,11 +27,11 @@ Here is a example of tables, use them.
 <th>Medium
 </th></tr></table>
 
-## Section B
+<span id="section-b"><h2>Section B</h2>
 
 <img src="https://github.com/unicorn.png">
 
-## Section C
+<span id="section-c"><h2>Section C</h2>
 
 This is a example section, use this as a template for your other pages.
 ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, ss13 stuff blah blah ss13 stuff blah blah, harm baton, 
