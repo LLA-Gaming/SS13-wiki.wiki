@@ -1,1 +1,1 @@
-todo
+<https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide-to-Food-&-Drink>
