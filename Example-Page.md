@@ -5,7 +5,7 @@ This is a example page, use this as a template for your other pages.
 * [Section A](#section-a)
 * [Section B](#section-b)
 * [Section C](#section-c)
-* [Link to another page][New-players]
+* [Link to another page](New-players)
 
 ## Section A
 
