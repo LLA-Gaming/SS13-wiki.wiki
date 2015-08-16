@@ -1,6 +1,12 @@
 <h2><span class="mw-headline" id="Command">Command</span></h2>
 <table
 <tr>
+<th>Role
+</th>
+<td>Desc</td>
+<th>Difficulty
+</th></tr>
+<tr>
 <th>Captain
 </th>
 <td>Be responsible for the station. Manage station and Heads of staff. Secure dat fukken disk. Twist your own head off when the walls start closing in. Have blood feuds with the HOP
