@@ -3,7 +3,7 @@
 <tr>
 <th>Role
 </th>
-<td>Desc</td>
+<th>Desc</th>
 <th>Difficulty
 </th></tr>
 <tr>
