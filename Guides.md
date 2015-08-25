@@ -1,1 +1,1 @@
-<https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide-to-Food-&-Drink>
+<a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/In-Game-Manuals">In-Game Manuals</a> 
