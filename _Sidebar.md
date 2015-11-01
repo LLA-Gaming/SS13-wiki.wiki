@@ -1,6 +1,7 @@
 * [Front Page](https://github.com/LLA-Gaming/SS13-wiki/wiki)
 * [New Players](https://github.com/LLA-Gaming/SS13-wiki/wiki/New-Players)
 * [Rules](https://github.com/LLA-Gaming/SS13-wiki/wiki/Rules)
+* [Space Law](https://github.com/LLA-Gaming/SS13-wiki/wiki/Space-Law)
 * [Jobs](https://github.com/LLA-Gaming/SS13-wiki/wiki/Jobs)
 * [Locations](https://github.com/LLA-Gaming/SS13-wiki/wiki/Locations)
 * [Gamemodes](https://github.com/LLA-Gaming/SS13-wiki/wiki/Gamemodes)
