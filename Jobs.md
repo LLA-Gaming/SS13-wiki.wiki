@@ -337,7 +337,7 @@ Tell security to notify you when a new prisoner arrives. Don't get notified. Be 
 <th>Easy
 </th></tr>
 <tr>
-<th>Shade<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Shade.png"></img>
+<th>Construct<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Shade.png"></img>
 </th>
 <td>Obey your master.
 </td>
