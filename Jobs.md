@@ -3,18 +3,18 @@
 <table>
 <h3> Table of contents </h3>
 <ul>
-<li><a href='#Command'>Command</a></li>
-<li><a href='#Security'>Security</a></li>
-<li><a href='#Engineering'>Engineering</a></li>
-<li><a href='#Science'>Science</a></li>
-<li><a href='#Medical'>Medical</a></li>
-<li><a href='#Supply'>Supply</a></li>
-<li><a href='#Service'>Service</a></li>
-<li><a href='#Miscellaneous'>Miscellaneous</a></li>
+<li><a href='#command'>Command</a></li>
+<li><a href='#security'>Security</a></li>
+<li><a href='#engineering'>Engineering</a></li>
+<li><a href='#science'>Science</a></li>
+<li><a href='#medical'>Medical</a></li>
+<li><a href='#supply'>Supply</a></li>
+<li><a href='#service'>Service</a></li>
+<li><a href='#miscellaneous'>Miscellaneous</a></li>
 </ul>
 </table>
 
-<h2><span class="mw-headline" id="Command">Command</span></h2>
+<span id="command"><h2>Command</span></h2>
 <table
 <tr>
 <th>Role
@@ -37,7 +37,7 @@
 <th>Medium
 </th></tr></table>
 
-<h2><span class="mw-headline" id="Security">Security</span></h2>
+<span id="security"><h2>Security</span></h2>
 <table
 <tr>
 <th>Role
@@ -75,7 +75,7 @@
 <th>Medium
 </th></tr></table>
 
-<h2><span class="mw-headline" id="Engineering">Engineering</span></h2>
+<span id="engineering"><h2>Engineering</span></h2>
 <table
 <tr>
 <th>Role
@@ -106,7 +106,7 @@
 </th></tr>
 </table>
 
-<h2><span class="mw-headline" id="Science">Science</span></h2>
+<span id="science"><h2>Science</span></h2>
 <table
 <tr>
 <th>Role
@@ -137,7 +137,7 @@
 </th></tr>
 </table>
 
-<h2><span class="mw-headline" id="Medical">Medical</span></h2>
+<span id="medical"><h2>Medical</span></h2>
 <table
 <tr>
 <th>Role
