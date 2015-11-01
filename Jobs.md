@@ -244,17 +244,64 @@ Medical Doctor 	Heal people. Use your Sleeper or Cryo to heal people. Help the V
 <th>Easy
 </th></tr>
 <tr>
-<th>Bartender<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_barman.png"></img>
-</th>
-<td>Mix cocktails, protect Pun Pun at all cost toss the monkey into disposals, dodge glasses being thrown at you, have your shotgun stolen and used against you. Let cargo borrow your shotgun in exchange for sawing it off for you. Act surprised when people start to die from drinking your "cocktails". 
-</td>
-<th>Easy
-</th></tr>
-<tr>
 <th>Botanist<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_botanist.png"></img>
 </th>
 <td>Grow the good stuff grass, place it everywhere, man. Oversee the production of illegal drugs security gives fuckall about. Smoke weed dandy corn-cob pipes er'ryday. Allow hydroponics to become a horrifying farmhouse. 
 </td>
 <th>Medium
+</th></tr>
+</table>
+
+<span id="miscellaneous "><h2>Miscellaneous </span></h2>
+<table
+<tr>
+<th>Role
+</th>
+<th>Desc</th>
+<th>Difficulty
+</th></tr>
+<tr>
+<th>Assistant<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_assistant.png"></img>
+</th>
+<td>AKA Space Bums. Be the kid in a candy shop. Steal things to see what funny message pops up when you commit suicide with them. Beat people/objects with toolboxes. Never, EVER remove your grey jumpsuit. Gangbang the captain to death with fellow grey tide drones and blame it on the clown.  
+</td>
+<th>Easy
+</th></tr>
+<tr>
+<th>Clown<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_clown.png"></img>
+</th>
+<td>Honk! Play harmless pranks and hope you don't get your chest caved in! Honk! Nag the HoP for an all-access pass. Honk! Nag robotics for a H.O.N.K. Mech. Honk! Use both tools to break into the Captain's office and HONK in his face. HONK! 
+</td>
+<th>HONK!
+</th></tr>
+<tr>
+<th>Mime<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_mime.png"></img>
+</th>
+<td>... [Provide oh so sophisticated entertainment for the crew.]
+</td>
+<th>...
+</th></tr>
+<tr>
+<th>Chaplain<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_chaplain.png"></img>
+</th>
+<td>Drink your holy water. Preach your religion with your all-healing bible. Drink more holy water. Attempt to hold weddings and funerals. Make people retarded with your all-healing bible. Pretend to listen. Pray to the almighty God admins. Become unable to speak a coherent sentence after emptying your holy water. 
+</td>
+<th>Easy
+</th></tr>
+<tr>
+<th>Librarian<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_librarian.png"></img>
+</th>
+<td>
+Attempt to hold poetry readings. Host D&D games. Stalk people with your camera. Get lynched for reading pornography over the radio. Beat the snot out of anyone who doesn't return their library books. Allow the cult to set up an AI module in your private study. 
+</td>
+<th>Easy
+</th></tr>
+<tr>
+<th>Lawyer<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_lawyer.png"></img>
+</th>
+<td>
+Tell security to notify you when a new prisoner arrives. Don't get notified. Be ignored and go to the bar. Become a drunken wreck and space yourself in frustration. 
+</td>
+<th>Easy
 </th></tr>
 </table>
