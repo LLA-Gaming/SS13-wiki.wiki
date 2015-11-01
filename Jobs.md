@@ -261,7 +261,7 @@ Medical Doctor 	Heal people. Use your Sleeper or Cryo to heal people. Help the V
 <th>Difficulty
 </th></tr>
 <tr>
-<th>Assistant<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_assistant.png"></img>
+<th>Assistant<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_assistant2.png"></img>
 </th>
 <td>AKA Space Bums. Be the kid in a candy shop. Steal things to see what funny message pops up when you commit suicide with them. Beat people/objects with toolboxes. Never, EVER remove your grey jumpsuit. Gangbang the captain to death with fellow grey tide drones and blame it on the clown.  
 </td>
