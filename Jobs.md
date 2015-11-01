@@ -1,5 +1,6 @@
 ### ATTENTION, DESCRIPTIONS NEED REWRITING TO BE MORE SERIOUS
 
+<table>
 <h3> Table of contents </h3>
 <ul>
 <li><a href='#Command'>Command</a></li>
@@ -11,6 +12,7 @@
 <li><a href='#Service'>Service</a></li>
 <li><a href='#Miscellaneous'>Miscellaneous</a></li>
 </ul>
+</table>
 
 <h2><span class="mw-headline" id="Command">Command</span></h2>
 <table
