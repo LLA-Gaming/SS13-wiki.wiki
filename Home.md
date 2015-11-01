@@ -2,7 +2,7 @@
 <table><td>
 <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/New-Players">New Players</a> <td>
 <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Rules">Rules</a> <td>
-<a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Space-Law">Space Law</a> <td>
+<a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Space-Law">SpaceLaw</a> <td>
 <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Jobs">Jobs</a> <td>
 <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Locations">Locations</a> <td>
 <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Gamemodes">Gamemodes</a> <td>
