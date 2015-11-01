@@ -252,7 +252,7 @@ Medical Doctor 	Heal people. Use your Sleeper or Cryo to heal people. Help the V
 </th></tr>
 </table>
 
-<span id="miscellaneous"><h2>Miscellaneous </span></h2>
+<span id="miscellaneous"><h2>Miscellaneous</span></h2>
 <table
 <tr>
 <th>Role
