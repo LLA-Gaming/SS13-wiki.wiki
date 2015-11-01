@@ -337,14 +337,14 @@ Tell security to notify you when a new prisoner arrives. Don't get notified. Be 
 <th>Easy
 </th></tr>
 <tr>
-<th>Shade<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/shade.png"></img>
+<th>Shade<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Shade.png"></img>
 </th>
 <td>Obey your master.
 </td>
 <th>Medium
 </th></tr>
 <tr>
-<th>Ghost<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/ghost2.png"></img>
+<th>Ghost<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Ghost2.png"></img>
 </th>
 <td>Talk to the other dead people. Complain about the living. Admin help. Omnighost. Watch ERP. Beg the admin to deploy a space ninja. 
 </td>
