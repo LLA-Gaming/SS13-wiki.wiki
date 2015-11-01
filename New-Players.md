@@ -1,4 +1,4 @@
-# Hello and welcome to Liberty Station 13
+## Hello and welcome to Liberty Station 13
 
 If you are a new player it would probably be wise to look over the following pages to get started
 
