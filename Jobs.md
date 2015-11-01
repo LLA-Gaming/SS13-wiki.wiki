@@ -1,6 +1,6 @@
 ### ATTENTION, DESCRIPTIONS NEED REWRITING TO BE MORE SERIOUS
 
-<table>
+<table><td>
 <h3> Table of contents </h3>
 <ul>
 <li><a href='#command'>Command</a></li>
@@ -12,7 +12,7 @@
 <li><a href='#service'>Service</a></li>
 <li><a href='#miscellaneous'>Miscellaneous</a></li>
 </ul>
-</table>
+</td></table>
 
 <span id="command"><h2>Command</span></h2>
 <table
