@@ -16,7 +16,7 @@
 <tr>
 <th>Head of Personnel<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_hop.png"></img>
 </th>
-<td><s>Manage</s> Ignore internal problems. Assign jobs, alter IDs, maintain records, give the <a href="/wiki/Clown" title="Clown">Clown</a> all-access, judge the unworthy <a href="/wiki/Assistant" title="Assistant">assistants</a>, flood the station with all-access clowns, be the hero the station <s>needs</s> deserves. Protect Ian or die trying!
+<td><s>Manage</s> Ignore internal problems. Assign jobs, alter IDs, maintain records, give the Clown all-access, judge the unworthy assistants, flood the station with all-access clowns, be the hero the station <s>needs</s> deserves. Protect Ian or die trying!
 </td>
 <th>Medium
 </th></tr></table>
