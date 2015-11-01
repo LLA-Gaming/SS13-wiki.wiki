@@ -11,6 +11,7 @@
 <li><a href='#supply'>Supply</a></li>
 <li><a href='#service'>Service</a></li>
 <li><a href='#miscellaneous'>Miscellaneous</a></li>
+<li><a href='#non-human'>Non-Human</a></li>
 </ul>
 </td></table>
 
@@ -303,5 +304,50 @@ Attempt to hold poetry readings. Host D&D games. Stalk people with your camera. 
 Tell security to notify you when a new prisoner arrives. Don't get notified. Be ignored and go to the bar. Become a drunken wreck and space yourself in frustration. 
 </td>
 <th>Easy
+</th></tr>
+</table>
+
+<span id="non-human"><h2>Non-Human</span></h2>
+<table
+<tr>
+<th>Role
+</th>
+<th>Desc</th>
+<th>Difficulty
+</th></tr>
+<tr>
+<th>AI<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/AI.gif"></img>
+</th>
+<td>Complain that you can't play this for a month. Follow your laws. Be the crew's bitch. Open doors. Malfunction. Get wiped for not letting the captain robust the clown. 
+</td>
+<th>Very Hard
+</th></tr>
+<tr>
+<th>Cyborg<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_borg.png"></img>
+</th>
+<td>Follow your laws and hope that you aren't blown up due to certain individuals. Forget to recharge. Forget completely that you're still somewhat human and do mindless repetitive tasks without emotion. 
+</td>
+<th>Hard
+</th></tr>
+<tr>
+<th>PAI<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Pai.png"></img>
+</th>
+<td>Be the friend someone has always wanted (if they bother downloading you). Whine in OOC because they didn't. Don't fill any of the fields except the name field.. 
+</td>
+<th>Easy
+</th></tr>
+<tr>
+<th>Shade<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/shade.png"></img>
+</th>
+<td>Obey your master.
+</td>
+<th>Medium
+</th></tr>
+<tr>
+<th>Ghost<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/ghost2.png"></img>
+</th>
+<td>Talk to the other dead people. Complain about the living. Admin help. Omnighost. Watch ERP. Beg the admin to deploy a space ninja. 
+</td>
+<th>N/A
 </th></tr>
 </table>
