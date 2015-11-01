@@ -183,7 +183,6 @@ Medical Doctor 	Heal people. Use your Sleeper or Cryo to heal people. Help the V
 </th></tr>
 </table>
 
-
 <span id="supply"><h2>Supply</span></h2>
 <table
 <tr>
@@ -212,5 +211,50 @@ Medical Doctor 	Heal people. Use your Sleeper or Cryo to heal people. Help the V
 <td>Mine rocks, try to mine monsters. Get science and robotics materials to get cool things. Go on a quest for the clown planet. Hit people with the pickaxe as if they were rocks monsters. Collapse in despair when the shuttle is called early. Collapse in general when monsters robust you. 
 </td>
 <th>Hard
+</th></tr>
+</table>
+
+<span id="service"><h2>Service</span></h2>
+<table
+<tr>
+<th>Role
+</th>
+<th>Desc</th>
+<th>Difficulty
+</th></tr>
+<tr>
+<th>Janitor<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_janitor.png"></img>
+</th>
+<td>Mop blood off the floor, then get arrested for creating a safety hazard. Get killed for your boots. Swear constantly. 
+</td>
+<th>Easy
+</th></tr>
+<tr>
+<th>Bartender<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_barman.png"></img>
+</th>
+<td>Mix cocktails, protect Pun Pun at all cost toss the monkey into disposals, dodge glasses being thrown at you, have your shotgun stolen and used against you. Let cargo borrow your shotgun in exchange for sawing it off for you. Act surprised when people start to die from drinking your "cocktails". 
+</td>
+<th>Easy
+</th></tr>
+<tr>
+<th>Chef<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_chef.png"></img>
+</th>
+<td>"Yur puurt thuur chiir-ken airn der bewl" - Cook delicious meals from spare meat in the morgue (Yum!), abduct Pun Pun at all costs and try to find out if it will blend. Be brutally murdered by your pet goat. 
+</td>
+<th>Easy
+</th></tr>
+<tr>
+<th>Bartender<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_barman.png"></img>
+</th>
+<td>Mix cocktails, protect Pun Pun at all cost toss the monkey into disposals, dodge glasses being thrown at you, have your shotgun stolen and used against you. Let cargo borrow your shotgun in exchange for sawing it off for you. Act surprised when people start to die from drinking your "cocktails". 
+</td>
+<th>Easy
+</th></tr>
+<tr>
+<th>Botanist<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_botanist.png"></img>
+</th>
+<td>Grow the good stuff grass, place it everywhere, man. Oversee the production of illegal drugs security gives fuckall about. Smoke weed dandy corn-cob pipes er'ryday. Allow hydroponics to become a horrifying farmhouse. 
+</td>
+<th>Medium
 </th></tr>
 </table>
