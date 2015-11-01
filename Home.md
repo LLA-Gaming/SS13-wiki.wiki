@@ -6,7 +6,7 @@
 <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Jobs">Jobs</a> <td>
 <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Locations">Locations</a> <td>
 <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Gamemodes">Gamemodes</a> <td>
-<a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Objects">Objects</a> <td>
+<a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Objects">Objects</a>
 </table>
 </center>
 <hr>
