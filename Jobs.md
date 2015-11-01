@@ -184,7 +184,7 @@ Medical Doctor 	Heal people. Use your Sleeper or Cryo to heal people. Help the V
 </table>
 
 
-<span id="engineering"><h2>Engineering</span></h2>
+<span id="supply"><h2>Supply</span></h2>
 <table
 <tr>
 <th>Role
@@ -193,7 +193,7 @@ Medical Doctor 	Heal people. Use your Sleeper or Cryo to heal people. Help the V
 <th>Difficulty
 </th></tr>
 <tr>
-<th>Chief Engineer<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_qm.png"></img>
+<th>Quartermaster<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_qm.png"></img>
 </th>
 <td>Order crates and make sure your slaves do their jobs. Be an extremely vulnerable target for the Revolution. Order guns and secede from the station. Order virus crates and release the contents. Force Lisa into sexual servitude with Ian. Pet Lisa. Trade an assistant a toolbelt, multitool, rubber gloves, and a welding hat if they steal Runtime. 
 </td>
