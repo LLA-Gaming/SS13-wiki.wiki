@@ -13,3 +13,5 @@
 
 <h2>Welcome</h2>
 Welcome to the Liberty Station wiki
+
+The goal of this wiki is to document most features of our Space Station 13 server. If you are new or old you can benefit from this information. Navigate along the top bar to reach specific pages.
