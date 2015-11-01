@@ -1,4 +1,6 @@
-### ATTENTION, DESCRIPTIONS NEED REWRITING TO BE MORE SERIOUS
+Todo:
+-Give perseus descriptions and icons
+-Rewrite all descriptions
 
 <table><td>
 <h3> Table of contents </h3>
