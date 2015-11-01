@@ -1,6 +1,6 @@
 Todo:
--Give perseus descriptions and icons
--Rewrite all descriptions
+* -Give perseus descriptions and icons
+* -Rewrite all descriptions
 
 <table><td>
 <h3> Table of contents </h3>
