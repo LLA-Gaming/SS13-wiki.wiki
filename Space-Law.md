@@ -1,1 +1,49 @@
-todo
+<h1><span>Space Law</span></h1>
+
+Space Law is a collection of rules and regulations enacted by Nanotrasen which has oversight through CentCom and is enforced by the Sec Officers on the station. Space Law applies to all ranks and positions on station, from the lowliest Assistant to the highest Captain, all are equal under the eyes of the Law and ultimately answer to her.
+
+The rules and regulations herein are not absolutes, instead they exist to serve mainly as guidelines for the law and order of the dynamic situations that exist for stations on the frontiers of space, as such some leeway is permitted.
+
+<h4>Interpretation of the Law</h4>
+<p style="padding-left: 30px;">A good working knowledge of Space Law is important for any person on the station. It can be the difference between a shiny pair of handcuffs and sipping Gargle Blasters in the bar. More in depth interpretations of space law are required for such positions as the Lawyer, Warden, HoP, and the HoS. While it is unlikely that the officers will listen particularly closely to your protestations, it may be enough to lighten your sentence and avoid ill treatment by security.</p>
+<p style="padding-left: 30px;">For certain crimes, the accused's intent is important. The difference between Assault and Attempted Murder can be very hard to ascertain, and, when in doubt, you should default to the less serious crime. It is important to note though, that Assault and Attempted Murder are mutually exclusive. You cannot be charged with Assault and Attempted Murder from the same crime as the intent of each is different. Likewise, 'Assault With a Deadly Weapon' and 'Assaulting an Officer' are also crimes that exclude others. Pay careful attention to the requirements of each law and select the one that best fits the crime when deciding sentence.</p>
+<p style="padding-left: 30px;">In the case of violent crimes (Assault, Manslaughter, Attempted Murder and Murder), and theft (Petty Theft, Pick-Pocketing, Theft, and Grand Theft) take only the most severe.</p>
+<p style="padding-left: 30px;">A single incident has a single sentence, so if, for instance, the prisoner took three items off of someone, this is a single count of pick-pocketing, if they pick-pocketed two people this would be two separate counts of pick-pocketing, and so on.</p>
+<p style="padding-left: 30px;">Aiding a criminal makes you an accomplice; you can be charged with the same crime as the person you aided.</p>
+<h4><span></span>Brig Procedures</h4>
+<p style="padding-left: 30px;">Standard Operational Procedures for brigging are as follows:</p>
+<ol>
+<li><span>Take the prisoner to the brig and inform the Warden of their crimes so their Security Record may be updated.</span></li>
+<li><span>Take the prisoner to a brig cell, set the time and activate the timer.</span></li>
+<li><span>Enter the cell with the prisoner in tow, open the cell locker and hold the prisoner over it.</span></li>
+<li><span>Empty their pockets and remove their gloves, backpacks, tool belt, gas masks, and any flash resistant equipment such as Sunglasses, Welding Masks/Goggles, Space Helmets, etc.</span></li>
+<li><span>Buckle the prisoner to the bed.</span></li>
+<li><span>Search the items removed and be sure to check the internals box in their backpack.</span></li>
+<li><span>Confiscate any contraband and/or stolen items, as well as any tools that may be used for future crimes. </span></li>
+<li><span>These are to be placed in evidence, </span><strong>not left on the brig floor or your personal use</strong><span>, until they can be returned to their rightful owners.</span></li>
+<li><span>Close the locker and </span><strong>lock it</strong><span>.</span></li>
+<li><span>Flash the prisoner, remove their cuffs, pick up the cuffs then leave the cell.</span></li>
+<li><span>Modify their brig sentence for additional offences or good behavior, if applicable.</span></li>
+</ol>
+<p style="padding-left: 30px;"><strong>Do</strong> <em>NOT</em> <strong>fully strip the prisoner unless they have earned a permanent sentence.</strong><br />In the event of a sentence exceeding the 10 minute limit of the timer inform the Warden so he may add the rest of the time later.</p>
+<p style="padding-left: 30px;">In the instance of prisoners that have earned Labor Camp duty, you must dress them in orange overalls and assign them targets, based on their sentence, by getting a prison ID, putting it in a Prisoner Management Console, assigning their quota (conversion rate of 100 points per minute otherwise served in the brig) and then giving them the ID as you ship them to the Labor Camp. There are more details on this procedure at Labor Camp.</p>
+<p style="padding-left: 30px;">In the instances of prisoners that have earned permanent detention it is the duty, under normal circumstances, of the Warden or Head of Security to process these prisoners. <br />Permanent Prisoners are to be completely stripped of their belongings, which are to be held in either evidence or a prison locker. <br />The prisoner is to be dressed in an Orange Prison Jumpsuit and Shoes, which are found in the prison lockers.<br />Permanent Prisoners are not permitted to possess any personal belongings whilst they are incarcerated in the Prison Wing. The Labor Camp can also be used to hold Permanent Prisoners. Simply do not issue a prisoner ID when transferring them to the camp.</p>
+<h4><span></span>Legal Representation and Trials</h4>
+<p style="padding-left: 30px;">Prisoners are permitted to seek legal representation however you are under no obligation to provide or allow this.</p>
+<p style="padding-left: 30px;">Lawyers, and by extension the Head of Personnel, exist to serve as a guiding hand and the voice of reason within the judicial process, however they have zero authority over the brig, security personnel, prisoners, or sentencing. <br />The Lawyer's security headset is a privilege not a right. Security personnel are under no requirement to listen to them and security channel abuse is to result in that privilege being revoked. <br />If the lawyer continuously acts as a disruptive influence Security are fully permitted to confiscate their access, remove them from the brig and bar their future access to it.</p>
+<p style="padding-left: 30px;">In instances where a conflict of opinion arises over the sentence of a prisoner the chain of command <strong>must</strong> be followed. This goes, from top to bottom: Captain &gt; Head of Security &gt; Warden &gt; Sec Officer / Detective.</p>
+<p style="padding-left: 30px;">Trials are not to be performed for Timed Sentences. This is mainly for the benefit of the accused as trials will often run many times the length of the actual sentence. <br />Trials may be performed for Capital Crimes and Permanent Detention, however there is no requirement to hold them. Forensic Evidence, Witness Testimony, or Confessions are all that is required for the Head of Security, Warden or Captain to authorize their sentence.<br />In cases where the Death Penalty is desired but the Captain or Acting-Captain is unable or unwilling to authorize the execution a trial <strong>is required</strong> to authorize the death penalty.</p>
+<h4><span></span>Use of Deadly Force</h4>
+<p style="padding-left: 30px;">As a member of the stations Security force you are one of the best armed and protected people on the station, equipped with the almost latest in non-lethal take down technology.<br />It is for this reason that the situations that warrant the use of Deadly Force are few and far between, in the grand majority of circumstances you will be expected to use your stun weapons, which indeed are many times more effective than lethal options, to diffuse a situation.</p>
+<p style="padding-left: 30px;">However there are certain circumstances where deadly force is permissible:</p>
+<ul>
+<li><strong>Code Red Situation</strong><span> - situations which would warrant a Code Red, such as: full blown mutinies, hostile boarding parties, and Space Wizards automatically authorize lethal force. </span></li>
+<li><span>Note: The Alert Status is not required to be elevated to Code Red as in most of these scenarios the Chain of Command will be too damaged or otherwise occupied to raise the Alert Level.</span></li>
+<li><strong>Non-Lethal Weapons Ineffective</strong><span> - certain targets are impervious to NLWs, such as Mechs, Xenomorphs, Borgs, and Hulks. Lethal force may be used against these targets if they prove hostile.</span></li>
+<li><strong>Severe Personal Risk</strong><span> - sometimes getting close enough to a target to slap the cuffs on will create significant personal risk to the Officer. Deadly force from range is recommended to subdue Wizards and Changelings. </span></li>
+<li><span>Criminals in hostile environments such as space, fire, or plasma leaks also fall into this category, as do criminals believed to be in possession of high explosives. Ranged lethal force is the only reasonable option in these conditions.</span></li>
+<li><strong>Armed and Dangerous</strong><span> - if a suspect is in possession of weapons, including stun weapons, and you have reasonable suspicion that they will use these against you, lethal force is permitted. Although in the majority of cases it is still preferable to attempt to detain them non-lethally. </span></li>
+<li><span style="text-decoration: underline;">Note: Unauthorised personnel in the armory are considered by default to be Armed and Dangerous, maximum force is permitted to subdue such targets.</span></li>
+<li><strong>Multiple Hostiles</strong><span> - it can be extremely difficult to detain multiple hostiles. </span><strong>As a last resort</strong><span> if you are being mobbed you may deploy your baton in a harmful manner to thin the crowd. Generally it is better to retreat and regroup than stand your ground.</span></li>
+</ul>
+<p style="padding-left: 30px;">Additionally, in the event of an attempted prison break, the Warden and Head of Security may fire lasers through the glass. They are expected to first fire a few warning shots before unloading their weapon into the target.</p>
