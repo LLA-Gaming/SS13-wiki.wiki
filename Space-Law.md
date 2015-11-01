@@ -1,3 +1,19 @@
+<table><td>
+<h3> Table of contents </h3>
+<ul>
+<li><a href='#intro'>Introduction</a></li>
+<li><a href='#interpret'>Interpretation of the Law</a></li>
+<li><a href='#brig'>Brig Procedures</a></li>
+<li><a href='#legal'>Legal Representation and Trials</a></li>
+<li><a href='#deadly'>Use of Deadly Force</a></li>
+<li><a href='#minor'>Minor Crimes</a></li>
+<li><a href='#medium'>Medium Crimes</a></li>
+<li><a href='#major'>Major Crimes</a></li>
+<li><a href='#capital'>Capital Crimes</a></li>
+</ul>
+</td></table>
+
+
 <h1><span>Space Law</span></h1>
 
 Space Law is a collection of rules and regulations enacted by Nanotrasen which has oversight through CentCom and is enforced by the Sec Officers on the station. Space Law applies to all ranks and positions on station, from the lowliest Assistant to the highest Captain, all are equal under the eyes of the Law and ultimately answer to her.
