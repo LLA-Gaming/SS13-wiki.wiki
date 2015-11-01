@@ -12,6 +12,7 @@
 <li><a href='#service'>Service</a></li>
 <li><a href='#miscellaneous'>Miscellaneous</a></li>
 <li><a href='#non-human'>Non-Human</a></li>
+<li><a href='#perseus'>Perseus</a></li>
 </ul>
 </td></table>
 
@@ -351,3 +352,26 @@ Tell security to notify you when a new prisoner arrives. Don't get notified. Be 
 <th>N/A
 </th></tr>
 </table>
+
+<span id="perseus"><h2>Perseus</span></h2>
+<table
+<tr>
+<th>Role
+</th>
+<th>Desc</th>
+<th>Difficulty
+</th></tr>
+<tr>
+<th>Perseus Security Commander
+</th>
+<td>todo
+</td>
+<th>Very Hard
+</th></tr>
+<tr>
+<th>Perseus Security Enforcer
+</th>
+<td>todo
+</td>
+<th>Very Hard
+</th></tr></table>
