@@ -1,18 +1,5 @@
 <center><img src="http://www.llagaming.net/forums/styles/animate/xenforo/logo.png">
 </center>
-<table><td>
-### Contents
-* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/New-Players">New Players</a>
-* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Rules">Rules</a>
-* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Space-Law">Space Law</a>
-* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Jobs">Jobs</a>
-* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Locations">Locations</a>
-* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Gamemodes">Gamemodes</a>
-* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Objects">Objects</a>
-* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guides">Guides</a>
-</table></td>
-<hr>
-
 <h2>Welcome</h2>
 Welcome to the Liberty Station wiki
 
