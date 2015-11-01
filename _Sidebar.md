@@ -1,3 +1,4 @@
+* [Front Page](https://github.com/LLA-Gaming/SS13-wiki/wiki)
 * [New Players](https://github.com/LLA-Gaming/SS13-wiki/wiki/New-Players)
 * [Rules](https://github.com/LLA-Gaming/SS13-wiki/wiki/Rules)
 * [Jobs](https://github.com/LLA-Gaming/SS13-wiki/wiki/Jobs)
