@@ -1,5 +1,4 @@
-<p><tt><em>Penned by Nanotrasen.</em></tt> </p>
-<h1><span>Space Law</span></h1>
+<h1><span><a>Space Law</a></span></h1>
 <p>Space Law is a collection of rules and regulations enacted by Nanotrasen which has oversight through CentCom and is enforced by the Sec Officers on the station. Space Law applies to all ranks and positions on station, from the lowliest Assistant to the highest Captain, all are equal under the eyes of the Law and ultimately answer to her.</p>
 <p>The rules and regulations herein are not absolutes, instead they exist to serve mainly as guidelines for the law and order of the dynamic situations that exist for stations on the frontiers of space, as such some leeway is permitted.</p>
 <center>
@@ -8,35 +7,35 @@
 <tr>
 <th rowspan="11" valign="top" width="300">
 <h3>Space Law</h3>
-<p>1)Interpretation of the Law</p>
-<p>2)Brig Procedures</p>
-<p>3)Legal Representation and Trials</p>
-<p>4)Use of Deadly Force</p>
-<p>5)Modifiers &amp; Special Situations</p>
+<p>1)<a href="#1">Interpretation of the Law</a></p>
+<p>2)<a href="#2">Brig Procedures</a></p>
+<p>3)<a href="#3">Legal Representation and Trials</a></p>
+<p>4)<a href="#4">Use of Deadly Force</a></p>
+<p>5)<a href="#9">Modifiers &amp; Special Situations</a></p>
 </th>
 <th style="background-color: #ffee55;" valign="top" width="200">
 <h3>Minor Crimes</h3>
-<font size="2">101) Resisting Arrest</font><br /><font size="2">104) Possession, Drugs</font><br /><font size="2">106) Indecent Exposure</font><br /><font size="2">107) Vandalism</font><br /><font size="2">109) Trespass</font></th>
+<font size="2"><a href="#Resisting Arrest">101) Resisting Arrest</a></font><br /><font size="2"><a href="#Possession, Drugs">104) Possession, Drugs</a></font><br /><font size="2"><a href="#Indecent Exposure">106) Indecent Exposure</a></font><br /><font size="2"><a href="#Vandalism">107) Vandalism</a></font><br /><font size="2"><a href="#Trespass">109) Trespass</a></font></th>
 <th style="background-color: #ffaa55;" valign="top" width="200">
 <h3>Medium Crimes</h3>
-<font size="2">201) Assault</font><br /><font size="2">202) Pick-Pocketing</font><br /><font size="2">203) Narcotics Distribution</font><br /><font size="2">204) Possession, Weapons</font><br /><font size="2">206) Rioting</font><br /><font size="2">207) Creating a Workplace Hazard</font><br /><font size="2">208) Petty Theft</font><br /><font size="2">210) Breaking and Entry</font><br /><font size="2">211) Insubordination</font></th>
+<font size="2"><a href="#Assault">201) Assault</a></font><br /><font size="2"><a href="#Pick-Pocketing">202) Pick-Pocketing</a></font><br /><font size="2"><a href="#Narcotics Distribution">203) Narcotics Distribution</a></font><br /><font size="2"><a href="#Possession, Weapons">204) Possession, Weapons</a></font><br /><font size="2"><a href="#Rioting">206) Rioting</a></font><br /><font size="2"><a href="#Creating a Workplace Hazard">207) Creating a Workplace Hazard</a></font><br /><font size="2"><a href="#Petty Theft">208) Petty Theft</a></font><br /><font size="2"><a href="#Breaking and Entry">210) Breaking and Entry</a></font><br /><font size="2"><a href="#Insubordination">211) Insubordination</a></font></th>
 <th style="background-color: #ff6655;" valign="top" width="200">
 <h3>Major Crimes</h3>
-<font size="2">301) Assault With a Deadly Weapon</font><br /><font size="2">302) Assault of an Officer</font><br /><font size="2">303) Manslaughter</font><br /><font size="2">304) Possession, Restricted Weapons</font><br /><font size="2">305) Possession, Explosives</font><br /><font size="2">306) Inciting a Riot</font><br /><font size="2">307) Sabotage</font><br /><font size="2">308) Theft</font><br /><font size="2">309) Major Trespass</font><br /><font size="2">310) Breaking and Entry, Restricted Area</font><br /><font size="2">311) Dereliction of Duty</font></th>
+<font size="2"><a href="#Assault With a Deadly Weapon">301) Assault With a Deadly Weapon</a></font><br /><font size="2"><a href="#Assault of an Officer">302) Assault of an Officer</a></font><br /><font size="2"><a href="#Manslaughter">303) Manslaughter</a></font><br /><font size="2"><a href="#Possession, Restricted Weapons">304) Possession, Restricted Weapons</a></font><br /><font size="2"><a href="#Possession, Explosives">305) Possession, Explosives</a></font><br /><font size="2"><a href="#Inciting a Riot">306) Inciting a Riot</a></font><br /><font size="2"><a href="#Sabotage">307) Sabotage</a></font><br /><font size="2"><a href="#Theft">308) Theft</a></font><br /><font size="2"><a href="#Major Trespass">309) Major Trespass</a></font><br /><font size="2"><a href="#Breaking and Entry, Restricted Area">310) Breaking and Entry, Restricted Area</a></font><br /><font size="2"><a href="#Dereliction of Duty">311) Dereliction of Duty</a></font></th>
 <th style="background-color: white;" valign="top" width="200">
 <h3>Capital Crimes</h3>
-<font size="2">401) Murder</font><br /><font size="2">402) Sexual Assault</font><br /><font size="2">403) Attempted Murder</font><br /><font size="2">406) Mutiny</font><br /><font size="2">407) Grand Sabotage</font><br /><font size="2">408) Grand Theft</font><br /><font size="2">411) Enemy of the Corporation</font></th>
+<font size="2"><a href="#Murder">401) Murder</a></font><br /><font size="2"><a href="#Sexual Assault">402) Sexual Assault</a></font><br /><font size="2"><a href="#Attempted Murder">403) Attempted Murder</a></font><br /><font size="2"><a href="#Mutiny">406) Mutiny</a></font><br /><font size="2"><a href="#Grand Sabotage">407) Grand Sabotage</a></font><br /><font size="2"><a href="#Grand Theft">408) Grand Theft</a></font><br /><font size="2"><a href="#Enemy of the Corporation">411) Enemy of the Corporation</a></font></th>
 </tr>
 </tbody>
 </table>
 </center>
-<h4><span></span>Interpretation of the Law</h4>
+<h4><a><span></span></a><a>Interpretation of the Law</a></h4>
 <p style="padding-left: 30px;">A good working knowledge of Space Law is important for any person on the station. It can be the difference between a shiny pair of handcuffs and sipping Gargle Blasters in the bar. More in depth interpretations of space law are required for such positions as the Lawyer, Warden, HoP, and the HoS. While it is unlikely that the officers will listen particularly closely to your protestations, it may be enough to lighten your sentence and avoid ill treatment by security.</p>
 <p style="padding-left: 30px;">For certain crimes, the accused's intent is important. The difference between Assault and Attempted Murder can be very hard to ascertain, and, when in doubt, you should default to the less serious crime. It is important to note though, that Assault and Attempted Murder are mutually exclusive. You cannot be charged with Assault and Attempted Murder from the same crime as the intent of each is different. Likewise, 'Assault With a Deadly Weapon' and 'Assaulting an Officer' are also crimes that exclude others. Pay careful attention to the requirements of each law and select the one that best fits the crime when deciding sentence.</p>
 <p style="padding-left: 30px;">In the case of violent crimes (Assault, Manslaughter, Attempted Murder and Murder), and theft (Petty Theft, Pick-Pocketing, Theft, and Grand Theft) take only the most severe.</p>
 <p style="padding-left: 30px;">A single incident has a single sentence, so if, for instance, the prisoner took three items off of someone, this is a single count of pick-pocketing, if they pick-pocketed two people this would be two separate counts of pick-pocketing, and so on.</p>
 <p style="padding-left: 30px;">Aiding a criminal makes you an accomplice; you can be charged with the same crime as the person you aided.</p>
-<h4><span></span>Brig Procedures</h4>
+<h4><a><span></span></a><a>Brig Procedures</a></h4>
 <p style="padding-left: 30px;">Standard Operational Procedures for brigging are as follows:</p>
 <ol>
 <li><span>Take the prisoner to the brig and inform the Warden of their crimes so their Security Record may be updated.</span></li>
@@ -54,12 +53,12 @@
 <p style="padding-left: 30px;"><strong>Do</strong> <em>NOT</em> <strong>fully strip the prisoner unless they have earned a permanent sentence.</strong><br />In the event of a sentence exceeding the 10 minute limit of the timer inform the Warden so he may add the rest of the time later.</p>
 <p style="padding-left: 30px;">In the instance of prisoners that have earned Labor Camp duty, you must dress them in orange overalls and assign them targets, based on their sentence, by getting a prison ID, putting it in a Prisoner Management Console, assigning their quota (conversion rate of 100 points per minute otherwise served in the brig) and then giving them the ID as you ship them to the Labor Camp. There are more details on this procedure at Labor Camp.</p>
 <p style="padding-left: 30px;">In the instances of prisoners that have earned permanent detention it is the duty, under normal circumstances, of the Warden or Head of Security to process these prisoners. <br />Permanent Prisoners are to be completely stripped of their belongings, which are to be held in either evidence or a prison locker. <br />The prisoner is to be dressed in an Orange Prison Jumpsuit and Shoes, which are found in the prison lockers.<br />Permanent Prisoners are not permitted to possess any personal belongings whilst they are incarcerated in the Prison Wing. The Labor Camp can also be used to hold Permanent Prisoners. Simply do not issue a prisoner ID when transferring them to the camp.</p>
-<h4><span></span>Legal Representation and Trials</h4>
+<h4><a><span></span></a><a>Legal Representation and Trials</a></h4>
 <p style="padding-left: 30px;">Prisoners are permitted to seek legal representation however you are under no obligation to provide or allow this.</p>
 <p style="padding-left: 30px;">Lawyers, and by extension the Head of Personnel, exist to serve as a guiding hand and the voice of reason within the judicial process, however they have zero authority over the brig, security personnel, prisoners, or sentencing. <br />The Lawyer's security headset is a privilege not a right. Security personnel are under no requirement to listen to them and security channel abuse is to result in that privilege being revoked. <br />If the lawyer continuously acts as a disruptive influence Security are fully permitted to confiscate their access, remove them from the brig and bar their future access to it.</p>
 <p style="padding-left: 30px;">In instances where a conflict of opinion arises over the sentence of a prisoner the chain of command <strong>must</strong> be followed. This goes, from top to bottom: Captain &gt; Head of Security &gt; Warden &gt; Sec Officer / Detective.</p>
 <p style="padding-left: 30px;">Trials are not to be performed for Timed Sentences. This is mainly for the benefit of the accused as trials will often run many times the length of the actual sentence. <br />Trials may be performed for Capital Crimes and Permanent Detention, however there is no requirement to hold them. Forensic Evidence, Witness Testimony, or Confessions are all that is required for the Head of Security, Warden or Captain to authorize their sentence.<br />In cases where the Death Penalty is desired but the Captain or Acting-Captain is unable or unwilling to authorize the execution a trial <strong>is required</strong> to authorize the death penalty.</p>
-<h4><span></span>Use of Deadly Force</h4>
+<h4><a><span></span></a><a>Use of Deadly Force</a></h4>
 <p style="padding-left: 30px;">As a member of the stations Security force you are one of the best armed and protected people on the station, equipped with the almost latest in non-lethal take down technology.<br />It is for this reason that the situations that warrant the use of Deadly Force are few and far between, in the grand majority of circumstances you will be expected to use your stun weapons, which indeed are many times more effective than lethal options, to diffuse a situation.</p>
 <p style="padding-left: 30px;">However there are certain circumstances where deadly force is permissible:</p>
 <ul>
@@ -73,8 +72,8 @@
 <li><strong>Multiple Hostiles</strong><span> - it can be extremely difficult to detain multiple hostiles. </span><strong>As a last resort</strong><span> if you are being mobbed you may deploy your baton in a harmful manner to thin the crowd. Generally it is better to retreat and regroup than stand your ground.</span></li>
 </ul>
 <p style="padding-left: 30px;">Additionally, in the event of an attempted prison break, the Warden and Head of Security may fire lasers through the glass. They are expected to first fire a few warning shots before unloading their weapon into the target.</p>
-<center>
-<h3>Minor Crimes</h3>
+<center><a> </a>
+<h3><a></a><a>Minor Crimes </a></h3>
 <p>All of these crimes carry a 1 minute sentence.</p>
 <table cellspacing="0" width="825" border="1">
 <tbody>
@@ -116,7 +115,7 @@
 </tr>
 </tbody>
 </table>
-<h3>Medium Crimes</h3>
+<h3><a></a><a>Medium Crimes </a></h3>
 <p>All of these crimes carry a 2 minute sentence or a 100 point target at the Labor Camp, optional for the suspect you are arresting.</p>
 <table cellspacing="0" width="825" border="1">
 <tbody>
@@ -182,7 +181,7 @@
 </tr>
 </tbody>
 </table>
-<h3>Major Crimes</h3>
+<h3><a></a><a>Major Crimes </a></h3>
 <p>These crimes carry a service at the Labor Camp, with a 250 point target or a five minute brig sentence.</p>
 <table cellspacing="0" width="825" border="1">
 <tbody>
@@ -260,8 +259,8 @@
 </tr>
 </tbody>
 </table>
-<h3>Capital Crimes</h3>
-<p>These crimes can result in Execution, Permanent Prison Time, Permanent Labor Camp Time, or Cyborgization. <br />Only the Captain, HoS, and Warden can authorize a Permanent Sentence. <br />Only the Captain can authorize an Execution or Forced Cyborgization. </p>
+<h3><a></a><a>Capital Crimes</a></h3>
+<p>These crimes can result in Execution, Permanent Prison Time, Permanent Labor Camp Time, or Cyborgization. <br />Only the Captain, HoS, and Warden can authorize a Permanent Sentence. <br />Only the Captain can authorize an Execution or Forced Cyborgization.</p>
 <table cellspacing="0" width="825" border="1">
 <tbody>
 <tr>
@@ -314,7 +313,7 @@
 </tr>
 </tbody>
 </table>
-<h3>Modifiers &amp; Special Situations</h3>
+<h3><a></a><a>Modifiers &amp; Special Situations </a></h3>
 <table cellspacing="0" width="825" border="1">
 <tbody>
 <tr>
@@ -375,3 +374,4 @@
 </tbody>
 </table>
 </center>
+<p></p>
