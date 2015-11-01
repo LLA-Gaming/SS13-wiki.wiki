@@ -1,5 +1,17 @@
 ### ATTENTION, DESCRIPTIONS NEED REWRITING TO BE MORE SERIOUS
 
+<h3> Table of contents </h3>
+<ul>
+<li><a href='#Command'>Command</a></li>
+<li><a href='#Security'>Security</a></li>
+<li><a href='#Engineering'>Engineering</a></li>
+<li><a href='#Science'>Science</a></li>
+<li><a href='#Medical'>Medical</a></li>
+<li><a href='#Supply'>Supply</a></li>
+<li><a href='#Service'>Service</a></li>
+<li><a href='#Miscellaneous'>Miscellaneous</a></li>
+</ul>
+
 <h2><span class="mw-headline" id="Command">Command</span></h2>
 <table
 <tr>
@@ -61,7 +73,7 @@
 <th>Medium
 </th></tr></table>
 
-<h2><span class="mw-headline" id="Security">Engineering</span></h2>
+<h2><span class="mw-headline" id="Engineering">Engineering</span></h2>
 <table
 <tr>
 <th>Role
@@ -92,7 +104,7 @@
 </th></tr>
 </table>
 
-<h2><span class="mw-headline" id="Security">Science</span></h2>
+<h2><span class="mw-headline" id="Science">Science</span></h2>
 <table
 <tr>
 <th>Role
@@ -123,7 +135,7 @@
 </th></tr>
 </table>
 
-<h2><span class="mw-headline" id="Security">Medical</span></h2>
+<h2><span class="mw-headline" id="Medical">Medical</span></h2>
 <table
 <tr>
 <th>Role
