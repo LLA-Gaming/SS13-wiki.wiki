@@ -182,3 +182,35 @@ Medical Doctor 	Heal people. Use your Sleeper or Cryo to heal people. Help the V
 <th>Medium
 </th></tr>
 </table>
+
+
+<span id="engineering"><h2>Engineering</span></h2>
+<table
+<tr>
+<th>Role
+</th>
+<th>Desc</th>
+<th>Difficulty
+</th></tr>
+<tr>
+<th>Chief Engineer<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_qm.png"></img>
+</th>
+<td>Order crates and make sure your slaves do their jobs. Be an extremely vulnerable target for the Revolution. Order guns and secede from the station. Order virus crates and release the contents. Force Lisa into sexual servitude with Ian. Pet Lisa. Trade an assistant a toolbelt, multitool, rubber gloves, and a welding hat if they steal Runtime. 
+</td>
+<th>Medium
+</th></tr>
+<tr>
+<th>Cargo Technician<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_cargo.png"></img>
+</th>
+<td>Push dem crates. Promote shorts as they are comfy and easy to wear. Steal emitters cargo in general. Give the MULEs a thirst for human blood. Whine because Security arrested you for ordering guns. 
+</td>
+<th>Easy
+</th></tr>
+<tr>
+<th>Shaft Miner<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_shaft.png"></img>
+</th>
+<td>Mine rocks, try to mine monsters. Get science and robotics materials to get cool things. Go on a quest for the clown planet. Hit people with the pickaxe as if they were rocks monsters. Collapse in despair when the shuttle is called early. Collapse in general when monsters robust you. 
+</td>
+<th>Hard
+</th></tr>
+</table>
