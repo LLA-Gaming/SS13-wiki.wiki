@@ -49,71 +49,305 @@ The rules and regulations herein are not absolutes, instead they exist to serve 
 <p style="padding-left: 30px;">Additionally, in the event of an attempted prison break, the Warden and Head of Security may fire lasers through the glass. They are expected to first fire a few warning shots before unloading their weapon into the target.</p>
 
 <hr>
-Minor Crimes 
-All of these crimes carry a 1 minute sentence. 
-
-Code  Crime  Description  Notes  
-101  Resisting Arrest  To not cooperate with an officer who attempts a proper arrest.  Follow proper arrest procedure and have a legitimate cause to arrest in the first place before you brig a suspect for this. Suspects who scream bloody murder while being arrested are not cooperating.  
-104  Possession, Drugs  To possess space drugs or other narcotics by unauthorised personnel.  Botanists and MedSci staff are authorised to possess drugs for purposes of their jobs and are not subject to this law so long as they are not distributing or using them for profit or recreation.  
-106  Indecent Exposure  To be intentionally and publicly unclothed.  Running around the station naked. The mutual degradation of chasing a naked man down while he screams rape is only worth it on slow shifts.  
-107  Vandalism  To deliberately damage the station without malicious intent.  Sentence depends on quantity of property damaged.  
-109  Trespass  To be in an area which a person does not have access to. This counts for general areas of the ship, and trespass in restricted areas is a more serious crime.  Remember that people can either break in, sneak in, or be let in. Always check that the suspect wasn't let in to do a job by someone with access, or were given access on their ID. Trespassing and theft are often committed together; both sentences should be applied.  
-
-Medium Crimes 
-All of these crimes carry a 2 minute sentence or a 100 point target at the Labor Camp, optional for the suspect you are arresting. 
-
-Code  Crime  Description  Notes  
-201  Assault  To use physical force against someone without the apparent intent to kill them.  Depending on the amount and kind of force used, severe instances should be elevated to attempted manslaughter or even murder. Assaults with deadly weapons are a higher crime.  
-202  Pick-Pocketing  To steal items from another's person.  Remember to take the stolen items from the person and arrange for their return. Stealing an ID is the most common and most serious form of pick-pocketing.  
-203  Narcotics Distribution  To distribute narcotics and other controlled substances.  Forcing or tricking someone to consume substances such as space drugs is assault.  
-204  Possession, Weapons  To be in possession of a dangerous item that is not part of their job role.  Items capable of a high level of damage, such as saws, axes, and hatchets fit into this category. Do remember that if it is an item that is part of their job they are permitted to carry it.  
-206  Rioting  To partake in an unauthorised and disruptive assembly of crewmen that refuse to disperse.  It is required to order the crowd to disperse, failure to disperse is the crime not the assembly. Any crimes committed during the riot are considered separate offences.  
-207  Creating a Workplace Hazard  To endanger the crew or station through negligent or irresponsible, but not deliberately malicious, actions.  Good examples of this crime involves accidentally causing a plasma leak, slipping hazard, accidently electrifying doors, breaking windows to space, or Security personnel not keeping their equipment secure.  
-208  Petty Theft  To take items from areas one does not have access to or to take items belonging to others or the station as a whole.  Keeping items which are in short supply where they belong is what is important here. A doctor who takes all the surgical tools and hides them still commits theft, even though he had access.  
-210  Breaking and Entry  Forced entry to areas where the subject does not have access to. This counts for general areas, and breaking into restricted areas is a more serious crime.  Crew can still be charged with breaking & entry even if they do not enter the area themselves.  
-211  Insubordination  To disobey a lawful direct order from one's superior officer.  Charge issued by a head of staff to one of their direct subordinates. The person is usually demoted instead of incarcerated. Security is expected to assist the head in carrying out the demotion.  
-
-Major Crimes 
-These crimes carry a service at the Labor Camp, with a 250 point target or a five minute brig sentence. 
-
-Code  Crime  Description  Notes  
-301  Assault With a Deadly Weapon  To use physical force, through a deadly weapon, against someone without the apparent intent to kill them.  Any variety of tools, chemicals or even construction materials can inflict serious injury in short order. If the victim was especially brutalized, consider charging them with attempted murder.  
-302  Assault of an Officer  To use physical force against a Department Head or member of Security without the apparent intent to kill them.  Criminals who attempt to disarm or grab officers while fleeing are guilty of this, even if bare handed. Officers should refrain from using lethal means to subdue the criminal if possible.  
-303  Manslaughter  To unintentionally kill someone through negligent, but not malicious, actions.  Intent is important. Accidental deaths caused by negligent actions, such as creating workplace hazards (e.g. gas leaks), tampering with equipment, excessive force, and confinement in unsafe conditions are examples of Manslaughter.  
-304  Possession, Restricted Weapons  To be in possession of a restricted weapon without prior authorisation, such as: Guns, Batons, Flashes, Grenades, etc.  Any item that can cause severe bodily harm or incapacitate for a significant time. The following personnel have unrestricted license to carry weapons and firearms: Captain, HoP, all Security Personnel.The Barman is permitted his double barrel shotgun loaded with beanbag rounds. Only the Captain and HoS can issue weapon permits.  
-305  Possession, Explosives  To be in possession of an explosive device.  Scientists and Miners are permitted to possess explosives only whilst transporting them to the mining asteroid, otherwise their experimental bombs must remain within the Science department.  
-306  Inciting a Riot  To attempt to stir the crew into a riot  Additionally to the brig time the offender will also have restrictions placed on their radio traffic and be implanted with a tracking implant. For second offences or outright instigating violent uprisings consider charging with Mutiny.  
-307  Sabotage  To hinder the work of the crew or station through malicious actions.  Deliberately releasing N2O, bolting doors, disabling the power network, and constructing barricades are but some of many means of sabotage. For more violent forms, see Grand Sabotage.  
-308  Theft  To steal restricted or dangerous items  Weapons fall into this category, as do valuable items that are in limited supply such as insulated gloves, spacesuits, and jetpacks. Note that Cargo breaking open crates to illegally arm and armor themselves are guilty of theft.  
-309  Major Trespass  Being in a restricted area without prior authorisation. This includes any Security Area, Command area (including EVA), the Engine Room, Atmos, or Toxins Research.  Being in a very high security area, such as the armoury or the Captain's Quarters, is a more serious crime, and warrants a time of 10 minutes with a possible permabrigging if intent is believed to be malicious.  
-310  Breaking and Entry, Restricted Area  This is breaking into any Security area, Command area (Bridge, EVA, Captains Quarters, Teleporter, etc.), the Engine Room, Atmos, or Toxins research.  As a major crime sentences start at 5 minutes, but can be extended if security believes break in was for attempted Grand Theft or attempted Grand Sabotage (yellow gloves don't count as grand theft).  
-311  Dereliction of Duty  To willfully abandon an obligation that is critical to the station's continued operation.  A demotion is often included in the sentence. Emphasis on the word critical: An officer taking a break is not dereliction in of itself. An officer taking a break knowing that operatives are shooting up the Captain is. Engineers who do not secure a power source at the start of the shift and heads of staff who abandon the station can also be charged.  
-
-Capital Crimes
-These crimes can result in Execution, Permanent Prison Time, Permanent Labor Camp Time, or Cyborgization. 
-Only the Captain, HoS, and Warden can authorize a Permanent Sentence. 
-Only the Captain can authorize an Execution or Forced Cyborgization. 
-
-
-Code  Crime  Description  Notes  
-401  Murder  To maliciously kill someone.  Punishment should fit the nature of both the crime and the criminal. Murder committed by temporary emotional distress, such as fear or anger, warrants lower punishments. Cyborg candidates must have brains fit to obey relevant laws. Life imprisonment is the most humane option for the insane who might malfunction as cyborgs. Unauthorised executions are classed as Murder.  
-402  Sexual Assault  To assault someone sexually  Involentary sexual contact that occurs through the actors use of force or the victim's incapacitation.  
-403  Attempted Murder  To use physical force against a person until that person is in a critical state with the apparent intent to kill them.  Remember, if a person attempts to render first aid after the victim falls into a critical state they may not have intend to kill them  
-406  Mutiny  To act individually, or as a group, to overthrow or subvert the established Chain of Command without lawful and legitimate cause.  Mutiny is not as clear cut as it may seem, there may be a legitimate reason for their actions, such as their head of staff being utterly incompetent. This is one of the few crimes where it is recommended to always seek a third party opinion. If their actions are determined to be for the betterment of Nanotrasen consider a timed sentence or even a full pardon.  
-407  Grand Sabotage  To engage in maliciously destructive actions, seriously threatening crew or station.  Bombing, arson, releasing viruses, deliberately exposing areas to space, physically destroying machinery or electrifying doors all count as Grand Sabotage.  
-408  Grand Theft  Syndicate agents frequently attempt to steal cutting-edge technology, intelligence or research samples, including Rapid Construction Devices (RCD), Hand Teleporter, the Captain's Antique Laser, Captain or HoP's ID cards, or Mechs.  Syndicate agents frequently attempt to steal cutting-edge technology, intelligence or research samples, including Captains/Head of Personal/Head of Security ID's, Albative/Bulletproof Armor, Captain's Antique Laser, Captain's Armor, RCD, CE's Hardsuit, The AI, Reactive Teleport Armor, Perseus Equipment, Nuke Disk, Station Blueprints, Hypospray, Hand Teleporter, and Mechs  
-411  Enemy of the Corporation  To act as, or knowingly aid, an enemy of Nanotrasen.  Current enemies of Nanotrasen currently include: The Syndicate (through secret agents, boarding parties, and brainwashing specialists), The Wizard Federation, The Changeling Hivemind, and The Cult of Nar'Sie. Note that this is one of the few crimes where you may summarily execute someone for if they present a significant risk to detain them.  
-
-Modifiers & Special Situations 
-Situation  Description  Modification  
-Surrender  Coming to the brig, confessing what you've done and taking the punishment. Getting arrested without putting a fuss is not surrender. For this, you have to actually come to the brig yourself.  -25%, and should be taken into account when the choice between life in a secure cell, execution, and cyborgization is made.  
-Re-education  Getting de-converted from revolutionary.  -Immediate release  
-Cooperation with prosecution or security  Being helpful to the members of security, revealing things during questioning or providing names of head revolutionaries.  -25%; in the case of revealing a head revolutionary: Immediate release  
-Immediate threat to the prisoner  The singularity eats something near the brig, an explosion goes off, etc.  Officer must relocate the prisoner(s) to a safe location; otherwise, immediate release.  
-Medical reasons  Prisoners are entitled to medical attention if sick or injured.  Medical personnel can be called, or the prisoner can be escorted to the Medbay. The timer continues to run during this time.  
-Sparking a Manhunt  In addition to Resisting Arrest, a prisoner that must be chased for at least 2 minutes after an arrest is attempted can have their sentence increased.  1 minute added to their sentence for every 2 minutes the chase lasted.  
-Self Defense  Self Defense is defined as "The protection of oneself, the protection of thy colleagues, and the protection of thine workplace". 
-Do note however that persons intentionally getting involved in fights which occur in a department that isn't theirs is an act of vigilantism, this is not permitted.  Immediate release.  
-Escape from Brig  If a prisoner flees confinement for any reason other than to escape impending lethal danger (fire, hull breach, murder), reset their timer to their full original punishment.  Reset timer  
-Repeat Offender  If a convict reoffends after being released they may receive a harsher punishment. Depending on the severity of the crimes committed after the third, or even second, strike their sentence may be increased to Permanent Imprisonment.  Additional brig time  
-Aiding and Abetting  Knowingly assisting a criminal is a crime. This includes but is not limited to: Interfering with an arrest, stealing a prisoner in transit, breaking a prisoner out of the brig/prison, hiding a fugitive, providing medical care (unless paired with a large dose of sleep toxins).  The same sentence as the original criminal  
+<center><a> </a>
+<h3><a></a><a>Minor Crimes </a></h3>
+<p>All of these crimes carry a 1 minute sentence.</p>
+<table cellspacing="0" width="825" border="1">
+<tbody>
+<tr>
+<th style="background-color: #ffee55;" width="20">Code</th>
+<th style="background-color: #ffee55;" width="130">Crime</th>
+<th style="background-color: #ffee55;" width="300">Description</th>
+<th style="background-color: #ffee55;" width="300">Notes</th>
+</tr>
+<tr>
+<td><span>101 </span></td>
+<td><strong>Resisting Arrest </strong></td>
+<td>To not cooperate with an officer who attempts a proper arrest.</td>
+<td>Follow proper arrest procedure and have a legitimate cause to arrest in the first place before you brig a suspect for this. Suspects who scream bloody murder while being arrested are not cooperating.</td>
+</tr>
+<tr>
+<td><span>104 </span></td>
+<td><strong>Possession, Drugs </strong></td>
+<td>To possess space drugs or other narcotics by unauthorised personnel.</td>
+<td>Botanists and MedSci staff are authorised to possess drugs for purposes of their jobs and are not subject to this law so long as they are not distributing or using them for profit or recreation.</td>
+</tr>
+<tr>
+<td><span>106 </span></td>
+<td><strong>Indecent Exposure </strong></td>
+<td>To be intentionally and publicly unclothed.</td>
+<td>Running around the station naked. The mutual degradation of chasing a naked man down while he screams rape is only worth it on slow shifts.</td>
+</tr>
+<tr>
+<td><span>107 </span></td>
+<td><strong>Vandalism </strong></td>
+<td>To deliberately damage the station without malicious intent.</td>
+<td>Sentence depends on quantity of property damaged.</td>
+</tr>
+<tr>
+<td><span>109 </span></td>
+<td><strong>Trespass </strong></td>
+<td>To be in an area which a person does not have access to. This counts for general areas of the ship, and trespass in restricted areas is a more serious crime.</td>
+<td>Remember that people can either break in, sneak in, or be let in. Always check that the suspect wasn't let in to do a job by someone with access, or were given access on their ID. Trespassing and theft are often committed together; both sentences should be applied.</td>
+</tr>
+</tbody>
+</table>
+<h3><a></a><a>Medium Crimes </a></h3>
+<p>All of these crimes carry a 2 minute sentence or a 100 point target at the Labor Camp, optional for the suspect you are arresting.</p>
+<table cellspacing="0" width="825" border="1">
+<tbody>
+<tr>
+<th style="background-color: #ffaa55;" width="20">Code</th>
+<th style="background-color: #ffaa55;" width="130">Crime</th>
+<th style="background-color: #ffaa55;" width="300">Description</th>
+<th style="background-color: #ffaa55;" width="300">Notes</th>
+</tr>
+<tr>
+<td><span>201 </span></td>
+<td><strong>Assault </strong></td>
+<td>To use physical force against someone without the apparent intent to kill them.</td>
+<td>Depending on the amount and kind of force used, severe instances should be elevated to attempted manslaughter or even murder. Assaults with deadly weapons are a higher crime.</td>
+</tr>
+<tr>
+<td><span>202 </span></td>
+<td><strong>Pick-Pocketing </strong></td>
+<td>To steal items from another's person.</td>
+<td>Remember to take the stolen items from the person and arrange for their return. Stealing an ID is the most common and most serious form of pick-pocketing.</td>
+</tr>
+<tr>
+<td><span>203 </span></td>
+<td><strong>Narcotics Distribution </strong></td>
+<td>To distribute narcotics and other controlled substances.</td>
+<td>Forcing or tricking someone to consume substances such as space drugs is assault.</td>
+</tr>
+<tr>
+<td><span>204 </span></td>
+<td><strong>Possession, Weapons </strong></td>
+<td>To be in possession of a dangerous item that is not part of their job role.</td>
+<td>Items capable of a high level of damage, such as saws, axes, and hatchets fit into this category. Do remember that if it is an item that is part of their job they are permitted to carry it.</td>
+</tr>
+<tr>
+<td><span>206 </span></td>
+<td><strong>Rioting </strong></td>
+<td>To partake in an unauthorised and disruptive assembly of crewmen that refuse to disperse.</td>
+<td>It is required to order the crowd to disperse, failure to disperse is the crime not the assembly. Any crimes committed during the riot are considered separate offences.</td>
+</tr>
+<tr>
+<td><span>207 </span></td>
+<td><strong>Creating a Workplace Hazard </strong></td>
+<td>To endanger the crew or station through negligent or irresponsible, but not deliberately malicious, actions.</td>
+<td>Good examples of this crime involves accidentally causing a plasma leak, slipping hazard, accidently electrifying doors, breaking windows to space, or Security personnel not keeping their equipment secure.</td>
+</tr>
+<tr>
+<td><span>208 </span></td>
+<td><strong>Petty Theft </strong></td>
+<td>To take items from areas one does not have access to or to take items belonging to others or the station as a whole.</td>
+<td>Keeping items which are in short supply where they belong is what is important here. A doctor who takes all the surgical tools and hides them still commits theft, even though he had access.</td>
+</tr>
+<tr>
+<td><span>210 </span></td>
+<td><strong>Breaking and Entry </strong></td>
+<td>Forced entry to areas where the subject does not have access to. This counts for general areas, and breaking into restricted areas is a more serious crime.</td>
+<td>Crew can still be charged with breaking &amp; entry even if they do not enter the area themselves.</td>
+</tr>
+<tr>
+<td><span>211 </span></td>
+<td><strong>Insubordination </strong></td>
+<td>To disobey a lawful direct order from one's superior officer.</td>
+<td>Charge issued by a head of staff to one of their direct subordinates. The person is usually demoted instead of incarcerated. Security is expected to assist the head in carrying out the demotion.</td>
+</tr>
+</tbody>
+</table>
+<h3><a></a><a>Major Crimes </a></h3>
+<p>These crimes carry a service at the Labor Camp, with a 250 point target or a five minute brig sentence.</p>
+<table cellspacing="0" width="825" border="1">
+<tbody>
+<tr>
+<th style="background-color: #ff6655;" width="20">Code</th>
+<th style="background-color: #ff6655;" width="130">Crime</th>
+<th style="background-color: #ff6655;" width="300">Description</th>
+<th style="background-color: #ff6655;" width="300">Notes</th>
+</tr>
+<tr>
+<td><span>301 </span></td>
+<td><strong>Assault With a Deadly Weapon </strong></td>
+<td>To use physical force, through a deadly weapon, against someone without the apparent intent to kill them.</td>
+<td>Any variety of tools, chemicals or even construction materials can inflict serious injury in short order. If the victim was especially brutalized, consider charging them with attempted murder.</td>
+</tr>
+<tr>
+<td><span>302 </span></td>
+<td><strong>Assault of an Officer </strong></td>
+<td>To use physical force against a Department Head or member of Security without the apparent intent to kill them.</td>
+<td>Criminals who attempt to disarm or grab officers while fleeing are guilty of this, even if bare handed. Officers should refrain from using lethal means to subdue the criminal if possible.</td>
+</tr>
+<tr>
+<td><span>303 </span></td>
+<td><strong>Manslaughter </strong></td>
+<td>To unintentionally kill someone through negligent, but not malicious, actions.</td>
+<td>Intent is important. Accidental deaths caused by negligent actions, such as creating workplace hazards (e.g. gas leaks), tampering with equipment, excessive force, and confinement in unsafe conditions are examples of Manslaughter.</td>
+</tr>
+<tr>
+<td><span>304 </span></td>
+<td><strong>Possession, Restricted Weapons </strong></td>
+<td>To be in possession of a restricted weapon without prior authorisation, such as: Guns, Batons, Flashes, Grenades, etc.</td>
+<td>Any item that can cause severe bodily harm or incapacitate for a significant time. The following personnel have unrestricted license to carry weapons and firearms: Captain, HoP, all Security Personnel.The Barman is permitted his double barrel shotgun loaded with beanbag rounds. Only the Captain and HoS can issue weapon permits.</td>
+</tr>
+<tr>
+<td><span>305 </span></td>
+<td><strong>Possession, Explosives </strong></td>
+<td>To be in possession of an explosive device.</td>
+<td>Scientists and Miners are permitted to possess explosives only whilst transporting them to the mining asteroid, otherwise their experimental bombs must remain within the Science department.</td>
+</tr>
+<tr>
+<td><span>306 </span></td>
+<td><strong>Inciting a Riot </strong></td>
+<td>To attempt to stir the crew into a riot</td>
+<td>Additionally to the brig time the offender will also have restrictions placed on their radio traffic and be implanted with a tracking implant. For second offences or outright instigating violent uprisings consider charging with Mutiny.</td>
+</tr>
+<tr>
+<td><span>307 </span></td>
+<td><strong>Sabotage </strong></td>
+<td>To hinder the work of the crew or station through malicious actions.</td>
+<td>Deliberately releasing N2O, bolting doors, disabling the power network, and constructing barricades are but some of many means of sabotage. For more violent forms, see Grand Sabotage.</td>
+</tr>
+<tr>
+<td><span>308 </span></td>
+<td><strong>Theft </strong></td>
+<td>To steal restricted or dangerous items</td>
+<td>Weapons fall into this category, as do valuable items that are in limited supply such as insulated gloves, spacesuits, and jetpacks. Note that Cargo breaking open crates to illegally arm and armor themselves are guilty of theft.</td>
+</tr>
+<tr>
+<td><span>309 </span></td>
+<td><strong>Major Trespass </strong></td>
+<td>Being in a restricted area without prior authorisation. This includes any Security Area, Command area (including EVA), the Engine Room, Atmos, or Toxins Research.</td>
+<td>Being in a very high security area, such as the armoury or the Captain's Quarters, is a more serious crime, and warrants a time of 10 minutes with a possible permabrigging if intent is believed to be malicious.</td>
+</tr>
+<tr>
+<td><span>310 </span></td>
+<td><strong>Breaking and Entry, Restricted Area </strong></td>
+<td>This is breaking into any Security area, Command area (Bridge, EVA, Captains Quarters, Teleporter, etc.), the Engine Room, Atmos, or Toxins research.</td>
+<td>As a major crime sentences start at 5 minutes, but can be extended if security believes break in was for attempted Grand Theft or attempted Grand Sabotage (yellow gloves don't count as grand theft).</td>
+</tr>
+<tr>
+<td><span>311 </span></td>
+<td><strong>Dereliction of Duty </strong></td>
+<td>To willfully abandon an obligation that is critical to the station's continued operation.</td>
+<td>A demotion is often included in the sentence. Emphasis on the word critical: An officer taking a break is not dereliction in of itself. An officer taking a break knowing that operatives are shooting up the Captain is. Engineers who do not secure a power source at the start of the shift and heads of staff who abandon the station can also be charged.</td>
+</tr>
+</tbody>
+</table>
+<h3><a></a><a>Capital Crimes</a></h3>
+<p>These crimes can result in Execution, Permanent Prison Time, Permanent Labor Camp Time, or Cyborgization. <br />Only the Captain, HoS, and Warden can authorize a Permanent Sentence. <br />Only the Captain can authorize an Execution or Forced Cyborgization.</p>
+<table cellspacing="0" width="825" border="1">
+<tbody>
+<tr>
+<th style="background-color: black;" width="20">Code</th>
+<th style="background-color: black;" width="130">Crime</th>
+<th style="background-color: black;" width="300">Description</th>
+<th style="background-color: black;" width="300">Notes</th>
+</tr>
+<tr>
+<td><span>401 </span></td>
+<td><strong>Murder </strong></td>
+<td>To maliciously kill someone.</td>
+<td>Punishment should fit the nature of both the crime and the criminal. Murder committed by temporary emotional distress, such as fear or anger, warrants lower punishments. Cyborg candidates must have brains fit to obey relevant laws. Life imprisonment is the most humane option for the insane who might malfunction as cyborgs. Unauthorised executions are classed as Murder.</td>
+</tr>
+<tr>
+<td><span>402 </span></td>
+<td><strong>Sexual Assault </strong></td>
+<td>To assault someone sexually</td>
+<td>Involentary sexual contact that occurs through the actors use of force or the victim's incapacitation.</td>
+</tr>
+<tr>
+<td><span>403 </span></td>
+<td><strong>Attempted Murder </strong></td>
+<td>To use physical force against a person until that person is in a critical state with the apparent intent to kill them.</td>
+<td>Remember, if a person attempts to render first aid after the victim falls into a critical state they may not have intend to kill them</td>
+</tr>
+<tr>
+<td><span>406 </span></td>
+<td><strong>Mutiny </strong></td>
+<td>To act individually, or as a group, to overthrow or subvert the established Chain of Command without lawful and legitimate cause.</td>
+<td>Mutiny is not as clear cut as it may seem, there may be a legitimate reason for their actions, such as their head of staff being utterly incompetent. This is one of the few crimes where it is recommended to always seek a third party opinion. If their actions are determined to be for the betterment of Nanotrasen consider a timed sentence or even a full pardon.</td>
+</tr>
+<tr>
+<td><span>407 </span></td>
+<td><strong>Grand Sabotage </strong></td>
+<td>To engage in maliciously destructive actions, seriously threatening crew or station.</td>
+<td>Bombing, arson, releasing viruses, deliberately exposing areas to space, physically destroying machinery or electrifying doors all count as Grand Sabotage.</td>
+</tr>
+<tr>
+<td><span>408 </span></td>
+<td><strong>Grand Theft </strong></td>
+<td>Syndicate agents frequently attempt to steal cutting-edge technology, intelligence or research samples, including Rapid Construction Devices (RCD), Hand Teleporter, the Captain's Antique Laser, Captain or HoP's ID cards, or Mechs.</td>
+<td>Syndicate agents frequently attempt to steal cutting-edge technology, intelligence or research samples, including Captains/Head of Personal/Head of Security ID's, Albative/Bulletproof Armor, Captain's Antique Laser, Captain's Armor, RCD, CE's Hardsuit, The AI, Reactive Teleport Armor, Perseus Equipment, Nuke Disk, Station Blueprints, Hypospray, Hand Teleporter, and Mechs</td>
+</tr>
+<tr>
+<td><span>411 </span></td>
+<td><strong>Enemy of the Corporation </strong></td>
+<td>To act as, or knowingly aid, an enemy of Nanotrasen.</td>
+<td>Current enemies of Nanotrasen currently include: The Syndicate (through secret agents, boarding parties, and brainwashing specialists), The Wizard Federation, The Changeling Hivemind, and The Cult of Nar'Sie. Note that this is one of the few crimes where you may summarily execute someone for if they present a significant risk to detain them.</td>
+</tr>
+</tbody>
+</table>
+<h3><a></a><a>Modifiers &amp; Special Situations </a></h3>
+<table cellspacing="0" width="825" border="1">
+<tbody>
+<tr>
+<th style="background-color: #55ff55;" width="150">Situation</th>
+<th style="background-color: #55ff55;" width="300">Description</th>
+<th style="background-color: #55ff55;" width="100">Modification</th>
+</tr>
+<tr>
+<td><strong>Surrender</strong></td>
+<td>Coming to the brig, confessing what you've done and taking the punishment. Getting arrested without putting a fuss is not surrender. For this, you have to actually come to the brig yourself.</td>
+<td>-25%, and should be taken into account when the choice between life in a secure cell, execution, and cyborgization is made.</td>
+</tr>
+<tr>
+<td><strong>Re-education</strong></td>
+<td>Getting de-converted from revolutionary.</td>
+<td>-Immediate release</td>
+</tr>
+<tr>
+<td><strong>Cooperation with prosecution or security</strong></td>
+<td>Being helpful to the members of security, revealing things during questioning or providing names of head revolutionaries.</td>
+<td>-25%; in the case of revealing a head revolutionary: Immediate release</td>
+</tr>
+<tr>
+<td><strong>Immediate threat to the prisoner</strong></td>
+<td>The singularity eats something near the brig, an explosion goes off, etc.</td>
+<td>Officer must relocate the prisoner(s) to a safe location; otherwise, immediate release.</td>
+</tr>
+<tr>
+<td><strong>Medical reasons</strong></td>
+<td>Prisoners are entitled to medical attention if sick or injured.</td>
+<td>Medical personnel can be called, or the prisoner can be escorted to the Medbay. The timer continues to run during this time.</td>
+</tr>
+<tr>
+<td><strong>Sparking a Manhunt</strong></td>
+<td>In addition to Resisting Arrest, a prisoner that must be chased for at least 2 minutes after an arrest is attempted can have their sentence increased.</td>
+<td>1 minute added to their sentence for every 2 minutes the chase lasted.</td>
+</tr>
+<tr>
+<td><strong>Self Defense</strong></td>
+<td>Self Defense is defined as "The protection of oneself, the protection of thy colleagues, and the protection of thine workplace". <br />Do note however that persons intentionally getting involved in fights which occur in a department that isn't theirs is an act of vigilantism, this is not permitted.</td>
+<td>Immediate release.</td>
+</tr>
+<tr>
+<td><strong>Escape from Brig</strong></td>
+<td>If a prisoner flees confinement for any reason other than to escape impending lethal danger (fire, hull breach, murder), reset their timer to their full original punishment.</td>
+<td>Reset timer</td>
+</tr>
+<tr>
+<td><strong>Repeat Offender</strong></td>
+<td>If a convict reoffends after being released they may receive a harsher punishment. Depending on the severity of the crimes committed after the third, or even second, strike their sentence may be increased to Permanent Imprisonment.</td>
+<td>Additional brig time</td>
+</tr>
+<tr>
+<td><strong>Aiding and Abetting</strong></td>
+<td>Knowingly assisting a criminal is a crime. This includes but is not limited to: Interfering with an arrest, stealing a prisoner in transit, breaking a prisoner out of the brig/prison, hiding a fugitive, providing medical care (unless paired with a large dose of sleep toxins).</td>
+<td>The same sentence as the original criminal</td>
+</tr>
+</tbody>
+</table>
+</center>
