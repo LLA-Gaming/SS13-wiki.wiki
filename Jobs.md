@@ -29,14 +29,14 @@ Todo:
 <tr>
 <th>Captain<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_captain.png"></img>
 </th>
-<td>Be responsible for the station. Manage station and Heads of staff. Secure dat fukken disk. Twist your own head off when the walls start closing in. Have blood feuds with the HOP
+<td>Run the station, You are the top in command. The heads of each department answer to you and in the event they don't exist. you manage there department until they do
 </td>
 <th>Very Hard
 </th></tr>
 <tr>
 <th>Head of Personnel<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_hop.png"></img>
 </th>
-<td><s>Manage</s> Ignore internal problems. Assign jobs, alter IDs, maintain records, give the Clown all-access, judge the unworthy assistants, flood the station with all-access clowns, be the hero the station <s>needs</s> deserves. Protect Ian or die trying!
+<td>You are the head of civilian roles and cargo. the Quartermaster answers directly to you. Make sure the bar, kitchen, hydroponics and the janitor are all providing service to the station. Keep the clown and mime from killing eachother.
 </td>
 <th>Medium
 </th></tr></table>
