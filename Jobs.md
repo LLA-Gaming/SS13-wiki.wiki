@@ -52,7 +52,7 @@ Todo:
 <tr>
 <th>Head of Security<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_hos.png"></img>
 </th>
-<td>Make sure your team isn't Shitcurity. Wear a stylish yet protective coat. Focus your department's efforts on bigger fish than leeches. Dogpile on traitors with the rest of the department while the rest of the station goes to hell, because YOU ARE THE LAW. Revel in the fact that everyone hates you. Have blood feuds with the Warden. 
+<td>Oversee the security team, Make sure they aren't out of line. 
 </td>
 <th>Very Hard
 </th></tr>
@@ -366,14 +366,14 @@ Tell security to notify you when a new prisoner arrives. Don't get notified. Be 
 <tr>
 <th>Perseus Security Commander
 </th>
-<td>todo
+<td>The best of the best of the best
 </td>
 <th>Very Hard
 </th></tr>
 <tr>
 <th>Perseus Security Enforcer
 </th>
-<td>todo
+<td>The best of the best
 </td>
 <th>Very Hard
 </th></tr></table>
