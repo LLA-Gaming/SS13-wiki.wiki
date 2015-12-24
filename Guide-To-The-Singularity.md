@@ -9,7 +9,7 @@ Located at the southern (aft) end of engineering in space is the Singularity Eng
 
 **How To Set Up The Singularity**
 
-It's really not that hard to set up the singularity properly unless you've had a bad run in with retardation. This guide will assume that you're doing it alone, whether because you're the only engineer that signed up, or because everyone else buggered off like they always do.
+It's really not that hard to set up the singularity properly unless you just have really bad luck. This guide will assume that you're doing it alone, whether because you're the only engineer that signed up, or because everyone else buggered off like they always do.
 The engine is housed inside the station, just south of where you begin off at round start. You'll need some tools to set it up, all of which you can conveniently acquire right in Engineering. You will need:
 
 1. Wrench.
