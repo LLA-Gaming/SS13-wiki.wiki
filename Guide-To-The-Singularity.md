@@ -1,5 +1,5 @@
 Chief Engineer Sawyer Anderson says : 
-> >Alright you Engineers. All of you need to learn how to set up the singularity Engine. This here guide will tell you how to set it up and what you do and do not fucking do. Do this right an you might prevent your ass from being kicked all the way back to Nanotrasen.
+> >Alright you Engineers. All of you need to learn how to set up the singularity Engine. This here guide will tell you how to set it up and what you do and do not fucking do. Do this right and you might prevent your ass from being kicked all the way back to Nanotrasen.
 
 
 
@@ -24,7 +24,7 @@ Now that you have your supplies, it's time to get to work! Note that the steps b
 
 ##**WHAT TO DO:**
 
-1. Load the Radiation Collectors (Vital!)
+**1. Load the Radiation Collectors (Vital!)**
 
 The Radiation Collectors are located next to the Particle Accelerator, three on each side. Plasma Tanks may be found in the Tank Storage Unit in the Power Storage Room or in Atmospherics' Office. Place one Plasma Tank in each collector array and then TURN THE ARRAYS ON BY CLICKING ON THEM with an empty hand. Do this for all six collectors, and you should be ready to continue.
 
@@ -32,29 +32,29 @@ The Radiation Collectors are located next to the Particle Accelerator, three on 
 The plasma tanks you get from the dispenser aren't full. Luckily, a canister of plasma is located in Engineering Secure Storage, behind the shutters in the Power Storage Room. You could ask the Chief Engineer to open the Engineering Secure Storage shutters from his office, or the AI to do so if the CE isn't present. You could also go bug Atmospherics for one of their canisters if neither is responding.
 No matter how you've gotten hold of a canister, load each of your Plasma Tanks into the canister and fill them each with the maximum amount of Plasma they can hold. This will cause the engines to generate a massive energy surplus, allowing you to set the SMES to maximum input, charging them very quickly. In fact, loading these boosted Plasma Tanks into the Radiation Collectors generates enough power to charge ALL of the station's SMES at the maximum input (although additional wiring is required, more on this later). You may also lock each Radiation Collector with your ID so that the AI cannot deactivate them remotely (which you won't notice with the radiation shutters down).
 
-NOTE: While filling your plasma tanks, it is VITAL that you DO NOT open the valve when there isn't a tank attached and that you MAKE SURE TO CLOSE the valve before removing the tank. If you fail to do either of these, you will flood the room with plasma almost immediately and become the laughingstock of the crew.
+**NOTE: While filling your plasma tanks, it is VITAL that you DO NOT open the valve when there isn't a tank attached and that you MAKE SURE TO CLOSE the valve before removing the tank. If you fail to do either of these, you will flood the room with plasma almost immediately and become the laughingstock of the crew.**
 
-2. Set up the Particle Accelerator (Vital!)
+**2.Set up the Particle Accelerator (Vital!)**
 
 Now it's time to set up the Particle Accelerator itself. First, wrench each piece in place. Second, wire all the pieces with a cable coil. Finally, use a screwdriver to close all the panels. Click on the console and hit "Scan for parts" to link the console with the actual PA. This is your Particle Accelerator set up!
 DO NOT turn the Particle Accelerator on yet or you will release the singularity, tearing up the entire station if you're unlucky.
 
 **Outside Engineering (Spaceproof Equipment Required):**
 
-3. Start the Emitters (Vital!)
+**3.Start the Emitters (Vital!)**
 
 Now that you've gotten everything ready, it's time to start the engine! Run around the singularity area, and turn on the emitters by clicking on them. It's a good idea to start on the port side, as there's a Fire Extinguisher handily floating in space there, and should you slip or hit the emitters, having it in your pack gives you a ghetto jetpack to navigate with. Grab it before you activate the first emitter. Once they're all on, carefully make your way to the inner circle of the area, being sure not to cross in front of any of the Emitters, because you'll get hit by the laser and burned pretty bad.
 
 It is highly recommended to lock each of the emitters by swiping your ID on them, after activating them. This will stop an AI, or anyone without Power-management access from deactivating the emitters.
 
-4. Start the Field Generators (Vital!)
+**4.Start the Field Generators (Vital!)**
 
 Now that the emitters are on, it's time to fire up the field generators.
 Make sure to stay on the outside of the field generators and activate them as you move in a circle through the area. Coming into contact with any of the field generator beams will pop your head like a midget in a microwave and hurl your corpse through the Engineering windows at terminal velocity. It's a good idea to start on one of the inner corners, and do the field generators closest to the windows first, so you don't have to worry about accidentally straying too close while the corner field generators are on. Gens often have a field of effect 1 tile on either side of the beams, so make sure you leave a clear zone around any active field generators, and don't linger too long when you turn them on.
 
 **STARTING THE ENGINE (back inside)**
 
-5. Fire it up! (Vital!)
+**5.Fire it up! (Vital!)**
 
 Once the field generator beams form a box around the Gravitational Singularity Generator (the round thing in the middle) get back inside the station and head to the Particle Accelerator again.
 
@@ -62,9 +62,9 @@ The Particle Accelerator is used to feed the singularity and make it grow. The l
 
 Move over to the Particle Accelerator Control Box and set the output to 2. Leave it this way until the singularity fills a 3x3 area (Stage 3, turning a pink color) -- though if you want to play it safe you can and let it fill a 2x2 area (Stage 2, turning a red color). This should be more than enough to fill the station's power needs. When the singularity reaches this stage, set the Particle Accelerator output to 0 but DO NOT TURN IT OFF. This will sustain the singularity's current size without causing it to turn into a supermassive black hole.
 
-ast of all, hit the button to close all the radiation shutters! It stops radiation from leaking out into the room and chucklefucks from messing with the PA console.
+Last of all, hit the button to close all the radiation shutters! It stops radiation from leaking out into the room and chucklefucks from messing with the PA console.
 
-6. Activate the SMES Cells (Vital!)
+**6.Activate the SMES Cells (Vital!)**
 
 There are three SMESes located in the room at the far west end of Engineering. Do not ignore this room, or else the singularity will escape early and everyone will hate you, yes, YOU.
 
@@ -74,19 +74,24 @@ After setting them SMESes up, check that they're charging. If it says charging, 
 
 Also, make sure the APC of the engine is charging, if it isn't, turn down the SMES charge settings AND make sure all the radiation collectors are online.
 
-**8. Babysitting the Singularity (Optional)**
+**7. Babysitting the Singularity (Optional)**
 **Make sure you check back AT LEAST every 30 minutes to make sure that no one's been tampering with the singularity, preferably every 15 minutes and go through this quick checklist:**
 
 1.Emitters are on.
+
 2.Field Generators are on.
+
 3.Particle Accelerator's power is on and it's output is 0.
+
 4.Radiation Collectors are on.
+
 5.Radiation shutters are closed.
+
 6.Engineering APC has power and is being recharged.
 
 The singularity is the second most probable reason for a shuttle call, so you have a BIG responsibility of keeping the whole crew safe! Without any interference though, the singularity will behave nicely and be contained for at least two hours without any babysitting. But being the infamous supermassive blackhole, he's a huge star among the enemies of NanoTrasen who wish to completely obliterate the station.
 
-Note: Sometimes the singularity will cause EMP pulses if something is close to it and exposed to its radiation. These pulses can cause weapons to misfire, radios go haywire, thermal goggles to blind people and even disable containment's emitters. Which is pretty bad. So keep an eye on it.
+**Note: Sometimes the singularity will cause EMP pulses if something is close to it and exposed to its radiation. These pulses can cause weapons to misfire, radios go haywire, thermal goggles to blind people and even disable containment's emitters. Which is pretty bad. So keep an eye on it.**
 
 **Additional Modifications (Optional & Risky)**
 
