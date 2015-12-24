@@ -10,3 +10,5 @@ you can find the code repo here:
 https://github.com/LLA-Gaming/SS13
 
 Additional questions can be asked on our forums here: http://www.llagaming.net/forums/ or by using mentorhelp in-game
+
+## NOTE: This wiki is incomplete
