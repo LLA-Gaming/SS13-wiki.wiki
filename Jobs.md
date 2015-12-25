@@ -29,14 +29,14 @@ Todo:
 <tr>
 <th>Captain<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_captain.png"></img>
 </th>
-<td>Run the station, You are the top in command. The heads of each department answer to you and in the event they don't exist. you manage there department until they do
+<td>You are the highest ranking person on the station. It is your job to make sure everything on the station runs smoothly. You answer to no one except NanoTrasen Central Command and Space Law. The heads of each department answer to you. Besides overseeing the station, your most important job is to make sure the nuclear disk remains safe from Nuclear Operatives at all costs necessary.
 </td>
 <th>Very Hard
 </th></tr>
 <tr>
 <th>Head of Personnel<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_hop.png"></img>
 </th>
-<td>You are the head of civilian roles and cargo. the Quartermaster answers directly to you. Make sure the bar, kitchen, hydroponics and the janitor are all providing service to the station. Keep the clown and mime from killing eachother.
+<td>You are the second-highest ranking person on the station after the Captain. In the case that the Captain is no longer capable of leading the station (or if there is no Captain at all), you are usually the one to become the Acting Captain. However, you may pass the duty of Captain onto someone else if you prefer. You are the head of civilian roles and cargo. Your most important duty is to give or remove access from people's identification cards with permission from the head of the department you're providing access to. The Quartermaster answers directly to you. Make sure the bar, kitchen, hydroponics and the janitor are all providing service to the station.
 </td>
 <th>Medium
 </th></tr></table>
