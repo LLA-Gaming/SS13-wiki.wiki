@@ -1,2 +1,2 @@
-| ![](https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_captain.png) | ![](https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_captain.png) |
+| ![](https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_captain.png) Captain | ![](https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_hop.png) Head of Personnel |
 |--------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
