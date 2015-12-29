@@ -8,6 +8,8 @@ However, At the start of the shift. Enemy communication will be intercepted and 
 
 Enjoy your stay!
 
+After reading these. check out the [Beginners Exercises](https://github.com/LLA-Gaming/SS13-wiki/wiki/Beginners-Exercises) for "tutorials" on basic controls and interactions. Also you should probably check over the [Rules](https://github.com/LLA-Gaming/SS13-wiki/wiki/Rules) so you know how our server is rulewise.
+
 ## Joining the game
 
 To get into Liberty Station you need to make an account on http://www.byond.com/ and download the byond client
