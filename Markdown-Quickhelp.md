@@ -2,7 +2,7 @@
 
 Editing pages on our wiki is quick and clean with mark down
 
-Headers:
+Headers:<br>
 `## Header`
 
 Lists:<br>
@@ -10,7 +10,7 @@ Lists:<br>
 `* List Thing 3`<br>
 `* List Thing 3`<br>
 
-Line breaks:
+Line breaks:<br>
 `---`
 
 ## Formatting your pages
