@@ -1,5 +1,12 @@
 ## General Guides
 ## Science Guides
+
+* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide_to_Research_And_Development">Guide to Research and Development</a> todo
+* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide_to_Robotics">Guide to Robotics</a> todo
+* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide_to_Toxins">Guide to Toxins</a> todo
+* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide_to_Xenobiology">Guide to Xenobiology</a> todo
+* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide_to_Telescience">Guide to Telescience</a> todo
+
 ## Medical Guides
 
 * <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide_to_Medicine">Guide to Medicine</a> todo
