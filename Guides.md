@@ -1,4 +1,9 @@
 ## General Guides
+
+* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide-to-Food-and-Drinks">Guide to Food and Drinks</a> todo
+* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide-to-Hydroponics">Guide to Hydroponics</a> todo
+* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide-to-Cargo-Sorting">Guide to Cargo Sorting</a> todo
+
 ## Science Guides
 
 * <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide-to-Research-And-Development">Guide to Research and Development</a> todo
@@ -29,7 +34,3 @@
 * <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Space-Law">Space Law</a>
 * <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Standard-Operating-Procedures">Standard Operating Procedures</a> todo
 * <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide-to-Security">Guide to Security</a> todo
-
-## Supply Guides
-
-## Service Guides
