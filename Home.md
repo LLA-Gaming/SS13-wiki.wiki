@@ -11,4 +11,9 @@ https://github.com/LLA-Gaming/SS13
 
 Additional questions can be asked on our forums here: http://www.llagaming.net/forums/ or by using mentorhelp in-game
 
+<h2>Finding what you need</h2>
+On the right you will see "Pages"
+![] (http://i.imgur.com/dkdZ4ku.jpg) 
+Navigate to the search bar and type in the guide or page you are looking for
+
 ## NOTE: This wiki is incomplete
