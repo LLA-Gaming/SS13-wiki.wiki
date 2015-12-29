@@ -13,6 +13,8 @@ Due to Nanotrasen budget cuts, the ones you find in tool storage are called "bud
 
 If you feel you are going to mess up a lot or aren't in a particular hurry, you can find good quality insulated gloves in engineering or in maintenance or auxiliary tool storage if you are lucky. Additionally, gloves found in maintenance have a chance to be fakes and can be identified by examining them (shift- clicking on them) and if it says "The colours are a bit dodgy" then these will shock you 100% of the time. Either ignore them or throw them into the corridor for some naive assistant to pick up thinking they are real. Proceed to feeling like a terrible person.
 
+## So, how do?
+
 To begin hacking an airlock, use a screwdriver on the door to open the maintenance panel.<br>
 Then, click on the door with wirecutters, a multitool, or an open hand (that is, you are holding nothing in your hand).
 
