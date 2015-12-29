@@ -31,6 +31,6 @@ Door bolts wire - Drops the door bolts, locking the door<br>
 Main power wire - Permanently disables the main power to the door<br>
 Backup power wire - Permanently disables the backup power to the door
 
-The wires will all do the same things for all airlocks in a round, except for all security and command airlocks (red and dark blue ones) which are randomized. 
+The wires will all do the same things for all airlocks in a round, except for all security, command, vault and secure grey airlocks (red; dark blue; secure looking one at the vault which starts bolted; and the ones at the AI core and upload respectively) which are randomized. 
 
 ### This wiki page is incomplete
