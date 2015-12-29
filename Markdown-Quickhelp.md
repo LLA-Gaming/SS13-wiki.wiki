@@ -5,7 +5,7 @@ Editing pages on our wiki is quick and clean with mark down
 Headers:
 `## Header`
 
-Lists:
+Lists:<br>
 `* List Thing 1`<br>
 `* List Thing 3`<br>
 `* List Thing 3`<br>
