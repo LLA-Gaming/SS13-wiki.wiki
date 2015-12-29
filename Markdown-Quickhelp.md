@@ -12,6 +12,7 @@ Lists:<br>
 
 Line breaks:<br>
 `---`
+Tables: <br>
 ```
 Colons can be used to align columns.
 
