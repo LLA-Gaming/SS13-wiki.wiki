@@ -2,6 +2,7 @@
 
 * <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide-to-Food-and-Drinks">Guide to Food and Drinks</a> todo
 * <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide-to-Hydroponics">Guide to Hydroponics</a> todo
+* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Hacking">Hacking</a> WIP
 * <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide-to-Cargo-Sorting">Guide to Cargo Sorting</a> todo
 
 ## Science Guides
