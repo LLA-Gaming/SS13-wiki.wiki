@@ -12,7 +12,7 @@
 
 * <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide_to_Construction">Guide to Construction</a> todo
 * <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide_to_Machine_Construction">Guide to Machine Construction</a> todo
-* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide_to_Singularity">Guide to Singularity</a> todo
+* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide-To-The-Singularity">Guide to Singularity</a>
 * <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide_to_Atmospherics">Guide to Atmospherics</a> todo
 * <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide_to_Telecommunications">Guide to Telecommunications</a> todo
 * <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide_to_NTSL">Guide to NTSL Scripts</a> todo
