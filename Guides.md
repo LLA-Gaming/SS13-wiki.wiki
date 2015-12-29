@@ -19,7 +19,7 @@
 
 ## Security Guides
 
-* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Space_Law">Space Law</a> todo
+* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Space-Law">Space Law</a>
 * <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Standard_Operating_Procedures">Standard Operating Procedures</a> todo
 * <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide_to_Security">Guide to Security</a> todo
 
