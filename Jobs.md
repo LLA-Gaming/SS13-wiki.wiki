@@ -1,7 +1,3 @@
-Todo:
-* -Give perseus descriptions and icons
-* -Rewrite all descriptions
-
 <table><td>
 <h3> Table of contents </h3>
 <ul>
@@ -309,71 +305,3 @@ Tell security to notify you when a new prisoner arrives. Don't get notified. Be 
 <th>Easy
 </th></tr>
 </table>
-
-<span id="non-human"><h2>Non-Human</span></h2>
-<table
-<tr>
-<th>Role
-</th>
-<th>Desc</th>
-<th>Difficulty
-</th></tr>
-<tr>
-<th>AI<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/AI.gif"></img>
-</th>
-<td>Complain that you can't play this for a month. Follow your laws. Be the crew's bitch. Open doors. Malfunction. Get wiped for not letting the captain robust the clown. 
-</td>
-<th>Very Hard
-</th></tr>
-<tr>
-<th>Cyborg<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_borg.png"></img>
-</th>
-<td>Follow your laws and hope that you aren't blown up due to certain individuals. Forget to recharge. Forget completely that you're still somewhat human and do mindless repetitive tasks without emotion. 
-</td>
-<th>Hard
-</th></tr>
-<tr>
-<th>PAI<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Pai.png"></img>
-</th>
-<td>Be the friend someone has always wanted (if they bother downloading you). Whine in OOC because they didn't. Don't fill any of the fields except the name field.. 
-</td>
-<th>Easy
-</th></tr>
-<tr>
-<th>Construct<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Shade.png"></img>
-</th>
-<td>Obey your master.
-</td>
-<th>Medium
-</th></tr>
-<tr>
-<th>Ghost<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Ghost2.png"></img>
-</th>
-<td>Talk to the other dead people. Complain about the living. Admin help. Omnighost. Watch ERP. Beg the admin to deploy a space ninja. 
-</td>
-<th>N/A
-</th></tr>
-</table>
-
-<span id="perseus"><h2>Perseus</span></h2>
-<table
-<tr>
-<th>Role
-</th>
-<th>Desc</th>
-<th>Difficulty
-</th></tr>
-<tr>
-<th>Perseus Security Commander
-</th>
-<td>The best of the best of the best
-</td>
-<th>Very Hard
-</th></tr>
-<tr>
-<th>Perseus Security Enforcer
-</th>
-<td>The best of the best
-</td>
-<th>Very Hard
-</th></tr></table>
