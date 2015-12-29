@@ -1,5 +1,13 @@
-<center><img src="http://www.llagaming.net/forums/styles/animate/xenforo/logo.png">
-</center>
+<p align="center">
+  <img src="http://www.llagaming.net/forums/styles/animate/xenforo/logo.png"><br>
+  <a href="#">New Players</a> |
+  <a href="#">Rules</a> |
+  <a href="#">Jobs</a> |
+  <a href="#">Map</a> |
+  <a href="#">Gamemodes</a> |
+  <a href="#">Guides</a>
+</p>
+
 <h2>Welcome</h2>
 Welcome to the Liberty Station wiki
 
