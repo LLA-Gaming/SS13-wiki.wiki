@@ -1,11 +1,11 @@
 <p align="center">
   <img src="http://www.llagaming.net/forums/styles/animate/xenforo/logo.png"><br>
-  <a href="#">New Players</a> |
-  <a href="#">Rules</a> |
-  <a href="#">Jobs</a> |
-  <a href="#">Map</a> |
-  <a href="#">Gamemodes</a> |
-  <a href="#">Guides</a>
+  <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/New-Players">New Players</a> |
+  <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Rules">Rules</a> |
+  <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Jobs">Jobs</a> |
+  <a href="http://www.llagaming.net/forums/threads/list-of-admins.2901/">Map</a> |
+  <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Gamemodes">Gamemodes</a> |
+  <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guides">Guides</a>
 </p>
 
 <h2>Welcome</h2>
