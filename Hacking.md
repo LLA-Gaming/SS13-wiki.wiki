@@ -1,6 +1,7 @@
 ## Tools of the Trade
 
 * You WILL need: screwdriver
+* A crowbar
 * Either a multitool or wirecutters
 
 Yellow, insulated gloves are highly recommended for hacking to avoid taking (possibly lethal) burn damage from accidentally electrifying yourself.<br>
