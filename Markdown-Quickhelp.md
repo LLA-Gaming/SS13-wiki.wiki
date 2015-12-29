@@ -6,9 +6,9 @@ Headers:
 `## Header`
 
 Lists:
-`* List Thing 1`
-`* List Thing 3`
-`* List Thing 3`
+`* List Thing 1`<br>
+`* List Thing 3`<br>
+`* List Thing 3`<br>
 
 Line breaks:
 `---`
