@@ -10,7 +10,7 @@ Firstly you need to get your clothing. Head over to the blue and pink lockers an
 * Click the locker with an empty hand selected to open it.
 * Right-click the locker and choose a jumpsuit you like, click the 'Move to top' option. Alternatively (heh), ALT+click the tile with the locker on it to see a list of everything on that tile (clothes in this case).
 * Click the jumpsuit with an empty hand to pick it up.
-* Switch hands by clicking on the hand button or by pressing Page Up.
+* Switch hands by clicking on the hand button, middle clicking or by pressing Page Up.
 * Repeat this for shoes and pick them up.
 * Click the backpack with the hand which has the jumpsuit in order to place it inside the backpack.
 * Place the shoes inside the backpack.
