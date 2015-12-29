@@ -3,7 +3,7 @@
   <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/New-Players">New Players</a> |
   <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Rules">Rules</a> |
   <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Jobs">Jobs</a> |
-  <a href="http://www.llagaming.net/forums/threads/list-of-admins.2901/">Map</a> |
+  <a href="http://www.llagaming.net/forums/threads/liberty-station-map.4730/">Map</a> |
   <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Gamemodes">Gamemodes</a> |
   <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guides">Guides</a>
 </p>
