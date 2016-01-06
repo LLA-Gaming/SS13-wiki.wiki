@@ -1,5 +1,3 @@
-#Locations
-
 ##General
 * Arrivals
 * Art Storage
