@@ -10,9 +10,9 @@
 **Clearance:** Everyone for seating/performace area, Bar for bar door/backroom, Theatre for backstage
 
 ##The Bar
-Located adjacent to the Kitchen, off the Starboard Primary Hallway, the Bar is the social hub of the station.
+The Bar is the social hub of the station.
 
-It consists of an open seating area to watch a performance on the stage, play poker, or relax with a drink. More occasionally it is sued to serve the Chef's food, fresh from the adjacent Kitchen.
+It consists of an open seating area to watch a performance on the stage, play poker, or relax with a drink. More occasionally it is sued to serve the [[Chef's|Chef]] food, fresh from the adjacent [[Kitchen]].
 
 To the East is the Bar itself, the spawnpoint of the [[Bartender]]. It contains everything required to mix and serve a variety of drinks and refreshments.
 
