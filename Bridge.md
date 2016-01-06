@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/ylTeiYP.png)
 ##General
-**Obvious exits:** West and East to Main Hallway, Southwest to [[Conference Room]], Southeast to [[Captain's Quarters]]
+**Obvious exits:** West and East to Main Hallway, South to [[AI Upload]], Southwest to [[Conference Room]], Southeast to [[Captain's Quarters]]
 
 **Purpose:** Commanding the station
 
