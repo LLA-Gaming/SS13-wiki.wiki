@@ -1,4 +1,4 @@
-![](http://i.imgur.com/TW7TKwk.png)
+![AI Upload Chamber](http://i.imgur.com/TW7TKwk.png)
 ##General
 **Obvious exits:** North to [[Bridge]]
 
