@@ -35,7 +35,7 @@
 * [[Dormitory]]
 * [[Holodeck]]
 * [[Hydroponics]]
-* [[Kitchen and Freezer]]
+* [[Kitchen]]
 * [[Library]]
 * [[Locker Room]]
 * [[Mime Office]]
