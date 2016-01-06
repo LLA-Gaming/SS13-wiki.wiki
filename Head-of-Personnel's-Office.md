@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/HE18AHk.png)
 ##General
-**Obvious exits:** North to [[Bridge]], South to Main Hallway
+**Obvious exits:** North to [[Conference Room]], South to Main Hallway
 
 **Purpose:** Changing job assignments, housing [[Ian]]
 
