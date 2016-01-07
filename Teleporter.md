@@ -1,5 +1,5 @@
 ![](http://i.imgur.com/uJS4Cem.png)
-##General
+
 **Obvious exits:** East to Main Hallway, North to [[Captain's Quarters]]
 
 **Purpose:** Holding the teleporter
@@ -8,6 +8,7 @@
 
 **Clearance:** Teleporter
 
+---
 ##The Teleporter
 The Teleporter is able to instantly transport crewmembers to any specific Teleport Beacon around the station. It is distinct from the Hand Teleporter as its destination can be chosen using the console.
 
