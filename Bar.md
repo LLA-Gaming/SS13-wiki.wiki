@@ -1,6 +1,5 @@
 ![The Maltese Falcon](http://i.imgur.com/5So8I9W.png)
 
-##General
 **Obvious exits:** South to [[Starboard Primary Hallway]], north-west to the [[Theatre|Bar]], north to [[Maintenance]], east to [[Kitchen]]
 
 **Purpose:** Drowning sorrows, settling scores
@@ -9,6 +8,7 @@
 
 **Clearance:** Everyone for seating/performace area, Bar for bar door/backroom, Theatre for backstage
 
+---
 ##The Bar
 The Bar is the social hub of the station.
 
