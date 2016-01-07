@@ -1,7 +1,5 @@
 ![](http://i.imgur.com/DlwyLB4.png)
 
-
-##General
 **Obvious exits:** West to [[Bar]], north to [[Maintenance]]
 
 **Purpose:** Feeding the crew, chopping up crewmembers
@@ -10,6 +8,7 @@
 
 **Clearance:** Kitchen
 
+---
 ##The Kitchen
 The Kitchen provides the [[Chef]] with everything needed to prepare a range of tasty meals for, and from, the crew. Food can be served in the [[Bar]], or from the shutters to the South.
 
