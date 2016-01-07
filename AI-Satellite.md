@@ -18,5 +18,5 @@ The Northern lobby hold the Transit Tube and Teleporter rooms. The Southern lobb
 ##AI Chamber
 Further south is the AI's Fortress - its chamber. This contains four Turrets, four slippery foam dispensers, and is protected by double-thick reinforced walls and security doors. Entering the chamber against the will of the AI requires specialist equipment and a good sense of timing, even if the AI is unassisted by any [[Cyborgs|Cyborg]]
 
-##Cyborg Chanber
+##Cyborg Chamber
 On the very southern edge of the Satellite, connected by the orbital maintenance tunnels, is the spawn point of the station's starting [[Cyborg]]. It also contains a recharging station and some basic electrical and atmospheric maintenance equipment for the Satellite.
