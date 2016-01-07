@@ -1,10 +1,10 @@
 ## "Learn as you play exercises"
 
-Your very first round you play wont be easy, this game has a learning curve. "There is no tutorial" or "level 1" You are gonna jump right into the action and you may die but if you are eager to learn you can keep trying there will be other shifts.
+The very first round you play wont be easy, this game has a learning curve. There is no "tutorial" or "level 1" You are going to jump right into the action and you may die. If you are eager to learn you can keep trying, and there will always be other shifts.
 Here are some little "Learn as You Play Exercises"
 
 ## Navigation and Items
-Firstly you need to get your clothing. Head over to the blue and pink lockers and open them, pick up a jumpsuit you like and a pair of shoes and place them in your backpack. When you're done close the locker.
+Firstly, you need to get your clothing. Head over to the blue and pink lockers and open them, pick up a jumpsuit you like and a pair of shoes and place them in your backpack. When you're done close the locker.
 
 * Use the movement keys (arrow keys, numpad keys with numlock off or WASD with the in-gamehotkeys on) to move.
 * Click the locker with an empty hand selected to open it.
@@ -30,7 +30,7 @@ Now you'll need to head out of the Arrival Shuttle to a secluded area and change
 * You may leave the old jumpsuit and shoes here as you won't need them anymore.
 
 ## Internals
-The station has likely been beat up a bit since the beginning of the round and so it is a good idea to put internals on for just in case we come across a place with no breathable atmosphere. The internals can be found ready in a box in your backpack. Take them out of the box and put them on.
+The station has likely been beat up a bit since the beginning of the round, and so it is a good idea to put internals on for just in case we come across a place with no breathable atmosphere. The internals can be found ready in a box in your backpack. Take them out of the box and put them on.
 
 * Open the backpack and take out the box.
 * Open the box with your other hand.
