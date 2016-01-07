@@ -17,4 +17,4 @@ It consists of an open seating area to watch a performance on the stage, play po
 To the East is the Bar itself, the spawnpoint of the [[Bartender]]. It contains everything required to mix and serve a variety of drinks and refreshments.
 
 ##The Theatre
-To the north of the Bar is the stage and a door to the Theatre backstage. This is the spawnpoint of the infamous [[Clown]] and [[Mime]], and the preparation and performance area for any impromputu entertainment.
+To the north of the Bar is the stage and a door to the Theatre backstage. This used to be the spawnpoint of the infamous [[Clown]] and [[Mime]], who now have their own office. It's the preparation and performance area for any impromputu entertainment.
