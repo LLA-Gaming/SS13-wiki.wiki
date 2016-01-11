@@ -5,4 +5,4 @@ The lower is the drink's strength value, the stronger it is.
 
 |Picture|Drink|Strength|Ingredients|Description|Notes|
 |---|---|---|---|---|---|
-|Someone|Help|Fill|This|In|Thx|
+|![](http://i.imgur.com/PWLq1hc.png)|Ale|55|1 Part Ale|	A warm pint of delicious ale.|To acquire: In Booze-O-Mat, 6 bottles Magm-Ale, 30 units each. Or from the Service borg shaker.|
