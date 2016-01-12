@@ -1,3 +1,10 @@
+Table of contents
+=================
+
+  * [Editing pages](#Editing-pages)
+  * [Formatting your pages](#Formatting-your-pages)
+  * [Table of contents](#Table-of-contents)
+
 ## Editing pages
 
 Editing pages on our wiki is quick and clean with mark down
