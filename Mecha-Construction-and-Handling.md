@@ -16,8 +16,7 @@ Table of contents
    * [Mech Equipment](#mech-equipment)
    * [Mech Weapons](#mech-weapons)
 
-Construction
---------------
+# Construction
 
 ### Ripley APLU
 todo
