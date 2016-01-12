@@ -7,12 +7,12 @@ Editing Pages
 
 Editing pages on our wiki is quick and clean with mark down
 
-Headers:<br>
+large headers:<br>
 ```
 Header
 ------------
 ```
-alt: `## Header`
+smaller header: `## Header`
 
 Lists:<br>
 `* List Thing 1`<br>
