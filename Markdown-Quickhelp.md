@@ -1,9 +1,9 @@
 Table of contents
 =================
 
-  * [Editing pages](#Editing-pages)
-  * [Formatting your pages](#Formatting-your-pages)
-  * [Table of contents](#Table-of-contents)
+  * [Editing pages](#editing-pages)
+  * [Formatting your pages](#formatting-your-pages)
+  * [Table of contents](#table-of-contents)
 
 Editing Pages
 ------------
