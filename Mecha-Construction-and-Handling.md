@@ -45,7 +45,27 @@ To make:
 The Ripley should be complete, to access it use your ID card on it. The codes on the system mean that you have to have access to those places on your ID to use the mech. Click finish, then right-click to enter. 
 
 ### Firefighter APLU
-todo
+The fire fighter version has much more protection, especially against heat. Obviously designed for firefighting, it is all but the same as the normal Ripley, however much better protected. Most users tend to build this instead of the other one. 
+
+* Build all of the Ripley parts using the Exosuit Fabricator.
+* Build a Hydraulic Clamp and Drill
+* Attach all of the parts to the Ripley chassis (Except the Clamp and Drill)
+* Add a firesuit
+* Wrench
+* Screwdriver
+* Cable Coil
+* Wirecutters
+* Ripley Central Control Module (Bug R&D to research it or order from the Quartermaster)
+* Screwdriver
+* Ripley Peripherals Control Module (R&D or QM)
+* Screwdriver
+* 5 pieces of Metal
+* Wrench
+* Welding Tool
+* 5 pieces of Plasteel
+* Wrench
+* Welding Tool
+* Add the Hydraulic Clamp and Drill to the finished Ripley 
 
 ### Odysseus
 todo
