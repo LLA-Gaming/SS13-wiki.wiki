@@ -35,3 +35,13 @@ Markdown | Less | Pretty
 ## Formatting your pages
 
 Be sure to separate each section with a header or line break!
+
+## Table of Contents
+```
+Table of contents
+=================
+
+  * [Spaces are seperated by dashs](#Spaces-are-seperated-by-dashs)
+  * [Section TWO](#Section-TWO)
+  * [Section 3](#Section-3)
+```
