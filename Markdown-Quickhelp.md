@@ -6,7 +6,7 @@
 
 Editing pages on our wiki is quick and clean with mark down
 
-large headers:`## Header`
+large headers:`## Header`<br>
 smaller header: `### Header`
 
 Lists:<br>
