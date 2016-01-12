@@ -5,7 +5,8 @@ Table of contents
   * [Formatting your pages](#Formatting-your-pages)
   * [Table of contents](#Table-of-contents)
 
-## Editing pages
+Editing Pages
+------------
 
 Editing pages on our wiki is quick and clean with mark down
 
@@ -39,14 +40,15 @@ Markdown | Less | Pretty
 1 | 2 | 3
 ```
 
-## Formatting your pages
+Formatting your pages
+------------
 
 Be sure to separate each section with a header or line break!
 
-## Table of Contents
+Table of Contents
+------------
 ```
 Table of contents
-=================
 
   * [Spaces are seperated by dashs](#Spaces-are-seperated-by-dashs)
   * [Section TWO](#Section-TWO)
