@@ -51,10 +51,11 @@ Be sure to separate each section with a header or line break!
 
 Table of Contents
 ------------
+everything in `[This box]` can have spaces and capitals everything in `(this-box)` must be lowercase and replace spaces with -
 ```
 Table of contents
 
-  * [Spaces are seperated by dashs](#Spaces-are-seperated-by-dashs)
-  * [Section TWO](#Section-TWO)
-  * [Section 3](#Section-3)
+  * [Spaces are seperated by dashs](#spaces-are-seperated-by-dashs)
+  * [Section TWO](#section-two)
+  * [Section 3](#section-3)
 ```
