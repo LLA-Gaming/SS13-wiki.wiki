@@ -16,7 +16,7 @@ Table of contents
    * [Mech Equipment](#mech-equipment)
    * [Mech Weapons](#mech-weapons)
 
-# Construction
+## Construction
 
 ### Ripley APLU
 todo
@@ -43,5 +43,19 @@ todo
 todo
 
 
-Handling and Repairs
---------------
+## Handling and Repairs
+
+### Unlocking Mechs
+todo
+
+### Mech Repairs
+todo
+
+### Mech Batteries
+todo
+
+### Mech Equipment
+todo
+
+### Mech Weapons
+todo
