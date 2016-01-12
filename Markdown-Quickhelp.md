@@ -2,17 +2,15 @@
   * [Formatting your pages](#formatting-your-pages)
   * [Table of contents](#table-of-contents)
 
-Editing Pages
-------------
+## Editing Pages
 
 Editing pages on our wiki is quick and clean with mark down
 
 large headers:<br>
 ```
-Header
-------------
+## Header
 ```
-smaller header: `## Header`
+smaller header: `### Header`
 
 Lists:<br>
 `* List Thing 1`<br>
@@ -41,13 +39,12 @@ Markdown | Less | Pretty
 1 | 2 | 3
 ```
 
-Formatting your pages
-------------
+## Formatting your pages
 
 Be sure to separate each section with a header or line break!
 
-Table of Contents
-------------
+## Table of Contents
+
 everything in `[This box]` can have spaces and capitals everything in `(this-box)` must be lowercase and replace spaces with -
 ```
 Table of contents
