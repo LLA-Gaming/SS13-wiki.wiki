@@ -1,6 +1,3 @@
-Table of contents
-=================
-
   * [Editing pages](#editing-pages)
   * [Formatting your pages](#formatting-your-pages)
   * [Table of contents](#table-of-contents)
