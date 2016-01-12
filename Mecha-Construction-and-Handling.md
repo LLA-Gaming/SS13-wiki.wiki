@@ -13,3 +13,6 @@ Table of contents
    * [Unlocking Mechs](#unlocking-mechs)
    * [Mech Repairs](#mech-repairs)
    * [Mech Batteries](#mech-batteries)
+   * [Mech Equipment](#mech-equipment)
+   * [Mech Weapons](#mech-weapons)
+--------------
