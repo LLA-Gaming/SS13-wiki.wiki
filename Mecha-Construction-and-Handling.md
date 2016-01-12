@@ -1,6 +1,6 @@
 Table of contents
 
- * Construction
+ * [Construction](#construction)
    * [Ripley APLU](#ripley-aplu)
    * [Firefighter APLU](#firefighter-aplu)
    * [Odysseus](#odysseus)
@@ -9,7 +9,7 @@ Table of contents
    * [Durand](#durand)
    * [Marauder](#marauder)
    * [Phazon](#phazon)
- * Handling and Repairs
+ * [Handling and Repairs](#handling-and-repairs)
    * [Unlocking Mechs](#unlocking-mechs)
    * [Mech Repairs](#mech-repairs)
    * [Mech Batteries](#mech-batteries)
@@ -17,4 +17,32 @@ Table of contents
    * [Mech Weapons](#mech-weapons)
 
 Construction
+--------------
+
+## Ripley APLU
+todo
+
+## Firefighter APLU
+todo
+
+## Odysseus
+todo
+
+## Gygax
+todo
+
+## H.O.N.K.
+todo
+
+## Durand
+todo
+
+## Marauder
+todo
+
+## Phazon
+todo
+
+
+Handling and Repairs
 --------------
