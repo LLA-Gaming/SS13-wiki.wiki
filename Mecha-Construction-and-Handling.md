@@ -133,13 +133,41 @@ Requires bananium sheets to complete.
 Mech Complete (why are you building this you monster... You probably think stealing ID's is funny too) 
 
 ### Durand
-todo
 
-### Marauder
-todo
+* Create all of the Durand parts using the exosuit fabricator.
+* Assemble all of the Durand parts to the chassis (except the Armor plates)
+* Wrench
+* Screwdriver
+* Cable Coil
+* Wirecutters
+* Durand Main Circuitboard (from R&D)
+* Screwdriver
+* Durand Peripherals Circuitboard (from R&D)
+* Screwdriver
+* Durand Targeting Circuitboard (from R&D)
+* Screwdriver
+* Add a Advanced Scanning Module (from R&D)
+* Screwdriver
+* Add a Super Capacitor (from R&D)
+* Screwdriver
+* 5 pieces of Metal
+* Wrench
+    Welding Tool Welding Tool
+    Durand Armor Plates Add Durand Armor Plates (Made in the Exosuit Fabricator)
+    Wrench Wrench
+    Welding Tool Welding Tool
+
 
 ### Phazon
-todo
+The Phazon is the most advanced exosuit.
+
+Phazons are extremely fast and versatile, but have weak armor compared to other combat exosuits.
+
+Phasing function: Allows the exosuit to move through solid objects (but not people) at a large energy cost per step.
+
+Rearrange microtool arrays function: Changes your melee damage type (fists are brute, torch is fire, toxic injector injects toxin). 
+
+This exosuit cannot be constructed and must be found through space exploration
 
 
 ## Handling and Repairs
