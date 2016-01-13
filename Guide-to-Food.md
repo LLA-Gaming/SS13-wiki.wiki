@@ -12,7 +12,7 @@
    * [Salads](#salads)
    * [Pies](#pies)
    * [Cakes](#cakes)
-   * [Sidedish](#side-dishes)
+   * [Sidedishes](#side-dishes)
    * [Pastries](#pastries)
    * [Sweets](#sweets)
    * [Exotic](#exotic)
@@ -37,6 +37,7 @@ A troubling problem for all station goers who enjoy food too much, without worki
 
 ##Microwave Recipes
 Note: Milk, Berry Juice, Soy Sauce, Hot Sauce, Cold Sauce, and Soy Milk are all measured off of reagent units rather then containers (like in previous version). They can be poured directly into the microwave. Additionally, you only need at LEAST the suggested amount of those ingredients instead of exactly the right amount. 
+
 ###Burgers
 |Recipe|Ingredients|Notes|
 |---|---|---|
@@ -52,3 +53,83 @@ Note: Milk, Berry Juice, Soy Sauce, Hot Sauce, Cold Sauce, and Soy Milk are all 
 |Appendix Burger | 5 Flour + 1 Appendix | Tastes like appendicitis
 |Big Bite Burger | 3 Meat + 5 Flour | Forget the Big Mac.
 |Super Bite Burger | 15 Flour + 3 Cheese Wedges + 5 Meat + 4 Tomato + 2 Egg + 5 units of Salt + 5 units of Pepper | If this doesn't clog their arteries, nothing will. Two bites will take you from starving to overfed. 
+
+###Burgers
+|Recipe|Ingredients|Notes|
+|---|---|---|
+|todo |5 Stuff + 1 thing| notes about what this food does |
+
+###Breads and Sandwichs
+|Recipe|Ingredients|Notes|
+|---|---|---|
+|todo |5 Stuff + 1 thing| notes about what this food does |
+
+
+###Pizza
+|Recipe|Ingredients|Notes|
+|---|---|---|
+|todo |5 Stuff + 1 thing| notes about what this food does |
+
+
+###Pastas
+|Recipe|Ingredients|Notes|
+|---|---|---|
+|todo |5 Stuff + 1 thing| notes about what this food does |
+
+
+###Soups and Stews
+|Recipe|Ingredients|Notes|
+|---|---|---|
+|todo |5 Stuff + 1 thing| notes about what this food does |
+
+
+###Seafood
+|Recipe|Ingredients|Notes|
+|---|---|---|
+|todo |5 Stuff + 1 thing| notes about what this food does |
+
+
+###Meat
+|Recipe|Ingredients|Notes|
+|---|---|---|
+|todo |5 Stuff + 1 thing| notes about what this food does |
+
+
+###Salids
+|Recipe|Ingredients|Notes|
+|---|---|---|
+|todo |5 Stuff + 1 thing| notes about what this food does |
+
+###Pies
+|Recipe|Ingredients|Notes|
+|---|---|---|
+|todo |5 Stuff + 1 thing| notes about what this food does |
+
+###Cakes
+|Recipe|Ingredients|Notes|
+|---|---|---|
+|todo |5 Stuff + 1 thing| notes about what this food does |
+
+###Side dishes
+|Recipe|Ingredients|Notes|
+|---|---|---|
+|todo |5 Stuff + 1 thing| notes about what this food does |
+
+###Pastries
+|Recipe|Ingredients|Notes|
+|---|---|---|
+|todo |5 Stuff + 1 thing| notes about what this food does |
+
+
+###Sweets
+|Recipe|Ingredients|Notes|
+|---|---|---|
+|todo |5 Stuff + 1 thing| notes about what this food does |
+
+###Exotic
+|Recipe|Ingredients|Notes|
+|---|---|---|
+|todo |5 Stuff + 1 thing| notes about what this food does |
+
+
+
