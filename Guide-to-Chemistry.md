@@ -15,64 +15,64 @@ Each recipe is organized into a bulleted list. Sub bullets of a reagent listed a
 
 |Name |Recipe |Resulting Amount|
 |---|---|---|
-|Explosion|1 part Water 1 part Potassium |N/A|
-|EMP Pulse|1 part Uranium 1 part Iron |N/A|
-|Sleep Toxin|1 part Chloral Hydrate - 1 part is made by: 1 part Ethanol 3 parts Chlorine 1 part Water 4 parts Sugar |5|
-|Sterilizine|1 part Ethanol 1 part Anti-Toxin (Dylovene) - 1 part is made by: 1 part Silicon 1 part Potassium 1 part Nitrogen 1 part Chlorine |3|
-|Inaprovaline|1 part Oxygen 1 part Carbon 1 part Sugar |3|
-|Anti-Toxin (Dylovene)|1 part Silicon 1 part Potassium 1 part Nitrogen |3|
-|Unstable mutagen|1 part Radium 1 part Phosphorus 1 part Chlorine |3|
-|Thermite|1 part Aluminium 1 part Iron 1 part Oxygen |3|
-|Lexorin|1 part Plasma 1 part Hydrogen 1 part Nitrogen |3|
-|Space Drugs|1 part Mercury 1 part Sugar 1 part Lithium |3|
-|Space Lube|1 part Water 1 part Silicon 1 part Oxygen |4|
-|Polytrinic acid|1 part Sulphuric acid 1 part Chlorine 1 part Potassium |3|
-|Synaptizine|1 part Sugar 1 part Lithium 1 part Water |3|
-|Hyronalin|1 part Radium 1 part Anti-Toxin (Dylovene) - 1 part is made by: 1 part Silicon 1 part Potassium 1 part Nitrogen |2|
-|Arithrazine|1 part Hyronalin - 1 part is made by: 1 part Radium 1 part Anti-Toxin (Dylovene) - 1 part is made by: 1 part Silicon 1 part Potassium 1 part Nitrogen 1 part Hydrogen |2|
-|Impedrezene|1 part Mercury 1 part Oxygen 1 part Sugar |2|
-|Kelotane|1 part Silicon 1 part Carbon |2|
-|Leporazine|1 part Silicon 1 part Copper CATALYST: 5 parts Plasma |2|
-|Cryptobiolin|1 part Potassium 1 part Oxygen 1 part Sugar |3|
-|Tricordrazine|1 part Inaprovaline - 1 part is made by: 1 part Oxygen 1 part Carbon 1 part Sugar 1 part Anti-Toxin (Dylovene) - 1 part is made by: 1 part Silicon 1 part Potassium 1 part Nitrogen |2|
-|Alkysine|1 part Chlorine 1 part Nitrogen 1 part Anti-Toxin (Dylovene) - 1 part is made by: 1 part Silicon 1 part Potassium 1 part Nitrogen |2|
-|Dexalin|2 parts Oxygen CATALYST: 5 parts Plasma |1|
-|Dermaline|1 part Oxygen 1 part Phosphorus 1 part Kelotane - 1 part is made by: 1 part Silicon 1 part Carbon |3|
-|Dexalin Plus|1 part Dexalin - 1 part is made by: 2 parts Oxygen CATALYST: 5 parts Plasma 1 part Carbon 1 part Iron |3|
-|Bicaridine|1 part Inaprovaline - 1 part is made by: 1 part Oxygen 1 part Carbon 1 part Sugar 1 part Carbon |2|
-|Hyperzine|1 part Sugar 1 part Phosphorus 1 part Sulfur |3|
-|Ryetalyn|1 part Arithrazine - 1 part is made by: 1 part Hyronalin - 1 part is made by: 1 part Radium 1 part Anti-Toxin (Dylovene) - 1 part is made by: 1 part Silicon 1 part Potassium 1 part Nitrogen 1 part Hydrogen 1 part Carbon |2|
-|Cryoxadone|1 part Dexalin - 1 part is made by: 2 parts Oxygen CATALYST: 5 parts Plasma 1 part Water 1 part Oxygen |3|
-|Clonexadone|1 part Cryoxadone - 1 part is made by: 1 part Dexalin - 1 part is made by: 2 parts Oxygen CATALYST: 5 parts Plasma 1 part Water 1 part Oxygen 1 part Sodium CATALYST: 5 parts Plasma |2|
-|Spaceacillin|1 part Cryptobiolin - 1 part is made by: 1 part Potassium 1 part Oxygen 1 part Sugar 1 part Inaprovaline - 1 part is made by: 1 part Oxygen 1 part Carbon 1 part Sugar |2|
-|Imidazoline|1 part Carbon 1 part Hydrogen 1 part Anti-Toxin (Dylovene) - 1 part is made by: 1 part Silicon 1 part Potassium 1 part Nitrogen |2|
-|Ethylredoxrazine|1 part Oxygen 1 part Anti-Toxin (Dylovene) - 1 part is made by: 1 part Silicon 1 part Potassium 1 part Nitrogen 1 part Carbon |3|
-|Saline|1 part Table Salt - 1 part is made by: 1 part Sodium 1 part Chlorine 4 parts Water |4|
-|Glycerol|3 parts Corn Oil 1 part Sulphuric acid |1|
-|Nitroglycerin|1 part Glycerol - 1 part is made by: 3 parts Corn Oil 1 part Sulphuric acid 1 part Polytrinic acid - 1 part is made by: 1 part Sulphuric acid 1 part Chlorine 1 part Potassium 1 part Sulphuric acid |2|
-|Table Salt|1 part Sodium 1 part Chlorine |2|
-|Flash powder|1 part Aluminium 1 part Potassium 1 part Sulfur |N/A|
-|Napalm|1 part Aluminium 1 part Plasma 1 part Sulphuric acid |N/A|
-|Smoke|1 part Potassium 1 part Sugar 1 part Phosphorus |N/A|
-|Chloral Hydrate|1 part Ethanol 3 parts Chlorine 1 part Water |1|
-|Zombie Powder|5 parts Carpotoxin 5 parts Sleep Toxin - 1 part is made by: 1 part Chloral Hydrate - 1 part is made by: 1 part Ethanol 3 parts Chlorine 1 part Water 4 parts Sugar 5 parts Copper |2|
-|Rezadone|1 part Carpotoxin 1 part Cryptobiolin - 1 part is made by: 1 part Potassium 1 part Oxygen 1 part Sugar 1 part Copper |3|
-|Mindbreaker Toxin|1 part Silicon 1 part Hydrogen 1 part Anti-Toxin (Dylovene) - 1 part is made by: 1 part Silicon 1 part Potassium 1 part Nitrogen |5|
-|Lipozine|1 part Table Salt - 1 part is made by: 1 part Sodium 1 part Chlorine 1 part Ethanol 1 part Radium |3|
-|Solid Plasma|5 parts Carbon 5 parts Clonexadone - 1 part is made by: 1 part Cryoxadone - 1 part is made by: 1 part Dexalin - 1 part is made by: 2 parts Oxygen CATALYST: 5 parts Plasma 1 part Water 1 part Oxygen 1 part Sodium CATALYST: 5 parts Plasma 20 parts Plasma |N/A|
-|Solid Silver|5 parts Carbon 5 parts Clonexadone - 1 part is made by: 1 part Cryoxadone - 1 part is made by: 1 part Dexalin - 1 part is made by: 2 parts Oxygen CATALYST: 5 parts Plasma 1 part Water 1 part Oxygen 1 part Sodium CATALYST: 5 parts Plasma 20 parts Silver |N/A|
-|Solid Gold|5 parts Carbon 5 parts Clonexadone - 1 part is made by: 1 part Cryoxadone - 1 part is made by: 1 part Dexalin - 1 part is made by: 2 parts Oxygen CATALYST: 5 parts Plasma 1 part Water 1 part Oxygen 1 part Sodium CATALYST: 5 parts Plasma 20 parts Gold |N/A|
-|Solid Uranium|5 parts Carbon 5 parts Clonexadone - 1 part is made by: 1 part Cryoxadone - 1 part is made by: 1 part Dexalin - 1 part is made by: 2 parts Oxygen CATALYST: 5 parts Plasma 1 part Water 1 part Oxygen 1 part Sodium CATALYST: 5 parts Plasma 20 parts Uranium |N/A|
-|Condensed Capsaicin|1 part Capsaicin Oil 5 parts Ethanol |5|
-|Virus Food|1 part Water 1 part Milk |3|
-|Foam surfactant|2 parts Fluorine 2 parts Carbon 1 part Sulphuric acid |5|
-|Foam|1 part Fluorosurfactant 1 part Water |N/A|
-|Metal Foam|3 parts Aluminium 1 part Foaming agent - 1 part is made by: 1 part Lithium 1 part Hydrogen 1 part Polytrinic acid - 1 part is made by: 1 part Sulphuric acid 1 part Chlorine 1 part Potassium |N/A|
-|Iron Foam|3 parts Iron 1 part Foaming agent - 1 part is made by: 1 part Lithium 1 part Hydrogen 1 part Polytrinic acid - 1 part is made by: 1 part Sulphuric acid 1 part Chlorine 1 part Potassium |N/A|
-|Foaming Agent|1 part Lithium 1 part Hydrogen |1|
-|Ammonia|3 parts Hydrogen 1 part Nitrogen |3|
-|Diethylamine|1 part Ammonia - 1 part is made by: 3 parts Hydrogen 1 part Nitrogen 1 part Ethanol |2|
-|Space cleaner|1 part Ammonia - 1 part is made by: 3 parts Hydrogen 1 part Nitrogen 1 part Water |2|
-|Plant-B-Gone|1 part Toxin 4 parts Water |5|
-|Weed Killer|1 part Toxin 4 parts Ammonia - 1 part is made by: 3 parts Hydrogen 1 part Nitrogen |5|
-|Pest Killer|1 part Toxin 4 parts Ethanol |5|
+|Explosion|<ul><li>1 part Water</li><li>1 part Potassium</li>|N/A|
+|EMP Pulse|<ul><li>1 part Uranium</li><li>1 part Iron</li>|N/A|
+|Sleep Toxin|<ul><li>1 part Chloral Hydrate</li><ul><li>1 part Ethanol</li><li>3 parts Chlorine</li><li>1 part Water</li></ul><li>4 parts Sugar</li>|5|
+|Sterilizine|<ul><li>1 part Ethanol</li><li>1 part Anti-Toxin (Dylovene)</li><ul><li>1 part Silicon</li><li>1 part Potassium</li><li>1 part Nitrogen</li><li>1 part Chlorine</li>|3|
+|Inaprovaline|<ul><li>1 part Oxygen</li><li>1 part Carbon</li><li>1 part Sugar</li>|3|
+|Anti-Toxin (Dylovene)|<ul><li>1 part Silicon</li><li>1 part Potassium</li><li>1 part Nitrogen</li>|3|
+|Unstable mutagen|<ul><li>1 part Radium</li><li>1 part Phosphorus</li><li>1 part Chlorine</li>|3|
+|Thermite|<ul><li>1 part Aluminium</li><li>1 part Iron</li><li>1 part Oxygen</li>|3|
+|Lexorin|<ul><li>1 part Plasma</li><li>1 part Hydrogen</li><li>1 part Nitrogen</li>|3|
+|Space Drugs|<ul><li>1 part Mercury</li><li>1 part Sugar</li><li>1 part Lithium</li>|3|
+|Space Lube|<ul><li>1 part Water</li><li>1 part Silicon</li><li>1 part Oxygen</li>|4|
+|Polytrinic acid|<ul><li>1 part Sulphuric acid</li><li>1 part Chlorine</li><li>1 part Potassium</li>|3|
+|Synaptizine|<ul><li>1 part Sugar</li><li>1 part Lithium</li><li>1 part Water</li>|3|
+|Hyronalin|<ul><li>1 part Radium</li><li>1 part Anti-Toxin (Dylovene)</li><ul><li>1 part Silicon</li><li>1 part Potassium</li><li>1 part Nitrogen</li>|2|
+|Arithrazine|<ul><li>1 part Hyronalin</li><ul><li>1 part Radium</li><li>1 part Anti-Toxin (Dylovene)</li><ul><li>1 part Silicon</li><li>1 part Potassium</li><li>1 part Nitrogen</li><li>1 part Hydrogen</li>|2|
+|Impedrezene|<ul><li>1 part Mercury</li><li>1 part Oxygen</li><li>1 part Sugar</li>|2|
+|Kelotane|<ul><li>1 part Silicon</li><li>1 part Carbon</li>|2|
+|Leporazine|<ul><li>1 part Silicon</li><li>1 part Copper</li><li>CATALYST: 5 parts Plasma</li>|2|
+|Cryptobiolin|<ul><li>1 part Potassium</li><li>1 part Oxygen</li><li>1 part Sugar</li>|3|
+|Tricordrazine|<ul><li>1 part Inaprovaline</li><ul><li>1 part Oxygen</li><li>1 part Carbon</li><li>1 part Sugar</li></ul><li>1 part Anti-Toxin (Dylovene)</li><ul><li>1 part Silicon</li><li>1 part Potassium</li><li>1 part Nitrogen</li></ul>|2|
+|Alkysine|<ul><li>1 part Chlorine</li><li>1 part Nitrogen</li><li>1 part Anti-Toxin (Dylovene)</li><ul><li>1 part Silicon</li><li>1 part Potassium</li><li>1 part Nitrogen</li>|2|
+|Dexalin|<ul><li>2 parts Oxygen</li><li>CATALYST: 5 parts Plasma</li>|1|
+|Dermaline|<ul><li>1 part Oxygen</li><li>1 part Phosphorus</li><li>1 part Kelotane</li><ul><li>1 part Silicon</li><li>1 part Carbon</li>|3|
+|Dexalin Plus|<ul><li>1 part Dexalin</li><ul><li>2 parts Oxygen</li><li>CATALYST: 5 parts Plasma</li><li>1 part Carbon</li><li>1 part Iron</li>|3|
+|Bicaridine|<ul><li>1 part Inaprovaline</li><ul><li>1 part Oxygen</li><li>1 part Carbon</li><li>1 part Sugar</li><li>1 part Carbon</li>|2|
+|Hyperzine|<ul><li>1 part Sugar</li><li>1 part Phosphorus</li><li>1 part Sulfur</li>|3|
+|Ryetalyn|<ul><li>1 part Arithrazine</li><ul><li>1 part Hyronalin</li><ul><li>1 part Radium</li><li>1 part Anti-Toxin (Dylovene)</li><ul><li>1 part Silicon</li><li>1 part Potassium</li><li>1 part Nitrogen</li><li>1 part Hydrogen</li><li>1 part Carbon</li>|2|
+|Cryoxadone|<ul><li>1 part Dexalin</li><ul><li>2 parts Oxygen</li><li>CATALYST: 5 parts Plasma</li><li>1 part Water</li><li>1 part Oxygen</li>|3|
+|Clonexadone|<ul><li>1 part Cryoxadone</li><ul><li>1 part Dexalin</li><ul><li>2 parts Oxygen</li><li>CATALYST: 5 parts Plasma</li><li>1 part Water</li><li>1 part Oxygen</li><li>1 part Sodium</li><li>CATALYST: 5 parts Plasma</li>|2|
+|Spaceacillin|<ul><li>1 part Cryptobiolin</li><ul><li>1 part Potassium</li><li>1 part Oxygen</li><li>1 part Sugar</li><li>1 part Inaprovaline</li><ul><li>1 part Oxygen</li><li>1 part Carbon</li><li>1 part Sugar</li>|2|
+|Imidazoline|<ul><li>1 part Carbon</li><li>1 part Hydrogen</li><li>1 part Anti-Toxin (Dylovene)</li><ul><li>1 part Silicon</li><li>1 part Potassium</li><li>1 part Nitrogen</li>|2|
+|Ethylredoxrazine|<ul><li>1 part Oxygen</li><li>1 part Anti-Toxin (Dylovene)</li><ul><li>1 part Silicon</li><li>1 part Potassium</li><li>1 part Nitrogen</li><li>1 part Carbon</li>|3|
+|Saline|<ul><li>1 part Table Salt</li><ul><li>1 part Sodium</li><li>1 part Chlorine</li></ul><li>4 parts Water</li>|4|
+|Glycerol|<ul><li>3 parts Corn Oil</li><li>1 part Sulphuric acid</li>|1|
+|Nitroglycerin|<ul><li>1 part Glycerol</li><ul><li>3 parts Corn Oil</li><li>1 part Sulphuric acid</li><li>1 part Polytrinic acid</li><ul><li>1 part Sulphuric acid</li><li>1 part Chlorine</li><li>1 part Potassium</li><li>1 part Sulphuric acid</li>|2|
+|Table Salt|<ul><li>1 part Sodium</li><li>1 part Chlorine</li>|2|
+|Flash powder|<ul><li>1 part Aluminium</li><li>1 part Potassium</li><li>1 part Sulfur</li>|N/A|
+|Napalm|<ul><li>1 part Aluminium</li><li>1 part Plasma</li><li>1 part Sulphuric acid</li>|N/A|
+|Smoke|<ul><li>1 part Potassium</li><li>1 part Sugar</li><li>1 part Phosphorus</li>|N/A|
+|Chloral Hydrate|<ul><li>1 part Ethanol</li><li>3 parts Chlorine</li><li>1 part Water</li>|1|
+|Zombie Powder|<ul><li>5 parts Carpotoxin</li><li>5 parts Sleep Toxin</li><ul><li>1 part Chloral Hydrate</li><ul><li>1 part Ethanol</li><li>3 parts Chlorine</li><li>1 part Water</li></ul><li>4 parts Sugar</li><li>5 parts Copper</li>|2|
+|Rezadone|<ul><li>1 part Carpotoxin</li><li>1 part Cryptobiolin</li><ul><li>1 part Potassium</li><li>1 part Oxygen</li><li>1 part Sugar</li><li>1 part Copper</li>|3|
+|Mindbreaker Toxin|<ul><li>1 part Silicon</li><li>1 part Hydrogen</li><li>1 part Anti-Toxin (Dylovene)</li><ul><li>1 part Silicon</li><li>1 part Potassium</li><li>1 part Nitrogen</li>|5|
+|Lipozine|<ul><li>1 part Table Salt</li><ul><li>1 part Sodium</li><li>1 part Chlorine</li><li>1 part Ethanol</li><li>1 part Radium</li>|3|
+|Solid Plasma|<ul><li>5 parts Carbon</li><li>5 parts Clonexadone</li><ul><li>1 part Cryoxadone</li><ul><li>1 part Dexalin</li><ul><li>2 parts Oxygen</li><li>CATALYST: 5 parts Plasma</li><li>1 part Water</li><li>1 part Oxygen</li><li>1 part Sodium</li><li>CATALYST: 5 parts Plasma</li><li>20 parts Plasma</li>|N/A|
+|Solid Silver|<ul><li>5 parts Carbon</li><li>5 parts Clonexadone</li><ul><li>1 part Cryoxadone</li><ul><li>1 part Dexalin</li><ul><li>2 parts Oxygen</li><li>CATALYST: 5 parts Plasma</li><li>1 part Water</li><li>1 part Oxygen</li><li>1 part Sodium</li><li>CATALYST: 5 parts Plasma</li><li>20 parts Silver</li>|N/A|
+|Solid Gold|<ul><li>5 parts Carbon</li><li>5 parts Clonexadone</li><ul><li>1 part Cryoxadone</li><ul><li>1 part Dexalin</li><ul><li>2 parts Oxygen</li><li>CATALYST: 5 parts Plasma</li><li>1 part Water</li><li>1 part Oxygen</li><li>1 part Sodium</li><li>CATALYST: 5 parts Plasma</li><li>20 parts Gold</li>|N/A|
+|Solid Uranium|<ul><li>5 parts Carbon</li><li>5 parts Clonexadone</li><ul><li>1 part Cryoxadone</li><ul><li>1 part Dexalin</li><ul><li>2 parts Oxygen</li><li>CATALYST: 5 parts Plasma</li><li>1 part Water</li><li>1 part Oxygen</li><li>1 part Sodium</li><li>CATALYST: 5 parts Plasma</li><li>20 parts Uranium</li>|N/A|
+|Condensed Capsaicin|<ul><li>1 part Capsaicin Oil</li><li>5 parts Ethanol</li>|5|
+|Virus Food|<ul><li>1 part Water</li><li>1 part Milk</li>|3|
+|Foam surfactant|<ul><li>2 parts Fluorine</li><li>2 parts Carbon</li><li>1 part Sulphuric acid</li>|5|
+|Foam|<ul><li>1 part Fluorosurfactant</li><li>1 part Water</li>|N/A|
+|Metal Foam|<ul><li>3 parts Aluminium</li><li>1 part Foaming agent</li><ul><li>1 part Lithium</li><li>1 part Hydrogen</li></ul><li>1 part Polytrinic acid</li><ul><li>1 part Sulphuric acid</li><li>1 part Chlorine</li><li>1 part Potassium</li>|N/A|
+|Iron Foam|<ul><li>3 parts Iron</li><li>1 part Foaming agent</li><ul><li>1 part Lithium</li><li>1 part Hydrogen</li><li>1 part Polytrinic acid</li><ul><li>1 part Sulphuric acid</li><li>1 part Chlorine</li><li>1 part Potassium</li>|N/A|
+|Foaming Agent|<ul><li>1 part Lithium</li><li>1 part Hydrogen</li>|1|
+|Ammonia|<ul><li>3 parts Hydrogen</li><li>1 part Nitrogen</li>|3|
+|Diethylamine|<ul><li>1 part Ammonia</li><ul><li>3 parts Hydrogen</li><li>1 part Nitrogen</li><li>1 part Ethanol</li>|2|
+|Space cleaner|<ul><li>1 part Ammonia</li><ul><li>3 parts Hydrogen</li><li>1 part Nitrogen</li><li>1 part Water</li>|2|
+|Plant-B-Gone|<ul><li>1 part Toxin</li><li>4 parts Water</li>|5|
+|Weed Killer|<ul><li>1 part Toxin</li><li>4 parts Ammonia</li><ul><li>3 parts Hydrogen</li><li>1 part Nitrogen</li>|5|
+|Pest Killer|<ul><li>1 part Toxin</li><li>4 parts Ethanol</li>|5|
