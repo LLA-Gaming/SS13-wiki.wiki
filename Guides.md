@@ -4,6 +4,8 @@
 * [[Guide to Hydroponics]]
 * [[Guide to Hacking]]
 * [[Guide to Cargo Sorting]]
+* [[Guide to Space Pod Construction]]
+* [[Guide to Space Travel]]
 
 ## Science Guides
 
