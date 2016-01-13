@@ -20,6 +20,9 @@
  * [Juicing-and-Mixing](#juicing-and-mixing)
  * [Processor](#processor)
  * [Vending Machines](#vending-machines)
+   * [Junk Food](#junk-food)
+   * [Junk Drinks](#junk-drinks)
+   * [Hot Drinks](#hot-drinks)
 
 ## Fullness
 
@@ -132,4 +135,35 @@ Note: Milk, Berry Juice, Soy Sauce, Hot Sauce, Cold Sauce, and Soy Milk are all 
 |todo |5 Stuff + 1 thing| notes about what this food does |
 
 
+##Ice Cream Vat
+|Recipe|Ingredients|Notes|
+|---|---|---|
+|todo |5 Stuff + 1 thing| notes about what this food does |
+
+##Juicing and Mixing
+|Recipe|Ingredients|Notes|
+|---|---|---|
+|todo |5 Stuff + 1 thing| notes about what this food does |
+
+##Processor
+|Recipe|Ingredients|Notes|
+|---|---|---|
+|todo |5 Stuff + 1 thing| notes about what this food does |
+
+##Vending Machines
+
+###Junk Food
+|Product|Notes|
+|---|---|
+|todo | notes about what this food/drink does |
+
+###Junk Drinks
+|Product|Notes|
+|---|---|
+|todo | notes about what this food/drink does |
+
+###Hot Drinks
+|Product|Notes|
+|---|---|
+|todo | notes about what this food/drink does |
 
