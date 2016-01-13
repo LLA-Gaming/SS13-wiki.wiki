@@ -1,18 +1,9 @@
- * [[#microwave-recipes]]
-   * [Ripley APLU](#ripley-aplu)
-   * [Firefighter APLU](#firefighter-aplu)
-   * [Odysseus](#odysseus)
-   * [Gygax](#gygax)
-   * [H.O.N.K.](#honk)
-   * [Durand](#durand)
-   * [Phazon](#phazon)
- * [Handling and Repairs](#handling-and-repairs)
-   * [Unlocking Mechs](#unlocking-mechs)
-   * [Exosuit Repairs](#exosuit-repairs)
-   * [Exosuit Battery Replacement](#exosuit-battery-replacement)
-   * [Exosuit Equipment](#exosuit-equipment)
-   * [Exosuit Weapons](#exosuit-weapons)
-
+ * [Microwave Recipes](#microwave-recipes)
+   * [Burgers](#burgers)
+ * [Ice Cream Vat](#ice-cream-vat)
+ * [Juicing-and-Mixing](#juicing-and-mixing)
+ * [Processor](#processor)
+ * [Vending Machines](#vending-machines)
 ##Microwave Recipes
 Note: Milk, Berry Juice, Soy Sauce, Hot Sauce, Cold Sauce, and Soy Milk are all measured off of reagent units rather then containers (like in previous version). They can be poured directly into the microwave. Additionally, you only need at LEAST the suggested amount of those ingredients instead of exactly the right amount. 
 ###Burgers
