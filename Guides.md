@@ -1,37 +1,37 @@
 ## General Guides
 
-* [[Guide to Food and Drinks]] todo
-* [[Guide to Hydroponics]] todo
-* [[Guide to Hacking]] todo
-* [[Guide to Cargo Sorting]] todo
+* [[Guide to Food and Drinks]]
+* [[Guide to Hydroponics]]
+* [[Guide to Hacking]]
+* [[Guide to Cargo Sorting]]
 
 ## Science Guides
 
-* [[Guide to Research and Development]] todo
-* [[Guide to Robotics]] todo
-* [[Guide to Toxins]] todo
-* [[Guide to Xenobiology]] todo
-* [[Guide to Telescience]] todo
+* [[Guide to Research and Development]]
+* [[Guide to Robotics]]
+* [[Guide to Toxins]]
+* [[Guide to Xenobiology]]
+* [[Guide to Telescience]]
 
 ## Medical Guides
 
-* [[Guide to Medicine]] todo
-* [[Guide to Chemistry]] todo
-* [[Guide to Genetics]] todo
-* [[Guide to Diseases]] todo
-* [[Guide to Surgery]] todo
+* [[Guide to Medicine]]
+* [[Guide to Chemistry]]
+* [[Guide to Genetics]]
+* [[Guide to Diseases]]
+* [[Guide to Surgery]]
 
 ## Engineering Guides
 
-* [[Guide to Construction]] todo
-* [[Guide to Machine Construction]] todo
-* [[Guide to Singularity]]todo
-* [[Guide to Atmospherics]]todo
-* [[Guide to Telecommunications]] todo
-* [[Guide to NTSL Scripts]] todo
+* [[Guide to Construction]]
+* [[Guide to Machine Construction]]
+* [[Guide to Singularity]]
+* [[Guide to Atmospherics]]
+* [[Guide to Telecommunications]]
+* [[Guide to NTSL Scripts]]
 
 ## Security Guides
 
 * [[Space Law]]
-* [[Standard Operating Procedures]] todo
-* [[Guide to Security]] todo
+* [[Standard Operating Procedures]]
+* [[Guide to Security]]
