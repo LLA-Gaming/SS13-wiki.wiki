@@ -204,15 +204,23 @@ Turn Maintenance Mode on (from the menu when you activate it with your ID), and 
 ### Exosuit Equipment
 |Equipment|Description|Can be attached to|
 |---|---|---|
-|![](picture) Drill |The drill can completely destroy most objects (with the exception of reinforced walls) in a few seconds. Using the drill on someone will gib them in a few seconds. So don't do that unless you're a traitor.
-
-When used for mining, targeted and two adjacent mineral deposits will be drilled. If Ripley exosuit is equipped with Hydraulic Clamp and has an Ore Box in cargo, all mined ore will be moved to Ore Box. |Any exosuit |
-|![](picture) Drill |The drill can completely destroy most objects (with the exception of reinforced walls) in a few seconds. Using the drill on someone will gib them in a few seconds. So don't do that unless you're a traitor.
-
-When used for mining, targeted and two adjacent mineral deposits will be drilled. If Ripley exosuit is equipped with Hydraulic Clamp and has an Ore Box in cargo, all mined ore will be moved to Ore Box. |Any exosuit |
-|![](picture) Drill |The drill can completely destroy most objects (with the exception of reinforced walls) in a few seconds. Using the drill on someone will gib them in a few seconds. So don't do that unless you're a traitor.
-
-When used for mining, targeted and two adjacent mineral deposits will be drilled. If Ripley exosuit is equipped with Hydraulic Clamp and has an Ore Box in cargo, all mined ore will be moved to Ore Box. |Any exosuit |
+|![](picture-url) Drill |The drill can completely destroy most objects (with the exception of reinforced walls) in a few seconds. Using the drill on someone will gib them in a few seconds. So don't do that unless you're a traitor.| Any Exosuit |
+|![](picture-url) Diamond Drill  |Essentially an upgraded drill. Isn't any stronger, but it is faster (all you need for mining really). Bug R&D to sync their servers and in no time mining can obliterate the asteroid (provided that they bring you diamonds first). | Any Exosuit |
+|![](picture-url) Hydraulic Clamp |Gives it an ability to load objects into cargo compartment, or lets you crush people with it| Ripley |
+|![](picture-url) Extinguisher |Exosuit-mounted extinguisher. Can be refilled by clicking on the Water Tank. | Any Exosuit |
+|![](picture-url) Teleporter |Mecha-mounted teleporter. Can teleport mecha to any location in view.  | Any Exosuit |
+|![](picture-url) Gravitational Catapult |Can be used to throw objects around (S mode) or move them away from target (P mode). | Any Exosuit |
+|![](picture-url) Wormhole Generator |As the name implies, Wormhole Generator creates a wormhole (similar to ones spawned at Space-Time Anomalies event) at target location.  | Any Exosuit |
+|![](picture-url) Mounted RCD |An exosuit-mounted Rapid Construction Device. | Any Exosuit (Except HONK) |
+|![](picture-url) Armor Booster Module (Close Combat Weaponry)  |Boosts exosuit armor against armed melee attacks. Requires energy to operate. | Any Exosuit (Except HONK) |
+|![](picture-url) Armor Booster Module (Ranged Weaponry) |Boosts exosuit armor against ranged attacks. Completely blocks taser shots. Requires energy to operate. | Any Exosuit |
+|![](picture-url) Repair Droid |Automated repair droid. Scans exosuit for damage and repairs it. Can fix almost all types of external or internal damage | Any Exosuit |
+|![](picture-url) Energy Relay |Wirelessly drains energy from any available power channel in area. The performance index is quite low. | Any Exosuit |
+|![](picture-url) Plasma Converter |Generates power using solid plasma as fuel. Pollutes the environment. | Any Exosuit |
+|![](picture-url) ExoNuclear Reactor |Generates power using uranium. Pollutes the environment| Any Exosuit |
+|![](picture-url) Cable Layer |Lays cables. | Any Exosuit |
+|![](picture-url) Syringe Gun |Exosuit-mounted chem synthesizer with syringe gun. Reagents inside are held in stasis, so no reactions will occur. | Odysseus |
+|![](picture-url) Mounted Sleeper | Exo-suit mounted sleeper which can be used to kidnap and heal people.  | Odysseus |
 
 ### Exosuit Weapons
 todo
