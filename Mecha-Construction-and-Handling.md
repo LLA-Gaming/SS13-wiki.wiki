@@ -223,4 +223,16 @@ Turn Maintenance Mode on (from the menu when you activate it with your ID), and 
 |![](picture-url) Mounted Sleeper | Exo-suit mounted sleeper which can be used to kidnap and heal people.  | Odysseus |
 
 ### Exosuit Weapons
-todo
+|Weapon|Description|Can be attached to|
+|---|---|---|
+|![](picture-url) Weapon | Weapon Description  | Durand, Gygax, Honker, Marauder and Phazon  |
+|![](picture-url) Weapon | Weapon Description  | Durand, Gygax, Honker, Marauder and Phazon  |
+|![](picture-url) Weapon | Weapon Description  | Durand, Gygax, Honker, Marauder and Phazon  |
+|![](picture-url) Weapon | Weapon Description  | Durand, Gygax, Honker, Marauder and Phazon  |
+|![](picture-url) Weapon | Weapon Description  | Durand, Gygax, Honker, Marauder and Phazon  |
+|![](picture-url) Weapon | Weapon Description  | Durand, Gygax, Honker, Marauder and Phazon  |
+|![](picture-url) Weapon | Weapon Description  | Durand, Gygax, Honker, Marauder and Phazon  |
+|![](picture-url) Weapon | Weapon Description  | Durand, Gygax, Honker, Marauder and Phazon  |
+|![](picture-url) Weapon | Weapon Description  | HONK |
+|![](picture-url) Weapon | Weapon Description  | HONK  |
+|![](picture-url) Weapon | Weapon Description  | HONK  |
