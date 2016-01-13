@@ -112,7 +112,25 @@ A very fast medical exosuit
 * Welding Tool 
 
 ### H.O.N.K.
-todo
+A clown's mech. For the love of god and all things holy and sacred, don't give the clown a mech. This WILL be annoying if one is made.
+
+Requires bananium sheets to complete. 
+
+* Create all of the H.O.N.K. mech parts in the Exosuit Fabricator.
+* Attach all of the H.O.N.K. mech parts to the H.O.N.K. mech chassis.
+* HONK at the mech with a bike horn.
+* Add the main circuit board.
+* HONK at the mech again.
+* Add the peripherals circuit board.
+* HONK at the mech again.
+* Add the targeting circuit board.
+* HONK
+* Add the clown's mask to the mech.
+* HONK
+* Add clown shoes to it.
+* HONK 
+
+Mech Complete (why are you building this you monster... You probably think stealing ID's is funny too) 
 
 ### Durand
 todo
