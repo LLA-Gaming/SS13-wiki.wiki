@@ -57,11 +57,6 @@ Note: Milk, Berry Juice, Soy Sauce, Hot Sauce, Cold Sauce, and Soy Milk are all 
 |Big Bite Burger | 3 Meat + 5 Flour | Forget the Big Mac.
 |Super Bite Burger | 15 Flour + 3 Cheese Wedges + 5 Meat + 4 Tomato + 2 Egg + 5 units of Salt + 5 units of Pepper | If this doesn't clog their arteries, nothing will. Two bites will take you from starving to overfed. 
 
-###Burgers
-|Recipe|Ingredients|Notes|
-|---|---|---|
-|todo |5 Stuff + 1 thing| notes about what this food does |
-
 ###Breads and Sandwichs
 |Recipe|Ingredients|Notes|
 |---|---|---|
