@@ -30,6 +30,13 @@
 * <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide-to-Telecommunications">Guide to Telecommunications</a> todo
 * <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide-to-NTSL">Guide to NTSL Scripts</a> todo
 
+* [[Guide to Construction]] todo
+* [[Guide to Machine Construction]] todo
+* [[Guide to Singularity]]todo
+* [[Guide to Atmospherics]]todo
+* [[Guide to Telecommunications]] todo
+* [[Guide to NTSL Scripts] todo
+
 ## Security Guides
 
 * <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Space-Law">Space Law</a>
