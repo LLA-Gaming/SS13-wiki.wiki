@@ -1,156 +1,154 @@
 Recipe|Ingredients|Description
 |---|---|---|
-|aesirsalad|todo|todo description|
-|amanita_pie|todo|todo description|
-|amanitajelly|todo|todo description|
-|appendixburger|todo|todo description|
-|applecake|todo|todo description|
-|applepie|todo|todo description|
-|appletart|todo|todo description|
+|Aesir salad|todo|todo description|
+|amanita jelly|todo|todo description|
+|amanita pie|todo|todo description|
+|appendix burger|todo|todo description|
+|apple cake|todo|todo description|
+|apple pie|todo|todo description|
 |baguette|todo|todo description|
-|bananabread|todo|todo description|
-|beans|todo|todo description|
-|beetsoup|todo|todo description|
-|benedict|todo|todo description|
-|berryclafoutis|todo|todo description|
-|berrymuffin|todo|todo description|
-|bigbiteburger|todo|todo description|
-|birthdaycake|todo|todo description|
-|bloodsoup|todo|todo description|
-|blueburger|todo|todo description|
-|boiledegg|todo|todo description|
-|boiledspagetti|todo|todo description|
-|boiledspiderleg|todo|todo description|
-|booberrymuffin|todo|todo description|
+|banana cream pie|todo|todo description|
+|banana-nut bread|todo|todo description|
+|berry clafoutis|todo|todo description|
+|berry muffin|todo|todo description|
+|big bite burger|todo|todo description|
+|birthday cake|todo|todo description|
+|blue burger|todo|todo description|
+|boiled egg|todo|todo description|
+|boiled spagetti|todo|todo description|
+|boiled spider leg|todo|todo description|
+|booberry muffin|todo|todo description|
+|borsh|todo|todo description|
+|brain cake|todo|todo description|
 |brainburger|todo|todo description|
-|braincake|todo|todo description|
 |bread|todo|todo description|
-|burger/human|todo|todo description|
 |burger|todo|todo description|
-|candiedapple|todo|todo description|
-|carpmeat|todo|todo description|
-|carrotcake|todo|todo description|
-|chaosdonut|todo|todo description|
+|burger|todo|todo description|
+|candied apple|todo|todo description|
+|carp sashimi|todo|todo description|
+|carrot cake|todo|todo description|
+|chantrelle soup|todo|todo description|
 |chawanmushi|todo|todo description|
-|cheesecake|todo|todo description|
-|cheesewheel|todo|todo description|
-|cheesyfries|todo|todo description|
-|cherrypie|todo|todo description|
-|cherrysandwich|todo|todo description|
-|chocolate_bar2|todo|todo description|
-|chocolate_bar|todo|todo description|
-|chocolatecake|todo|todo description|
-|chocolateegg|todo|todo description|
-|clownburger|todo|todo description|
-|clownstears|todo|todo description|
-|coffee|todo|todo description|
-|coldchili|todo|todo description|
+|cheese cake|todo|todo description|
+|Cheesewheel|todo|todo description|
+|cheesy fries|todo|todo description|
+|cherry pie|todo|todo description|
+|Chocolate Bar|todo|todo description|
+|Chocolate Bar|todo|todo description|
+|chocolate cake|todo|todo description|
+|chocolate egg|todo|todo description|
+|clown burger|todo|todo description|
+|clown's tears|todo|todo description|
+|Coffee|todo|todo description|
+|cold chili|todo|todo description|
 |copypasta|todo|todo description|
-|cornedbeef|todo|todo description|
+|corned beef and cabbage|todo|todo description|
 |cracker|todo|todo description|
-|creamcheesebread|todo|todo description|
-|cubancarp|todo|todo description|
-|donkpocket/warm|todo|todo description|
-|donkpocket|todo|todo description|
-|donut|todo|todo description|
-|eggplantparm|todo|todo description|
+|cream cheese bread|todo|todo description|
+|Cuban carp|todo|todo description|
+|Donk-pocket|todo|todo description|
+|Donk-pocket|todo|todo description|
+|egg wrap|todo|todo description|
+|eggplant parmigiana|todo|todo description|
+|eggs benedict|todo|todo description|
 |enchiladas|todo|todo description|
-|fishandchips|todo|todo description|
-|fishburger|todo|todo description|
-|fishfingers|todo|todo description|
-|fortunecookie|todo|todo description|
-|friedegg|todo|todo description|
-|ghostburger|todo|todo description|
-|greenburger|todo|todo description|
-|grilledcheese|todo|todo description|
-|hell_ramen|todo|todo description|
-|herbsalad|todo|todo description|
-|hot_coco|todo|todo description|
-|hot_ramen|todo|todo description|
-|hotchili|todo|todo description|
+|fillet -o- carp sandwich|todo|todo description|
+|fish and chips|todo|todo description|
+|fish fingers|todo|todo description|
+|fortune cookie|todo|todo description|
+|fried egg|todo|todo description|
+|frosted chaos donut|todo|todo description|
+|frosted donut|todo|todo description|
+|Frosted Jelly Donut|todo|todo description|
+|Frosted Jelly Donut|todo|todo description|
+|ghost burger|todo|todo description|
+|golden apple streusel tart|todo|todo description|
+|green burger|todo|todo description|
+|green eggs and ham|todo|todo description|
+|grilled cheese sandwich|todo|todo description|
+|Hell Ramen|todo|todo description|
+|herb salad|todo|todo description|
+|hot chili|todo|todo description|
+|Hot Coco|todo|todo description|
+|Hot Ramen|todo|todo description|
 |hotdog|todo|todo description|
-|human/kabob|todo|todo description|
-|human|todo|todo description|
-|icecreamsandwich|todo|todo description|
-|jelliedtoast|todo|todo description|
-|jellyburger|todo|todo description|
-|jellydonut/cherry|todo|todo description|
-|jellydonut/slime|todo|todo description|
-|jellydonut|todo|todo description|
-|lemoncake|todo|todo description|
-|limecake|todo|todo description|
-|loadedbakedpotato|todo|todo description|
-|meatballsoup|todo|todo description|
-|meatballspagetti|todo|todo description|
-|meatbread|todo|todo description|
-|meatbun|todo|todo description|
-|meatpie|todo|todo description|
+|icecream sandwich|todo|todo description|
+|imitation carp fillet|todo|todo description|
+|jellied toast|todo|todo description|
+|jellied toast|todo|todo description|
+|jelly burger|todo|todo description|
+|jelly burger|todo|todo description|
+|jelly donut|todo|todo description|
+|jelly sandwich|todo|todo description|
+|jelly sandwich|todo|todo description|
+|kabob|todo|todo description|
+|lemon cake|todo|todo description|
+|lime cake|todo|todo description|
+|loaded baked potato|todo|todo description|
+|margherita|todo|todo description|
+|meat bun|todo|todo description|
+|meat steak|todo|todo description|
+|meat-kabob|todo|todo description|
+|meat-pie|todo|todo description|
+|meatball soup|todo|todo description|
+|meatbread loaf|todo|todo description|
 |meatpizza|todo|todo description|
-|meatsteak|todo|todo description|
 |milosoup|todo|todo description|
-|mimeburger|todo|todo description|
-|monkeykabob|todo|todo description|
-|monkeysdelight|todo|todo description|
+|mime burger|todo|todo description|
+|monkey's delight|todo|todo description|
 |muffin|todo|todo description|
-|mushroompizza|todo|todo description|
-|mushroomsoup|todo|todo description|
-|mysterysoup|todo|todo description|
-|nettlesoup|todo|todo description|
-|notasandwich|todo|todo description|
-|omelette|todo|todo description|
-|orangeburger|todo|todo description|
-|orangecake|todo|todo description|
-|pastatomato|todo|todo description|
-|pie|todo|todo description|
-|pizzamargherita|todo|todo description|
-|plainburger|todo|todo description|
-|plaincake|todo|todo description|
-|plump_pie|todo|todo description|
-|plumphelmetbiscuit|todo|todo description|
+|mushroom pizza|todo|todo description|
+|mystery soup|todo|todo description|
+|nettle soup|todo|todo description|
+|not-a-sandwich|todo|todo description|
+|omelette du fromage|todo|todo description|
+|orange burger|todo|todo description|
+|orange cake|todo|todo description|
+|plump helmet biscuit|todo|todo description|
+|plump pie|todo|todo description|
 |popcorn|todo|todo description|
-|poppypretzel|todo|todo description|
-|pumpkinpie|todo|todo description|
-|purpleburger|todo|todo description|
-|redburger|todo|todo description|
-|rofflewaffles|todo|todo description|
+|poppy pretzel|todo|todo description|
+|pumpkin pie|todo|todo description|
+|purple burger|todo|todo description|
+|red burger|todo|todo description|
+|roffle waffles|todo|todo description|
 |sandwich|todo|todo description|
-|sashimi|todo|todo description|
 |sausage|todo|todo description|
-|slimeburger|todo|todo description|
-|slimesandwich|todo|todo description|
-|slimesoup|todo|todo description|
-|slimetoast|todo|todo description|
-|soylentgreen|todo|todo description|
-|soylenviridians|todo|todo description|
-|soysauce|todo|todo description|
-|spacylibertyduff|todo|todo description|
+|slime soup|todo|todo description|
+|Soy Sauce|todo|todo description|
+|Soylent Green|todo|todo description|
+|Soylent Virdians|todo|todo description|
+|spacy liberty duff|todo|todo description|
+|spagetti and meatballs|todo|todo description|
 |spagetti|todo|todo description|
-|spellburger|todo|todo description|
+|spagetti|todo|todo description|
+|spell burger|todo|todo description|
 |spesslaw|todo|todo description|
-|spidereggsham|todo|todo description|
-|spidermeatbread|todo|todo description|
-|stewedsoymeat|todo|todo description|
+|spider meat loaf|todo|todo description|
+|stewed soy meat|todo|todo description|
 |stew|todo|todo description|
-|sugarcookie|todo|todo description|
-|superbiteburger|todo|todo description|
-|syntiflesh|todo|todo description|
-|tea|todo|todo description|
-|toastedsandwich|todo|todo description|
-|tofubread|todo|todo description|
-|tofuburger|todo|todo description|
-|tofukabob|todo|todo description|
-|tofupie|todo|todo description|
-|tofu|todo|todo description|
-|tomatosoup|todo|todo description|
-|twobread|todo|todo description|
-|validsalad|todo|todo description|
-|vegetablepizza|todo|todo description|
-|vegetablesoup|todo|todo description|
+|sugar cookie|todo|todo description|
+|super bite burger|todo|todo description|
+|Syntiflesh|todo|todo description|
+|Tea|todo|todo description|
+|tin of beans|todo|todo description|
+|toasted sandwich|todo|todo description|
+|tofu burger|todo|todo description|
+|tofu-kabob|todo|todo description|
+|tofu-pie|todo|todo description|
+|Tofubread|todo|todo description|
+|Tofu|todo|todo description|
+|tomato soup|todo|todo description|
+|tomato soup|todo|todo description|
+|two bread|todo|todo description|
+|valid salad|todo|todo description|
+|vanilla cake|todo|todo description|
+|vegetable pizza|todo|todo description|
+|vegetable soup|todo|todo description|
 |waffles|todo|todo description|
-|wingfangchu|todo|todo description|
-|wishsoup|todo|todo description|
-|wrap|todo|todo description|
-|xemeatpie|todo|todo description|
+|wing fang chu|todo|todo description|
+|wish soup|todo|todo description|
+|xeno-pie|todo|todo description|
 |xenoburger|todo|todo description|
-|xenomeatbread|todo|todo description|
-|yellowburger|todo|todo description|
+|xenomeatbread loaf|todo|todo description|
+|yellow burger|todo|todo description|
