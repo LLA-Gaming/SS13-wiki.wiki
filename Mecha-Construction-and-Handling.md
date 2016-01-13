@@ -25,20 +25,20 @@ To make:
 * Build all of the Ripley parts using the Exosuit Fabricator.
 * Build a Hydraulic Clamp and Drill
 * Attach all of the parts to the Ripley chassis (Except the Clamp and Drill)
-* Wrench
-* Screwdriver
-* Cable Coil
-* Wirecutters
+* ![Wrench] Wrench
+* ![Screwdriver] Screwdriver
+* ![CableCoils] Cable Coil
+* ![Wirecutters] Wirecutters
 * Ripley Central Control Module (Bug R&D to research it or order from the Quartermaster)
-* Screwdriver
+* ![Screwdriver] Screwdriver
 * Ripley Peripherals Control Module (R&D or QM)
-* Screwdriver
+* ![Screwdriver] Screwdriver
 * 5 pieces of Metal
-* Wrench
-* Welding Tool
+* ![Wrench] Wrench
+* ![Welder] Welding Tool
 * 5 pieces of Plasteel
-* Wrench
-* Welding Tool
+* ![Wrench] Wrench
+* ![Welder] Welding Tool
 * Add the Hydraulic Clamp and Drill to the finished Ripley 
 
 The Ripley should be complete, to access it use your ID card on it. The codes on the system mean that you have to have access to those places on your ID to use the mech. Click finish, then right-click to enter. 
@@ -50,65 +50,65 @@ The fire fighter version has much more protection, especially against heat. Obvi
 * Build a Hydraulic Clamp and Drill
 * Attach all of the parts to the Ripley chassis (Except the Clamp and Drill)
 * Add a firesuit
-* Wrench
-* Screwdriver
-* Cable Coil
-* Wirecutters
+* ![Wrench] Wrench
+* ![Screwdriver] Screwdriver
+* ![CableCoils] Cable Coil
+* ![Wirecutters] Wirecutters
 * Ripley Central Control Module (Bug R&D to research it or order from the Quartermaster)
-* Screwdriver
+* ![Screwdriver] Screwdriver
 * Ripley Peripherals Control Module (R&D or QM)
-* Screwdriver
+* ![Screwdriver] Screwdriver
 * 5 pieces of Metal
-* Wrench
-* Welding Tool
+* ![Wrench] Wrench
+* ![Welder] Welding Tool
 * 5 pieces of Plasteel
-* Wrench
-* Welding Tool
+* ![Wrench] Wrench
+* ![Welder] Welding Tool
 * Add the Hydraulic Clamp and Drill to the finished Ripley 
 
 ### Odysseus
 A very fast medical exosuit
 * Build all of the Odysseus parts using the Exosuit Fabricator.
 * Attach all of the parts to the Odysseus chassis
-* Wrench
-* Screwdriver
-* Cable Coil
-* Wirecutters
+* ![Wrench] Wrench
+* ![Screwdriver] Screwdriver
+* ![CableCoils] Cable Coil
+* ![Wirecutters] Wirecutters
 * Odysseus Central Control Module (Bug R&D to research it or order from the Quartermaster)
-* Screwdriver
+* ![Screwdriver] Screwdriver
 * Odysseus Peripherals Control Module (R&D or QM)
-* Screwdriver
+* ![Screwdriver] Screwdriver
 * 5 pieces of Metal
-* Wrench
-* Welding Tool
+* ![Wrench] Wrench
+* ![Welder] Welding Tool
 * 5 pieces of Plasteel
-* Wrench
-* Welding Tool
+* ![Wrench] Wrench
+* ![Welder] Welding Tool
 * Add the Mounted Sleeper and Syringe Gun to the finished Odysseus
 
 ### Gygax
 * Create all of the Gygax parts using the Exosuit Fabricator.
 * Assemble all of the Gygax parts to the chassis (Except the Armor plates)
-* Wrench
-* Screwdriver
-* Cable Coil
-* Wirecutters
+* ![Wrench] Wrench
+* ![Screwdriver] Screwdriver
+* ![CableCoils] Cable Coil
+* ![Wirecutters] Wirecutters
 * Gygax Central Control module (Bug R&D to research it)
-* Screwdriver
+* ![Screwdriver] Screwdriver
 * Gygax Peripherals Control module(Bug R&D)
-* Screwdriver
+* ![Screwdriver] Screwdriver
 * Gygax Weapon Control and Targeting module(Bug R&D)
-* Screwdriver
+* ![Screwdriver] Screwdriver
 * Add an Advanced Scanning Module (Bug R&D)
-* Screwdriver
+* ![Screwdriver] Screwdriver
 * Add an Advanced Capacitor (Bug R&D)
-* Screwdriver
+* ![Screwdriver] Screwdriver
 * 5 pieces of Metal
-* Wrench
-* Welding Tool
+* ![Wrench] Wrench
+* ![Welder] Welding Tool
 * Add Gygax Armor Plates (Made in the Exosuit Fabricator)
-* Wrench
-* Welding Tool 
+* ![Wrench] Wrench
+* ![Welder] Welding Tool 
 
 ### H.O.N.K.
 A clown's mech. For the love of god and all things holy and sacred, don't give the clown a mech. This WILL be annoying if one is made.
@@ -135,26 +135,26 @@ Mech Complete (why are you building this you monster... You probably think steal
 
 * Create all of the Durand parts using the exosuit fabricator.
 * Assemble all of the Durand parts to the chassis (except the Armor plates)
-* Wrench
-* Screwdriver
-* Cable Coil
-* Wirecutters
+* ![Wrench] Wrench
+* ![Screwdriver] Screwdriver
+* ![CableCoils] Cable Coil
+* ![Wirecutters] Wirecutters
 * Durand Main Circuitboard (from R&D)
-* Screwdriver
+* ![Screwdriver] Screwdriver
 * Durand Peripherals Circuitboard (from R&D)
-* Screwdriver
+* ![Screwdriver] Screwdriver
 * Durand Targeting Circuitboard (from R&D)
-* Screwdriver
+* ![Screwdriver] Screwdriver
 * Add a Advanced Scanning Module (from R&D)
-* Screwdriver
+* ![Screwdriver] Screwdriver
 * Add a Advanced Capacitor (from R&D)
-* Screwdriver
+* ![Screwdriver] Screwdriver
 * 5 pieces of Metal
-* Wrench
-* Welding Tool
+* ![Wrench] Wrench
+* ![Welder] Welding Tool
 * Add Durand Armor Plates (Made in the Exosuit Fabricator)
-* Wrench
-* Welding Tool
+* ![Wrench] Wrench
+* ![Welder] Welding Tool
 
 
 ### Phazon
@@ -178,7 +178,7 @@ To unlock an exosuit:
 
 * Unlock ID upload panel
 * Exit exosuit.
-* Use ID card/PDA on exosuit (may need to wrench first).
+* Use ID card/PDA on exosuit (may need to ![Wrench] Wrench first).
 * Delete all key codes.
 * Now anybody can enter the exosuit.
 
@@ -190,14 +190,14 @@ Turn Maintenance Mode on (from the menu when you activate it with your ID), and 
 
 * Make sure the ID upload panel is closed.
 * Hit the exosuit with your ID card or PDA with ID inside.
-* Wrench
+* ![Wrench] Wrench
 * Crowbar
-* Screwdriver
+* ![Screwdriver] Screwdriver
 * Empty Hand to remove old battery
 * New Battery
-* Screwdriver
+* ![Screwdriver] Screwdriver
 * Crowbar
-* Wrench
+* ![Wrench] Wrench
 * ID Card
 
 
@@ -237,3 +237,10 @@ Turn Maintenance Mode on (from the menu when you activate it with your ID), and 
 |![](picture-url) Banana Mortar  | Shoots out a banana peel. Very annoying, thus, fun.   | HONK  |
 |![](picture-url) Mousetrap Mortar  | Shoots out a armed mousetrap.   | HONK  |
 |![](picture-url) HoNkER BlAsT 5000 | Creates a loud honk sound which will deafen, stun and paralyze your target and everybody around. | HONK  |
+
+[Wrench]: https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/items/general/Wrench.png
+[Crowbar]: https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/items/general/Crowbar.png
+[Welder]: https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/items/general/Welder.png
+[Wirecutters]: https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/items/general/Wirecutters.png
+[CableCoils]: https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/items/general/CableCoils.png
+[Screwdriver]: https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/items/general/Screwdriver_tool.png
