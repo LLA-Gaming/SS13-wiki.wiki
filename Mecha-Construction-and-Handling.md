@@ -68,7 +68,24 @@ The fire fighter version has much more protection, especially against heat. Obvi
 * Add the Hydraulic Clamp and Drill to the finished Ripley 
 
 ### Odysseus
-todo
+A very fast medical exosuit
+* Build all of the Odysseus parts using the Exosuit Fabricator.
+* Attach all of the parts to the Odysseus chassis
+* Wrench
+* Screwdriver
+* Cable Coil
+* Wirecutters
+* Odysseus Central Control Module (Bug R&D to research it or order from the Quartermaster)
+* Screwdriver
+* Odysseus Peripherals Control Module (R&D or QM)
+* Screwdriver
+* 5 pieces of Metal
+* Wrench
+* Welding Tool
+* 5 pieces of Plasteel
+* Wrench
+* Welding Tool
+* Add the Mounted Sleeper and Syringe Gun to the finished Odysseus
 
 ### Gygax
 todo
