@@ -172,16 +172,37 @@ This exosuit cannot be constructed and must be found through space exploration
 ## Handling and Repairs
 
 ### Unlocking Mechs
+Problem: "Access denied" when trying to enter an exosuit.
+
+To unlock an exosuit:
+
+* Unlock ID upload panel
+* Exit exosuit.
+* Use ID card/PDA on exosuit (may need to wrench first).
+* Delete all key codes.
+* Now anybody can enter the exosuit.
+
+
+### Exosuit Repairs
+Turn Maintenance Mode on (from the menu when you activate it with your ID), and then use a welder on the exosuit to repair it. 
+
+### Exosuit Battery Replacement
+
+* Make sure the ID upload panel is closed.
+* Hit the exosuit with your ID card or PDA with ID inside.
+* Wrench
+* Crowbar
+* Screwdriver
+* Empty Hand to remove old battery
+* New Battery
+* Screwdriver
+* Crowbar
+* Wrench
+* ID Card
+
+
+### Exosuit Equipment
 todo
 
-### Mech Repairs
-todo
-
-### Mech Batteries
-todo
-
-### Mech Equipment
-todo
-
-### Mech Weapons
+### Exosuit Weapons
 todo
