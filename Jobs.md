@@ -181,6 +181,13 @@ Wipe patients with magic healing substances. Forget to set up cryogenics. Hoard 
 </td>
 <th>Medium
 </th></tr>
+<tr>
+<th>[[Therapist]]<br><img src ="https://raw.githubusercontent.com/LLA-Gaming/SS13-wiki/gh-pages/assets/job%20images/Generic_therapist.png"></img>
+</th>
+<td>Get blamed for spreading harmful diseases, and beneficial ones. Live your life in isolation.
+</td>
+<th>Medium
+</th></tr>
 </table>
 
 <span id="supply"><h2>Supply</span></h2>
