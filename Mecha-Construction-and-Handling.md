@@ -225,14 +225,15 @@ Turn Maintenance Mode on (from the menu when you activate it with your ID), and 
 ### Exosuit Weapons
 |Weapon|Description|Can be attached to|
 |---|---|---|
-|![](picture-url) Weapon | Weapon Description  | Durand, Gygax, Honker, Marauder and Phazon  |
-|![](picture-url) Weapon | Weapon Description  | Durand, Gygax, Honker, Marauder and Phazon  |
-|![](picture-url) Weapon | Weapon Description  | Durand, Gygax, Honker, Marauder and Phazon  |
-|![](picture-url) Weapon | Weapon Description  | Durand, Gygax, Honker, Marauder and Phazon  |
-|![](picture-url) Weapon | Weapon Description  | Durand, Gygax, Honker, Marauder and Phazon  |
-|![](picture-url) Weapon | Weapon Description  | Durand, Gygax, Honker, Marauder and Phazon  |
-|![](picture-url) Weapon | Weapon Description  | Durand, Gygax, Honker, Marauder and Phazon  |
-|![](picture-url) Weapon | Weapon Description  | Durand, Gygax, Honker, Marauder and Phazon  |
-|![](picture-url) Weapon | Weapon Description  | HONK |
-|![](picture-url) Weapon | Weapon Description  | HONK  |
-|![](picture-url) Weapon | Weapon Description  | HONK  |
+|![](picture-url) CH-PS "Immolator" Laser  | Fires a Laser bolt, identical to the "laser gun".   | Durand, Gygax, Honker, Marauder and Phazon  |
+|![](picture-url) CH-LC "Solaris" Laser Cannon | Fires a Heavy Laser bolt, identical to the "laser cannon".   | Durand, Gygax, Honker, Marauder and Phazon  |
+|![](picture-url) mkIV Ion Heavy Cannon  | Fires a Ion bolt, identical to the "Ion rifle".   | Durand, Gygax, Honker, Marauder and Phazon  |
+|![](picture-url) eZ-13 mk2 Heavy pulse rifle  | Fires a heavy pulse laser.   | Durand, Gygax, Honker, Marauder and Phazon  |
+|![](picture-url) PBT "Pacifier" Mounted Taser  | Fires a taser bolt, identical to the security taser.  | Durand, Gygax, Honker, Marauder and Phazon  |
+|![](picture-url) LBX AC 10 "Scattershot"  | Fires a medium sized bullet, similar damage as the Mini-UZI.   | Durand, Gygax, Honker, Marauder and Phazon  |
+|![](picture-url) Ultra AC 2  | Fires three weak bullets, similar damage as the Submachine Gun.   | Durand, Gygax, Honker, Marauder and Phazon  |
+|![](picture-url) SRM-8 Missile Rack | Fires a missile which will explode on impact.  | Durand, Gygax, Honker, Marauder and Phazon  |
+|![](picture-url) SGL-6 Grenade Launcher  | Shoots out a flashbang at medium range.  | Durand, Gygax, Honker, Marauder and Phazon |
+|![](picture-url) Banana Mortar  | Shoots out a banana peel. Very annoying, thus, fun.   | HONK  |
+|![](picture-url) Mousetrap Mortar  | Shoots out a armed mousetrap.   | HONK  |
+|![](picture-url) HoNkER BlAsT 5000 | Creates a loud honk sound which will deafen, stun and paralyze your target and everybody around. | HONK  |
