@@ -1,6 +1,7 @@
 ## General Guides
 
-* [[Guide to Food and Drinks]]
+* [[Guide to Drinks]]
+* [[Guide to Food]]
 * [[Guide to Hydroponics]]
 * [[Guide to Hacking]]
 * [[Guide to Cargo Sorting]]
