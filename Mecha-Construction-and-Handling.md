@@ -202,7 +202,17 @@ Turn Maintenance Mode on (from the menu when you activate it with your ID), and 
 
 
 ### Exosuit Equipment
-todo
+|Equipment|Description|Can be attached to|
+|---|---|---|
+|![](picture) Drill |The drill can completely destroy most objects (with the exception of reinforced walls) in a few seconds. Using the drill on someone will gib them in a few seconds. So don't do that unless you're a traitor.
+
+When used for mining, targeted and two adjacent mineral deposits will be drilled. If Ripley exosuit is equipped with Hydraulic Clamp and has an Ore Box in cargo, all mined ore will be moved to Ore Box. |Any exosuit |
+|![](picture) Drill |The drill can completely destroy most objects (with the exception of reinforced walls) in a few seconds. Using the drill on someone will gib them in a few seconds. So don't do that unless you're a traitor.
+
+When used for mining, targeted and two adjacent mineral deposits will be drilled. If Ripley exosuit is equipped with Hydraulic Clamp and has an Ore Box in cargo, all mined ore will be moved to Ore Box. |Any exosuit |
+|![](picture) Drill |The drill can completely destroy most objects (with the exception of reinforced walls) in a few seconds. Using the drill on someone will gib them in a few seconds. So don't do that unless you're a traitor.
+
+When used for mining, targeted and two adjacent mineral deposits will be drilled. If Ripley exosuit is equipped with Hydraulic Clamp and has an Ore Box in cargo, all mined ore will be moved to Ore Box. |Any exosuit |
 
 ### Exosuit Weapons
 todo
