@@ -1,25 +1,25 @@
 ## General Guides
 
-* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide-to-Food-and-Drinks">Guide to Food and Drinks</a> todo
-* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide-to-Hydroponics">Guide to Hydroponics</a> todo
-* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Hacking">Hacking</a> WIP
-* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide-to-Cargo-Sorting">Guide to Cargo Sorting</a> todo
+* [Guide to Food and Drinks](Guide-to-Food-and-Drinks) todo
+* [Guide to Hydroponics](Guide-to-Hydroponics) todo
+* [Guide to Hacking](Hacking) todo
+* [Guide to Cargo Sorting](Guide-to-Cargo-Sorting) todo
 
 ## Science Guides
 
-* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide-to-Research-And-Development">Guide to Research and Development</a> todo
-* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide-to-Robotics">Guide to Robotics</a> todo
-* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide-to-Toxins">Guide to Toxins</a> todo
-* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide-to-Xenobiology">Guide to Xenobiology</a> todo
-* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide-to-Telescience">Guide to Telescience</a> todo
+* [Guide to Research and Development](Guide-to-Research-And-Development) todo
+* [Guide to Robotics](Guide-to-Robotics) todo
+* [Guide to Toxins](Guide-to-Toxins) todo
+* [Guide to Xenobiology](Guide-to-Xenobiology) todo
+* [Guide to Telescience](Guide-to-Telescience) todo
 
 ## Medical Guides
 
-* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide-to-Medicine">Guide to Medicine</a> todo
-* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide-to-Chemistry">Guide to Chemistry</a> todo
-* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide-to-Genetics">Guide to Genetics</a> todo
-* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide-to-Diseases">Guide to Diseases</a> todo
-* <a href="https://github.com/LLA-Gaming/SS13-wiki/wiki/Guide-to-Surgery">Guide to Surgery</a> todo
+* [Guide to Medicine](Guide-to-Medicine) todo
+* [Guide to Chemistry](Guide-to-Chemistry) todo
+* [Guide to Genetics](Guide-to-Genetics) todo
+* [Guide to Diseases](Guide-to-Diseases) todo
+* [Guide to Surgery](Guide-to-Surgery) todo
 
 ## Engineering Guides
 
