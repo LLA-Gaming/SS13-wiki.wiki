@@ -88,7 +88,28 @@ A very fast medical exosuit
 * Add the Mounted Sleeper and Syringe Gun to the finished Odysseus
 
 ### Gygax
-todo
+* Create all of the Gygax parts using the Exosuit Fabricator.
+* Assemble all of the Gygax parts to the chassis (Except the Armor plates)
+* Wrench
+* Screwdriver
+* Cable Coil
+* Wirecutters
+* Gygax Central Control module (Bug R&D to research it)
+* Screwdriver
+* Gygax Peripherals Control module(Bug R&D)
+* Screwdriver
+* Gygax Weapon Control and Targeting module(Bug R&D)
+* Screwdriver
+* Add an Advanced Scanning Module (Bug R&D)
+* Screwdriver
+* Add an Advanced Capacitor (Bug R&D)
+* Screwdriver
+* 5 pieces of Metal
+* Wrench
+* Welding Tool
+* Add Gygax Armor Plates (Made in the Exosuit Fabricator)
+* Wrench
+* Welding Tool 
 
 ### H.O.N.K.
 todo
