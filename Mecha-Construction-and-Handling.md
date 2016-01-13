@@ -10,10 +10,10 @@ Table of contents
    * [Phazon](#phazon)
  * [Handling and Repairs](#handling-and-repairs)
    * [Unlocking Mechs](#unlocking-mechs)
-   * [Mech Repairs](#mech-repairs)
-   * [Mech Batteries](#mech-batteries)
-   * [Mech Equipment](#mech-equipment)
-   * [Mech Weapons](#mech-weapons)
+   * [Exosuit Repairs](#exosuit-repairs)
+   * [Exosuit Battery Replacement](#exosuit-battery-replacement)
+   * [Exosuit Equipment](#exosuit-equipment)
+   * [Exosuit Weapons](#exosuit-weapons)
 
 ## Construction
 
