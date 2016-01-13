@@ -1,3 +1,5 @@
+###Looking for Food? Go here: [[Guide-to-Food]]
+
 ##Drinks
 Note: These mixtures are mostly for filling a glass (50 units) or shaker (100 units). If there are several reagents in the glass, it will show the one with biggest amount.
 
