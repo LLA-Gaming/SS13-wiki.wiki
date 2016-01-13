@@ -7,7 +7,6 @@ Table of contents
    * [Gygax](#gygax)
    * [H.O.N.K.](#honk)
    * [Durand](#durand)
-   * [Marauder](#marauder)
    * [Phazon](#phazon)
  * [Handling and Repairs](#handling-and-repairs)
    * [Unlocking Mechs](#unlocking-mechs)
@@ -148,14 +147,14 @@ Mech Complete (why are you building this you monster... You probably think steal
 * Screwdriver
 * Add a Advanced Scanning Module (from R&D)
 * Screwdriver
-* Add a Super Capacitor (from R&D)
+* Add a Advanced Capacitor (from R&D)
 * Screwdriver
 * 5 pieces of Metal
 * Wrench
-    Welding Tool Welding Tool
-    Durand Armor Plates Add Durand Armor Plates (Made in the Exosuit Fabricator)
-    Wrench Wrench
-    Welding Tool Welding Tool
+* Welding Tool
+* Add Durand Armor Plates (Made in the Exosuit Fabricator)
+* Wrench
+* Welding Tool
 
 
 ### Phazon
