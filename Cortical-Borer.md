@@ -21,7 +21,7 @@ One of these eggs can be found in the containment of xenobiology but needs some 
 More eggs can be aquired when a hatched slug infests a humans brain and builds up enough chemicals to lay one.
 
 ##Being infested
-Being is host is easy. You can just sit back and let your slug do all the work. You can communicate with it if you speak or whisper but others might think you are crazy and drag you to the therapist. As long as you don't piss it off enough to make it look for another host or get it removed, it will be happy to create useful medicines for you in exchange for its own safety. Sometimes it just doesn't work out though so you should visit a surgeon if you want it removed.
+Being a host is easy. You can just sit back and let your slug do all the work. You can communicate with it if you speak or whisper but others might think you are crazy and drag you to the therapist. As long as you don't piss it off enough to make it look for another host or get it removed, it will be happy to create useful medicines for you in exchange for its own safety. Sometimes it just doesn't work out though so you should visit a surgeon if you want it removed.
 
 ##Being a slug
 You are weak and slow but you can hide and use the vents to change locations. Your first goal should be to find a nice host to live in. You can't speak or hear and you die easily so care should be taken when approaching a suitable host.
