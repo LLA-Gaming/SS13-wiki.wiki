@@ -145,7 +145,10 @@ Note: Milk, Berry Juice, Soy Sauce, Hot Sauce, Cold Sauce, and Soy Milk are all 
 ##Processor
 |Recipe|Ingredients|Notes|
 |---|---|---|
-|todo |5 Stuff + 1 thing| notes about what this food does |
+|Faggot |1 meat | notes about what this food does |
+|Fries |1 potato | AKA: French Fries, Freedom Fries, etc. |
+|Carrot Fries |1 carrot | Tasty fries from fresh Carrots. |
+|Soy dope |1 Soy Beans| Dope from a soy. |
 
 ##Vending Machines
 
