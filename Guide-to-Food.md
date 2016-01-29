@@ -58,12 +58,12 @@ Note: Milk, Berry Juice, Soy Sauce, Hot Sauce, Cold Sauce, and Soy Milk are all 
 |Appendix Burger | 5 Flour + 1 Appendix | Tastes like appendicitis
 |Big Bite Burger | 3 Meat + 5 Flour | Forget the Big Mac.
 |Super Bite Burger | 15 Flour + 3 Cheese Wedges + 5 Meat + 4 Tomato + 2 Egg + 5 units of Salt + 5 units of Pepper | If this doesn't clog their arteries, nothing will. Two bites will take you from starving to overfed. 
-|Red Burger | 3 Meat + 5 Flour + 1 Red Crayon | Perfect for hiding the fact it's burnt to a crisp.
-|Orange Burger | 3 Meat + 5 Flour + 1 Orange Crayon | Contains 0% juice.
-|Yellow Burger | 3 Meat + 5 Flour + 1 Yellow Crayon | Bright to the last bite.
-|Green Burger | 3 Meat + 5 Flour + 1 Green Crayon | It's not tainted meat, it's painted meat!
-|Blue Burger | 3 Meat + 5 Flour + 1 Blue Crayon | Is this blue rare?
-|Purple Burger | 3 Meat + 5 Flour + 1 Purple Crayon | Regal and low class at the same time.
+|Red Burger | 1 Meat + 5 Flour + 1 Red Crayon | Perfect for hiding the fact it's burnt to a crisp.
+|Orange Burger | 1 Meat + 5 Flour + 1 Orange Crayon | Contains 0% juice.
+|Yellow Burger | 1 Meat + 5 Flour + 1 Yellow Crayon | Bright to the last bite.
+|Green Burger | 1 Meat + 5 Flour + 1 Green Crayon | It's not tainted meat, it's painted meat!
+|Blue Burger | 1 Meat + 5 Flour + 1 Blue Crayon | Is this blue rare?
+|Purple Burger | 1 Meat + 5 Flour + 1 Purple Crayon | Regal and low class at the same time.
 
 ###Breads and Sandwichs
 |Recipe|Ingredients|Notes|
