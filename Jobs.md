@@ -312,3 +312,20 @@ Get ignored by security. Occasionally get involved in trials.
 <th>Easy
 </th></tr>
 </table>
+
+<span id="non-human"><h2>Non-Human</span></h2>
+<table
+<tr>
+<th>Role
+</th>
+<th>Desc</th>
+<th>Difficulty
+</th></tr>
+<tr>
+<th>[[Cortical Borer]]<br><img src ="http://ss13.moe/wiki/images/2/2d/Cortical.gif"></img>
+</th>
+<td>Staying alive, finding a host to live in
+</td>
+<th>Easy to "IT'S LOOSE"
+</th></tr>
+</table>
