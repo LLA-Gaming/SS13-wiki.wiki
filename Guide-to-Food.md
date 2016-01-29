@@ -58,78 +58,185 @@ Note: Milk, Berry Juice, Soy Sauce, Hot Sauce, Cold Sauce, and Soy Milk are all 
 |Appendix Burger | 5 Flour + 1 Appendix | Tastes like appendicitis
 |Big Bite Burger | 3 Meat + 5 Flour | Forget the Big Mac.
 |Super Bite Burger | 15 Flour + 3 Cheese Wedges + 5 Meat + 4 Tomato + 2 Egg + 5 units of Salt + 5 units of Pepper | If this doesn't clog their arteries, nothing will. Two bites will take you from starving to overfed. 
+|Colored Burger | 3 Meat + 5 Flour + 1 Crayon | todo ( all colors)
 
 ###Breads and Sandwichs
 |Recipe|Ingredients|Notes|
 |---|---|---|
-|todo |5 Stuff + 1 thing| notes about what this food does |
+|banana bread slice |5 milk + 15 flour + 3 egg + 1 banana |  |
+|bread |15 flour |  |
+|cream cheese bread |15 flour + 2 cheese wedge |  |
+|meat bread slice |15 flour + 3 meat + 3 cheese wedge |  |
+|spider meat bread slice |15 flour + 3 spider meat + 3 cheese wedge |  |
+|tofu bread |15 flour + 3 tofu + 3 cheese wedge |  |
+|xeno meat bread slice |15 flour + 3 xenomeat + 3 cheese wedge |  |
+|benedict |1 fried egg + 1 meat steak + 1 bread slice |  |
+|grilled cheese |2 bread slice + 1 cheese wedge |  |
+|hot dog |5 ketchup + 1 bread slice + 1 sausage |  |
+|cherry sandwich |5 cherry jelly + 2 bread slice |  |
+|jellied toast |5 cherry jelly + 1 bread slice |  |
+|not a sandwich |2x bread slice + 1 fake moustache |  |
+|sandwich |1 meat stake + 2 bread slice + 1 cheese wedge |  |
+|slime sandwich |5 slime jelly + 2 bread slice |  |
+|slime toast |5 slime jelly + 1 bread slice |  |
+|toasted sandwich |1 sandwich |  |
+|twobread |5 wine + 2 bread slice |  |
 
 
 ###Pizza
 |Recipe|Ingredients|Notes|
 |---|---|---|
-|todo |5 Stuff + 1 thing| notes about what this food does |
+|margherita pizza |10 flour + 4 cheese wedge + 1 tomato |  |
+|meat pizza |10 flour + 3 meat + 1 cheese wedge + 1 tomato |  |
+|mushroom pizza |10 flour + 5 mushroom |  |
+|vegetable pizza |10 flour + 1 eggplant + 1 carrot + 1 corn + 1 tomato |  |
 
 
 ###Pastas
 |Recipe|Ingredients|Notes|
 |---|---|---|
-|todo |5 Stuff + 1 thing| notes about what this food does |
+|spagetti |5 flour |  |
+|boiled spagetti |5 water + 1 spagetti |  |
+|meat ball spagetti |5 water + 1 spagetti + 2 faggot |  |
+|pasta tomato |5 water + 1 spagetti + 2 tomato |  |
+|copy pasta |2 pasta tomato |  |
+|spesslaw |5 water + 1 spagetti + 4 faggot |  |
 
 
 ###Soups and Stews
 |Recipe|Ingredients|Notes|
 |---|---|---|
-|todo |5 Stuff + 1 thing| notes about what this food does |
+|beet soup |10 water + 1 white beet + 1 cabbage |  |
+|blood soup |10 water + 2 blood tomato |  |
+|clowns tears |10 water + 1 banana + 1 clown ore |  |
+|meat ball soup |10 water + 1 faggot + 1 carrot + 1 potato |  |
+|milo soup |10 water + 2 soy dope + 2 tofu |  |
+|mushroom soup |5 water + 5 milk + 1 chanterelle mushroom |  |
+|mystery soup |10 water + 1 bad recipe + 1 tofu + 1 egg + 1 cheese wedge |  |
+|nettle soup |10 water + 1 nettle + 1 potato + 1 egg |  |
+|slime soup |10 water + 5 slime jelly |  |
+|stew |10 water + 1 tomato + 1 meat + 1 potato + 1 carrot + 1 eggplant + 1 mushroom |  |
+|stewed soy meat |2 soy dope + 1 carrot + 1 tomato |  |
+|tomato soup |10 water + 2 tomato |  |
+|vegetable soup |10 water + 1 carrot + 1 corn + 1 eggplant + 1 potato |  |
+|wish soup |20 water |  |
 
 
 ###Seafood
 |Recipe|Ingredients|Notes|
 |---|---|---|
-|todo |5 Stuff + 1 thing| notes about what this food does |
+|cuban carp |5 flour + 1 chili + 1 carp meat |  |
+|fish and chips |1 carp meat + 1 fries |  |
+|fish fingers |10 flour + 1 egg + 1 carp meat |  |
+|sashimi |5 soy sauce + 1 spider meat + 1 carp meat |  |
 
 
 ###Meat
 |Recipe|Ingredients|Notes|
 |---|---|---|
-|todo |5 Stuff + 1 thing| notes about what this food does |
+|carp meat imitation |5 carpotoxin + tofu |  |
+|cold chili |1 meat + 1 ice pepper + 1 tomato |  |
+|corned beef |5 salt + 1 meat + 2 cabbage |  |
+|enchiladas |1 meat + 2 chili + 1 corn |  |
+|hot chili |1 meat + 1 chili + 1 tomato |  |
+|kabob |1 rod + 2 human meat |  |
+|meat bun |5 soy sauce + 5 flour + 1 faggot + 1 cabbage |  |
+|meat steak |1 salt + 1 black pepper + 1 meat |  |
+|monkey kabob |1 rod + 2 monkey meat |  |
+|sausage |1 faggot + 1 meat |  |
+|soylent green |15 flour + 2 human meat |  |
+|spider eggs and ham |1 salt + 1 spider eggs + 1 spider meat |  |
+|tofu kabob |1 rod + 2 tofu |  |
+|wing fang chu |5 soy sauce + 1 xenomeat |  |
 
 
-###Salids
+###Salads
 |Recipe|Ingredients|Notes|
 |---|---|---|
-|todo |5 Stuff + 1 thing| notes about what this food does |
+|aesir salad |3 ambrosia deus + 1 gold apple |  |
+|herb salad |3 ambrosia vulgaris + 1 apple |  |
+|valid salad |3 ambrosia vulgaris + 1 potato + 1 faggot |  |
 
 ###Pies
 |Recipe|Ingredients|Notes|
 |---|---|---|
-|todo |5 Stuff + 1 thing| notes about what this food does |
+|amanita pie |5 flour + 1 amanita mushroom |  |
+|apple pie |10 flour + 1 apple |  |
+|berry clafoutis |10 flour + 1 berries |  |
+|cherry pie |10 flour + 1 cherries |  |
+|meat pie |10 flour + 1 meat |  |
+|pie |10 flour + 1 banana |  |
+|plump pie |10 flour + 1 plump helmet mushroom |  |
+|pumpkin pie |5 milk + 5 sugar + 5 flour + 1 pumpkin + 1 egg |  |
+|tofu pie |10 flour + 1 tofu |  |
+|xeno meat pie |10 flour + 1 xenomeat |  |
 
 ###Cakes
 |Recipe|Ingredients|Notes|
 |---|---|---|
-|todo |5 Stuff + 1 thing| notes about what this food does |
+|apple cake |5 milk + 15 flour + 3 egg + 2 apple |  |
+|birthday cake |5 milk + 15 flour + 3 egg + 1 cake hat |  |
+|brain cake |5 milk + 15 flour + 3 egg + 1 brain |  |
+|carrot cake |5 milk + 15 flour + 3 egg + 2 carrot |  |
+|cheese cake |5 milk + 15 flour + 3 egg + 2 cheese wedge |  |
+|chocolate cake |5 milk + 15 flour + 3 egg + 2 chocolate bar |  |
+|lemon cake |5 milk + 15 flour + 3 egg + 2 lemon |  |
+|lime cake |5 milk + 15 flour + 3 egg + 2 lime |  |
+|orange cake |5 milk + 15 flour + 3 egg + 2 orange |  |
+|plain cake |5 milk + 15 flour + 3 egg |  |
 
 ###Side dishes
 |Recipe|Ingredients|Notes|
 |---|---|---|
-|todo |5 Stuff + 1 thing| notes about what this food does |
+|beans |5 ketchup + 2 soy beans |  |
+|boiled egg |1 egg + 5 water |  |
+|fried egg |1 salt + 1 black pepper + egg |  |
+|cheesy fries |1 fries + 1 cheese wedge |  |
+|loaded baked potato |1 potato + 1 cheese wedge |  |
+|omelette |2 egg + 2 cheese wedge |  |
 
 ###Pastries
 |Recipe|Ingredients|Notes|
 |---|---|---|
-|todo |5 Stuff + 1 thing| notes about what this food does |
-
+|apple tart |5 sugar + 5 milk + 15 flour + 1 egg + 1 gold apple |  |
+|donut |5 flour + 1 egg |  |
+|chaos donut |5 frost oil + 5 capsaicin + 5 flour + 1 egg |  |
+|cherry jelly donut |5 cherry jelly + 5 flour + 1 egg |  |
+|jelly donut |5 berry juice + 5 flour + 1 egg |  |
+|slime jelly donut |5 slime jelly + 5 flour + 1 egg |  |
+|muffin |5 milk + 5 flour + 1 egg |  |
+|berry muffin |5 milk + 5 flour + 1 egg + berries |  |
+|boo berry muffin |5 milk + 5 flour + 1 egg + berries + 1 ectoplasm |  |
+|poppy pretzel |5 flour + 1 poppyseed + 1 egg |  |
+|waffles |10 flour + 2 egg |  |
+|roffle waffles |5 mushroom hallucinogen + 10 flour + 2 egg |  |
 
 ###Sweets
 |Recipe|Ingredients|Notes|
 |---|---|---|
-|todo |5 Stuff + 1 thing| notes about what this food does |
+|candied apple |5 water + 5 sugar + 1 apple |  |
+|chocolate egg |1 egg + 1 chocolate bar |  |
+|ice cream sandwich |5 ice + 5 cream + 1 ice cream |  |
+|sugar cookie |5 flour + 5 sugar + 1 egg |  |
 
 ###Exotic
 |Recipe|Ingredients|Notes|
 |---|---|---|
-|todo |5 Stuff + 1 thing| notes about what this food does |
+|amanita jelly |5 water + 5 vodka + 3 amanita mushroom |  |
+|baguette |1 salt + 1 black pepper + 10 flour |  |
+|boiled spider leg |10 water + 1 spider leg |  |
+|cracker |5 flour + 1 salt |  |
+|donk pocket |5 flour + 1 faggot |  |
+|eggplant parm |2 cheese wedge + 1 eggplant |  |
+|fortune cookie |5 flour + 1 egg + 1 paper |  |
+|cha wan mushi |5 water + 5 soy sauce + 2 egg + 1 chanterelle mushroom |  |
+|monkey's delight |1 salt + 1 black pepper + 5 flour + 1 monkey cube + 1 banana |  |
+|plump helmet biscuit |5 flour + 1 plump helmet mushroom |  |
+|popcorn |1 corn |  |
+|soylend viridians |15 flour + 1 soy beans |  |
+|spacy liberty duff |5 water + 5 vodka + 3 liberty cap |  |
+|wrap |10 soy sauce + 1 fried egg + 1 cabbage |  |
+| | |  |
 
 
 ##Ice Cream Vat
