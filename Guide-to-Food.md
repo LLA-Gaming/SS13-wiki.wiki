@@ -63,63 +63,63 @@ Note: Milk, Berry Juice, Soy Sauce, Hot Sauce, Cold Sauce, and Soy Milk are all 
 ###Breads and Sandwichs
 |Recipe|Ingredients|Notes|
 |---|---|---|
-|banana bread slice |5 milk + 15 flour + 3 egg + 1 banana |  |
-|bread |15 flour |  |
-|cream cheese bread |15 flour + 2 cheese wedge |  |
-|meat bread slice |15 flour + 3 meat + 3 cheese wedge |  |
-|spider meat bread slice |15 flour + 3 spider meat + 3 cheese wedge |  |
-|tofu bread |15 flour + 3 tofu + 3 cheese wedge |  |
-|xeno meat bread slice |15 flour + 3 xenomeat + 3 cheese wedge |  |
-|benedict |1 fried egg + 1 meat steak + 1 bread slice |  |
-|grilled cheese |2 bread slice + 1 cheese wedge |  |
-|hot dog |5 ketchup + 1 bread slice + 1 sausage |  |
-|cherry sandwich |5 cherry jelly + 2 bread slice |  |
-|jellied toast |5 cherry jelly + 1 bread slice |  |
-|not a sandwich |2x bread slice + 1 fake moustache |  |
-|sandwich |1 meat stake + 2 bread slice + 1 cheese wedge |  |
-|slime sandwich |5 slime jelly + 2 bread slice |  |
-|slime toast |5 slime jelly + 1 bread slice |  |
-|toasted sandwich |1 sandwich |  |
-|twobread |5 wine + 2 bread slice |  |
+|Banana Bread |5 Milk + 15 Flour + 3 Egg + 1 Banana |  |
+|Bread |15 Flour |  |
+|Cream Cheese Bread |15 Flour + 2 Cheese Wedge |  |
+|Meat Bread |15 Flour + 3 Meat + 3 Cheese Wedge |  |
+|Spider Meat Bread |15 flour + 3 Spider Meat + 3 Cheese Wedge |  |
+|Tofu Bread |15 Flour + 3 Tofu + 3 Cheese Wedge |  |
+|Xeno Meat Bread |15 Flour + 3 Xeno Meat + 3 Cheese Wedge |  |
+|Benedict |1 Fried Egg + 1 Meat Steak + 1 Bread Slice |  |
+|Grilled Cheese |2 Bread Slice + 1 Cheese Wedge |  |
+|Hot Dog |5 Ketchup + 1 Bread Slice + 1 Sausage |  |
+|Cherry Sandwich |5 Cherry Jelly + 2 Bread Slice |  |
+|Jellied Toast |5 Cherry Jelly + 1 Bread Slice |  |
+|Not-A-Sandwich |2 Bread Slice + 1 Fake Moustache |  |
+|Sandwich |1 Meat Stake + 2 Bread Slice + 1 Cheese Wedge |  |
+|Slime Sandwich |5 Slime Jelly + 2 Bread Slice |  |
+|Slime Toast |5 Slime Jelly + 1 Bread Slice |  |
+|Toasted Sandwich |1 Sandwich |  |
+|Twobread |5 Wine + 2 Bread Slice |  |
 
 
 ###Pizza
 |Recipe|Ingredients|Notes|
 |---|---|---|
-|margherita pizza |10 flour + 4 cheese wedge + 1 tomato |  |
-|meat pizza |10 flour + 3 meat + 1 cheese wedge + 1 tomato |  |
-|mushroom pizza |10 flour + 5 mushroom |  |
-|vegetable pizza |10 flour + 1 eggplant + 1 carrot + 1 corn + 1 tomato |  |
+|Margherita Pizza |10 Flour + 4 Cheese Wedge + 1 Tomato |  |
+|Meat Pizza |10 Flour + 3 Meat + 1 Cheese Wedge + 1 Tomato |  |
+|Mushroom Pizza |10 Flour + 5 Mushroom |  |
+|Vegetable Pizza |10 Flour + 1 Eggplant + 1 Carrot + 1 Corn + 1 Tomato |  |
 
 
 ###Pastas
 |Recipe|Ingredients|Notes|
 |---|---|---|
-|spagetti |5 flour |  |
-|boiled spagetti |5 water + 1 spagetti |  |
-|meat ball spagetti |5 water + 1 spagetti + 2 faggot |  |
-|pasta tomato |5 water + 1 spagetti + 2 tomato |  |
-|copy pasta |2 pasta tomato |  |
-|spesslaw |5 water + 1 spagetti + 4 faggot |  |
+|Spagetti |5 Flour |  |
+|Boiled Spagetti |5 Water + 1 Spagetti |  |
+|Meatball Spagetti |5 Water + 1 Spagetti + 2 Faggot |  |
+|Pasta Tomato |5 Water + 1 Spagetti + 2 Tomato |  |
+|Copy Pasta |2 Pasta Tomato |  |
+|Spesslaw |5 Water + 1 Spagetti + 4 Faggot |  |
 
 
 ###Soups and Stews
 |Recipe|Ingredients|Notes|
 |---|---|---|
-|beet soup |10 water + 1 white beet + 1 cabbage |  |
-|blood soup |10 water + 2 blood tomato |  |
-|clowns tears |10 water + 1 banana + 1 clown ore |  |
-|meat ball soup |10 water + 1 faggot + 1 carrot + 1 potato |  |
-|milo soup |10 water + 2 soy dope + 2 tofu |  |
-|mushroom soup |5 water + 5 milk + 1 chanterelle mushroom |  |
-|mystery soup |10 water + 1 bad recipe + 1 tofu + 1 egg + 1 cheese wedge |  |
-|nettle soup |10 water + 1 nettle + 1 potato + 1 egg |  |
-|slime soup |10 water + 5 slime jelly |  |
-|stew |10 water + 1 tomato + 1 meat + 1 potato + 1 carrot + 1 eggplant + 1 mushroom |  |
-|stewed soy meat |2 soy dope + 1 carrot + 1 tomato |  |
-|tomato soup |10 water + 2 tomato |  |
-|vegetable soup |10 water + 1 carrot + 1 corn + 1 eggplant + 1 potato |  |
-|wish soup |20 water |  |
+|Beet Soup |10 Water + 1 White beet + 1 Cabbage |  |
+|Blood Soup |10 Water + 2 Blood Tomato |  |
+|Clowns Tears |10 Water + 1 Banana + 1 Clown ore |  |
+|Meatball Soup |10 Water + 1 Faggot + 1 Carrot + 1 Potato |  |
+|Milo Soup |10 Water + 2 Soy Dope + 2 Tofu |  |
+|Mushroom Soup |5 Water + 5 Milk + 1 Chanterelle Mushroom |  |
+|Mystery Soup |10 Water + 1 Bad Recipe + 1 Tofu + 1 Egg + 1 Cheese Wedge |  |
+|Nettle Soup |10 Water + 1 Nettle + 1 Potato + 1 Egg |  |
+|Slime Soup |10 Water + 5 Slime Jelly |  |
+|Stew |10 Water + 1 Tomato + 1 Meat + 1 Potato + 1 Carrot + 1 Eggplant + 1 Mushroom |  |
+|Stewed Soy Meat |2 Soy Dope + 1 Carrot + 1 Tomato |  |
+|Tomato Soup |10 Water + 2 Tomato |  |
+|Vegetable Soup |10 Water + 1 Carrot + 1 Corn + 1 Eggplant + 1 Potato |  |
+|Wish Soup |20 Water |  |
 
 
 ###Seafood
