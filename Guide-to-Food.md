@@ -235,24 +235,28 @@ Note: Milk, Berry Juice, Soy Sauce, Hot Sauce, Cold Sauce, and Soy Milk are all 
 |Eggplant Parmigiana |2 Cheese Wedge + 1 Eggplant | The only good recipe for eggplant. |
 |Fortune Cookie |5 Flour + 1 Egg + 1 Paper | A true prophecy in each cookie! |
 |Cha Wan Mushi |5 Water + 5 Soy Sauce + 2 Egg + 1 Chanterelle Cushroom | A legendary egg custard that makes friends out of enemies. Probably too hot for a cat to eat. |
-|Monkey's Delight |1 Salt + 1 Black Pepper + 5 Flour + 1 Monkey Cube + 1 Banana |  |
+|Monkey's Delight |1 Salt + 1 Black Pepper + 5 Flour + 1 Monkey Cube + 1 Banana | A delicious soup with dumplings and hunks of monkey meat simmered to perfection, in a broth that tastes faintly of bananas. |
 |Plump Helmet Biscuit |5 Flour + 1 Plump Helmet Mushroom | This is a finely-prepared plump helmet biscuit. The ingredients are exceptionally minced plump helmet, and well-minced dwarven wheat flour. |
 |Popcorn |1 Corn | Now let's find some cinema. |
 |Soylend Viridians |15 Flour + 1 Soy Beans | Not made of people. Honest. |
 |Spacy Liberty Duff |5 Water + 5 Vodka + 3 Liberty Cap | Jello gelatin, from Alfred Hubbard's cookbook. |
 |Stewed Soy Meat |2 Soy Dope + 1 Carrot + 1 Tomato | Even non-vegetarians will LOVE this! |
-| | |  |
 
 
 ##Ice Cream Vat
 |Recipe|Ingredients|Notes|
 |---|---|---|
-|todo |5 Stuff + 1 thing| notes about what this food does |
+|Waffle Cone |1 Flour + 1 Sugar | Delicious waffle cone, but no ice cream. |
+|Chocolate Cone |1 Cocoa Powder + 1 Waffle Cone | Delicious chocolate waffle cone, but no ice cream. |
+|Vanilla Icecream |1 Milk + 1 Ice |  |
+|Chocolate Icecream |1 Vanilla Icecream + 1 Cocoa Powder |  |
+|Strawberry Icecream |1 Vanilla Icecream + 1 Berry Juice |  |
+|Blue Icecream |1 Vanilla Icecream + 1 Bluespace Tomato Singulo |  |
 
 ##Juicing and Mixing
 |Recipe|Ingredients|Notes|
 |---|---|---|
-|todo |5 Stuff + 1 thing| notes about what this food does |
+| | |  |
 
 ##Processor
 |Recipe|Ingredients|Notes|
