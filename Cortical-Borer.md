@@ -18,7 +18,7 @@
 Which came first, the slug or the egg? Why, the egg of course.
 One of these eggs can be found in the containment of xenobiology but needs some special care before it can hatch. An egg needs plasma in the atmosphere and is dependent on an unknown phenomenon that has been linked to the random rotation of chairs for it to hatch. Plasma is highly flammable so one should be careful when releasing it. Raising the inital release pressure of a plasma tank by 1kPa should be enough to get plasma into the air while minimizing the risk.
 
-More eggs can be aquired when a hatched slug infests a humans brain and builds up enough chemicals to lay one.
+A hatched slug can lay more eggs after some time.
 
 ##Being infested
 Being a host is easy. You can just sit back and let your slug do all the work. You can communicate with it if you speak or whisper but others might think you are crazy and drag you to the therapist. As long as you don't piss it off enough to make it look for another host or get it removed, it will be happy to create useful medicines for you in exchange for its own safety. Sometimes it just doesn't work out though so you should visit a surgeon if you want it removed.
