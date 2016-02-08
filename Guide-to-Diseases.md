@@ -61,8 +61,14 @@ After curing a patient, his body creates anti-bodies for the disease he has cont
 
 ---
 ##Advanced Diseases
+Legend:
+* S - Stealth 
+* R - Resistance 
+* SS - Stage Speed
+* T - Transmittable
+* L - Level 
 
-|Symptom |Stealth |Resistance |Stage Speed |Transmittable |Level |Bonus|
+|Symptom |S |R |S |T |L |Bonus|
 |--- |--- |--- |--- |--- |--- |--- |
 |Acute Hyperhematidrosis |-3 |-2 |-2 |1 |6 |Causes bleeding. |
 |Advanced Coagulation |0 |-2 |-2 |-3 |4 |Heals bleeding. |
