@@ -68,7 +68,7 @@ Legend:
 * T - Transmittable
 * L - Level 
 
-|Symptom |S |R |S |T |L |Bonus|
+|Symptom |S |R |SS |T |L |Bonus|
 |--- |--- |--- |--- |--- |--- |--- |
 |Acute Hyperhematidrosis |-3 |-2 |-2 |1 |6 |Causes bleeding. |
 |Advanced Coagulation |0 |-2 |-2 |-3 |4 |Heals bleeding. |
