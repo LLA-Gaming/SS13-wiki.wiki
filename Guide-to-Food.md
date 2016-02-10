@@ -272,7 +272,7 @@ Note: Milk, Berry Juice, Soy Sauce, Hot Sauce, Cold Sauce, and Soy Milk are all 
 |Hell Ramen |1 Capsaicin + 6 Hot Ramen |  |
 |Hot Coco |1 Cocoa Powder + 5 Water |  |
 |Hot Ramen |1 Water + 3 Dry Ramen |  |
-|Soy Sauce |4 Soy Milk + 1 S Acid |  |
+|Soy Sauce |4 Soy Milk + 1 Sulpuhirc Acid |  |
 |Syntiflesh |5 Blood + 1 Clonexadone |  |
 |Tea |1 Tea Powder + 5 Water |  |
 |Tofu |10 Soy Milk + 5 Universal Enzyme (Catalyst) |  |
