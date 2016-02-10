@@ -81,7 +81,7 @@ Legend:
 * R - Resistance 
 * SS - Stage Speed
 * T - Transmittable
-* L - Level - Higher level means a more severe symptom.( 1-2 requires Virus Food, 1-4 Unstable Mutagen, 1-6 Liquid Plasma)
+* L - Level - Higher level means a more severe symptom.( 0-2 requires Virus Food, 2-4 Unstable Mutagen, 4-6 Liquid Plasma)
 
 |Symptom |S |R |SS |T |L |Bonus|
 |--- |--- |--- |--- |--- |--- |--- |
