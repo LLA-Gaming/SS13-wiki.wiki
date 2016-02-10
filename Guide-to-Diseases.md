@@ -61,12 +61,27 @@ After curing a patient, his body creates anti-bodies for the disease he has cont
 
 ---
 ##Advanced Diseases
+
+###Disease Statistics
+Each disease can be described using these 5 properties:
+* Stealth - Modifies the visibility of the virus to medical scanners and other means of identification. Higher value means harder to identify.
+* Resistance - Higher value means, to cure the disease you will need to use a stronger, harder to come by cure.
+* Stage Speed - Affects the speed at which the virus will reach higher stages.
+* Transmittable - Describes the speed and the ability to spread. Low value makes the virus spread by blood, each higher value has a more effective way.
+* Symptoms - The effects of disease you are dealing with.
+
+To figure out the values of these properties all you need to do is add up the properties of symptoms used in the disease.
+
+---
+
+###List of Symptoms
+
 Legend:
 * S - Stealth 
 * R - Resistance 
 * SS - Stage Speed
 * T - Transmittable
-* L - Level 
+* L - Level - Higher level means a more severe symptom.( 1-2 requires Virus Food, 1-4 Unstable Mutagen, 1-6 Liquid Plasma)
 
 |Symptom |S |R |SS |T |L |Bonus|
 |--- |--- |--- |--- |--- |--- |--- |
