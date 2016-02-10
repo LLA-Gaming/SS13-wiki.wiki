@@ -256,7 +256,26 @@ Note: Milk, Berry Juice, Soy Sauce, Hot Sauce, Cold Sauce, and Soy Milk are all 
 ##Juicing and Mixing
 |Recipe|Ingredients|Notes|
 |---|---|---|
-| | |  |
+|Banana |Banana |? |
+|Berry Juice |Berries |  |
+|Blood |Meat |  |
+|Carrot Juice |Carrot |  |
+|Lemon Juice |Lemon |  |
+|Poison Berry Juice |Poison Berries |  |
+|Potato |Potato |?  |
+|Tomato Juice |Tomato |  |
+|Watermelon Juice |Watermelon Slice |  |
+|---|---|---|
+|Cheese Wheel |40 Milk + 5 Universal Enzyme (Catalyst) |  |
+|Chocolate Bar |2 Soy Milk + 2 Cocoa Powder + 2 Sugar |  |
+|Coffee |1 Coffee Powder + 5 Water |  |
+|Hell Ramen |1 Capsaicin + 6 Hot Ramen |  |
+|Hot Coco |1 Cocoa Powder + 5 Water |  |
+|Hot Ramen |1 Water + 3 Dry Ramen |  |
+|Soy Sauce |4 Soy Milk + 1 S Acid |  |
+|Syntiflesh |5 Blood + 1 Clonexadone |  |
+|Tea |1 Tea Powder + 5 Water |  |
+|Tofu |10 Soy Milk + 5 Universal Enzyme (Catalyst) |  |
 
 ##Processor
 |Recipe|Ingredients|Notes|
