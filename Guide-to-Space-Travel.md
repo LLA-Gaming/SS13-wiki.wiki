@@ -4,7 +4,7 @@ The new space transitioning system is pretty simple. Instead of the old random j
 
 A grid might look like this:
 
-1 | 3 | 4
+1 | 3 | 4 <br>
 
 7 | 5 | 6
 
